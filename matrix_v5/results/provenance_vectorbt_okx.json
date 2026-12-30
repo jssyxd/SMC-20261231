@@ -1,0 +1,1239 @@
+{
+  "engine": "vectorbt",
+  "exchange": "okx",
+  "spec": "matrix_v5_20260915/SPEC_V5.md",
+  "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/manifest.json",
+  "manifest_sha256": "2e58b71de61d2dea3f145a92b98885dd0904b888d35da285fc90b454768bab41",
+  "fine_ref_source": "manifest.fine_ref_v3",
+  "strategy_datasets": [
+    {
+      "key": "okx/BNB-USDT-SWAP/2h",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BNB-USDT-SWAP/2h/BNB-USDT-SWAP_2h.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5\\okx\\BNB-USDT-SWAP\\2h\\BNB-USDT-SWAP_2h.parquet",
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "timeframe": "2h",
+      "rows": 4356,
+      "manifest_rows": 4356,
+      "verified_rows": 4356,
+      "sha256": "76a04c532ae336e01414f10b55889111226726bd2a372840464e2d1613d96534",
+      "manifest_sha256": "76a04c532ae336e01414f10b55889111226726bd2a372840464e2d1613d96534",
+      "verified_sha256": "76a04c532ae336e01414f10b55889111226726bd2a372840464e2d1613d96534",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 36
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 156
+            }
+          },
+          "rows_fed": 592,
+          "rows_consumed": 192
+        },
+        "2026-10-01_2026-10-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 33
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 147
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-10-16_2026-10-31": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 33
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 159
+            }
+          },
+          "rows_fed": 592,
+          "rows_consumed": 192
+        },
+        "2026-11-01_2026-11-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 30
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 150
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-11-16_2026-11-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 28
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 152
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-12-01_2026-12-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 33
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 147
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-12-16_2026-12-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 25
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 143
+            }
+          },
+          "rows_fed": 568,
+          "rows_consumed": 168
+        }
+      },
+      "rows_fed_total": 4072,
+      "rows_consumed_total": 1272
+    },
+    {
+      "key": "okx/BNB-USDT-SWAP/4h",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BNB-USDT-SWAP/4h/BNB-USDT-SWAP_4h.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5\\okx\\BNB-USDT-SWAP\\4h\\BNB-USDT-SWAP_4h.parquet",
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "timeframe": "4h",
+      "rows": 2178,
+      "manifest_rows": 2178,
+      "verified_rows": 2178,
+      "sha256": "d0fe9a26fcb4beb4545b0b53d0b26f7960a20012c4db3c419552966ce7139f44",
+      "manifest_sha256": "d0fe9a26fcb4beb4545b0b53d0b26f7960a20012c4db3c419552966ce7139f44",
+      "verified_sha256": "d0fe9a26fcb4beb4545b0b53d0b26f7960a20012c4db3c419552966ce7139f44",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 12
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 84
+            }
+          },
+          "rows_fed": 496,
+          "rows_consumed": 96
+        },
+        "2026-10-01_2026-10-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 11
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 79
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-10-16_2026-10-31": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 11
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 85
+            }
+          },
+          "rows_fed": 496,
+          "rows_consumed": 96
+        },
+        "2026-11-01_2026-11-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 20
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 70
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-11-16_2026-11-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 19
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 71
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-12-01_2026-12-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 22
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 68
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-12-16_2026-12-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 17
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 67
+            }
+          },
+          "rows_fed": 484,
+          "rows_consumed": 84
+        }
+      },
+      "rows_fed_total": 3436,
+      "rows_consumed_total": 636
+    },
+    {
+      "key": "okx/BNB-USDT-SWAP/60m",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BNB-USDT-SWAP/60m/BNB-USDT-SWAP_60m.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5\\okx\\BNB-USDT-SWAP\\60m\\BNB-USDT-SWAP_60m.parquet",
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "timeframe": "60m",
+      "rows": 8712,
+      "manifest_rows": 8712,
+      "verified_rows": 8712,
+      "sha256": "c97fe2ce674d7b7c4a07b54b2b3a2ca4f8275ebe84a86a21b2aac935c11b766a",
+      "manifest_sha256": "c97fe2ce674d7b7c4a07b54b2b3a2ca4f8275ebe84a86a21b2aac935c11b766a",
+      "verified_sha256": "c97fe2ce674d7b7c4a07b54b2b3a2ca4f8275ebe84a86a21b2aac935c11b766a",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 72
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 312
+            }
+          },
+          "rows_fed": 784,
+          "rows_consumed": 384
+        },
+        "2026-10-01_2026-10-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 66
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 294
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-10-16_2026-10-31": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 66
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 318
+            }
+          },
+          "rows_fed": 784,
+          "rows_consumed": 384
+        },
+        "2026-11-01_2026-11-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 60
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 300
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-11-16_2026-11-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 57
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 303
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-12-01_2026-12-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 66
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 294
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-12-16_2026-12-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 51
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 285
+            }
+          },
+          "rows_fed": 736,
+          "rows_consumed": 336
+        }
+      },
+      "rows_fed_total": 5344,
+      "rows_consumed_total": 2544
+    },
+    {
+      "key": "okx/BTC-USDT-SWAP/2h",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BTC-USDT-SWAP/2h/BTC-USDT-SWAP_2h.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5\\okx\\BTC-USDT-SWAP\\2h\\BTC-USDT-SWAP_2h.parquet",
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "timeframe": "2h",
+      "rows": 4356,
+      "manifest_rows": 4356,
+      "verified_rows": 4356,
+      "sha256": "1eec137f5258e4109fb9d14a5b29fcf28d0961c2887d371f6acc27747bf7a9d1",
+      "manifest_sha256": "1eec137f5258e4109fb9d14a5b29fcf28d0961c2887d371f6acc27747bf7a9d1",
+      "verified_sha256": "1eec137f5258e4109fb9d14a5b29fcf28d0961c2887d371f6acc27747bf7a9d1",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 36
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 156
+            }
+          },
+          "rows_fed": 592,
+          "rows_consumed": 192
+        },
+        "2026-10-01_2026-10-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 33
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 147
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-10-16_2026-10-31": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 33
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 159
+            }
+          },
+          "rows_fed": 592,
+          "rows_consumed": 192
+        },
+        "2026-11-01_2026-11-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 30
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 150
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-11-16_2026-11-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 28
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 152
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-12-01_2026-12-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 33
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 147
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-12-16_2026-12-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 25
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 143
+            }
+          },
+          "rows_fed": 568,
+          "rows_consumed": 168
+        }
+      },
+      "rows_fed_total": 4072,
+      "rows_consumed_total": 1272
+    },
+    {
+      "key": "okx/BTC-USDT-SWAP/4h",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BTC-USDT-SWAP/4h/BTC-USDT-SWAP_4h.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5\\okx\\BTC-USDT-SWAP\\4h\\BTC-USDT-SWAP_4h.parquet",
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "timeframe": "4h",
+      "rows": 2178,
+      "manifest_rows": 2178,
+      "verified_rows": 2178,
+      "sha256": "e6964020391401dbb6c12fc326ca82296d4d09f710e175c7a1586cb36e503c15",
+      "manifest_sha256": "e6964020391401dbb6c12fc326ca82296d4d09f710e175c7a1586cb36e503c15",
+      "verified_sha256": "e6964020391401dbb6c12fc326ca82296d4d09f710e175c7a1586cb36e503c15",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 12
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 84
+            }
+          },
+          "rows_fed": 496,
+          "rows_consumed": 96
+        },
+        "2026-10-01_2026-10-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 11
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 79
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-10-16_2026-10-31": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 11
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 85
+            }
+          },
+          "rows_fed": 496,
+          "rows_consumed": 96
+        },
+        "2026-11-01_2026-11-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 20
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 70
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-11-16_2026-11-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 19
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 71
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-12-01_2026-12-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 22
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 68
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-12-16_2026-12-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 17
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 67
+            }
+          },
+          "rows_fed": 484,
+          "rows_consumed": 84
+        }
+      },
+      "rows_fed_total": 3436,
+      "rows_consumed_total": 636
+    },
+    {
+      "key": "okx/BTC-USDT-SWAP/60m",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BTC-USDT-SWAP/60m/BTC-USDT-SWAP_60m.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5\\okx\\BTC-USDT-SWAP\\60m\\BTC-USDT-SWAP_60m.parquet",
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "timeframe": "60m",
+      "rows": 8712,
+      "manifest_rows": 8712,
+      "verified_rows": 8712,
+      "sha256": "dc00d30a8d38500fb03f0c119d8380af18109e6cb39fef6c8b15f3d9937ad81d",
+      "manifest_sha256": "dc00d30a8d38500fb03f0c119d8380af18109e6cb39fef6c8b15f3d9937ad81d",
+      "verified_sha256": "dc00d30a8d38500fb03f0c119d8380af18109e6cb39fef6c8b15f3d9937ad81d",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 72
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 312
+            }
+          },
+          "rows_fed": 784,
+          "rows_consumed": 384
+        },
+        "2026-10-01_2026-10-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 66
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 294
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-10-16_2026-10-31": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 66
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 318
+            }
+          },
+          "rows_fed": 784,
+          "rows_consumed": 384
+        },
+        "2026-11-01_2026-11-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 60
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 300
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-11-16_2026-11-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 57
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 303
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-12-01_2026-12-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 66
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 294
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-12-16_2026-12-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 51
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 285
+            }
+          },
+          "rows_fed": 736,
+          "rows_consumed": 336
+        }
+      },
+      "rows_fed_total": 5344,
+      "rows_consumed_total": 2544
+    },
+    {
+      "key": "okx/ETH-USDT-SWAP/2h",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/ETH-USDT-SWAP/2h/ETH-USDT-SWAP_2h.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5\\okx\\ETH-USDT-SWAP\\2h\\ETH-USDT-SWAP_2h.parquet",
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "timeframe": "2h",
+      "rows": 4356,
+      "manifest_rows": 4356,
+      "verified_rows": 4356,
+      "sha256": "4b63aa87fa15239b468d7fa207ab226798071b731605df73001297a66bf0de90",
+      "manifest_sha256": "4b63aa87fa15239b468d7fa207ab226798071b731605df73001297a66bf0de90",
+      "verified_sha256": "4b63aa87fa15239b468d7fa207ab226798071b731605df73001297a66bf0de90",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 36
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 156
+            }
+          },
+          "rows_fed": 592,
+          "rows_consumed": 192
+        },
+        "2026-10-01_2026-10-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 33
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 147
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-10-16_2026-10-31": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 33
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 159
+            }
+          },
+          "rows_fed": 592,
+          "rows_consumed": 192
+        },
+        "2026-11-01_2026-11-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 30
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 150
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-11-16_2026-11-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 28
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 152
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-12-01_2026-12-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 33
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 147
+            }
+          },
+          "rows_fed": 580,
+          "rows_consumed": 180
+        },
+        "2026-12-16_2026-12-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 25
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 143
+            }
+          },
+          "rows_fed": 568,
+          "rows_consumed": 168
+        }
+      },
+      "rows_fed_total": 4072,
+      "rows_consumed_total": 1272
+    },
+    {
+      "key": "okx/ETH-USDT-SWAP/4h",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/ETH-USDT-SWAP/4h/ETH-USDT-SWAP_4h.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5\\okx\\ETH-USDT-SWAP\\4h\\ETH-USDT-SWAP_4h.parquet",
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "timeframe": "4h",
+      "rows": 2178,
+      "manifest_rows": 2178,
+      "verified_rows": 2178,
+      "sha256": "c3b6828122ae7aad7a1e304bd1aa81779997d41b143a948d367f47aac06b1f33",
+      "manifest_sha256": "c3b6828122ae7aad7a1e304bd1aa81779997d41b143a948d367f47aac06b1f33",
+      "verified_sha256": "c3b6828122ae7aad7a1e304bd1aa81779997d41b143a948d367f47aac06b1f33",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 12
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 84
+            }
+          },
+          "rows_fed": 496,
+          "rows_consumed": 96
+        },
+        "2026-10-01_2026-10-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 11
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 79
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-10-16_2026-10-31": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 11
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 85
+            }
+          },
+          "rows_fed": 496,
+          "rows_consumed": 96
+        },
+        "2026-11-01_2026-11-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 20
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 70
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-11-16_2026-11-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 19
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 71
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-12-01_2026-12-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 22
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 68
+            }
+          },
+          "rows_fed": 490,
+          "rows_consumed": 90
+        },
+        "2026-12-16_2026-12-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 17
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 67
+            }
+          },
+          "rows_fed": 484,
+          "rows_consumed": 84
+        }
+      },
+      "rows_fed_total": 3436,
+      "rows_consumed_total": 636
+    },
+    {
+      "key": "okx/ETH-USDT-SWAP/60m",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/ETH-USDT-SWAP/60m/ETH-USDT-SWAP_60m.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5\\okx\\ETH-USDT-SWAP\\60m\\ETH-USDT-SWAP_60m.parquet",
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "timeframe": "60m",
+      "rows": 8712,
+      "manifest_rows": 8712,
+      "verified_rows": 8712,
+      "sha256": "3f5cd8bae97fdfbf3ef98863f68d1ba3ba1fed8411d40bf673e67c19918c3ad6",
+      "manifest_sha256": "3f5cd8bae97fdfbf3ef98863f68d1ba3ba1fed8411d40bf673e67c19918c3ad6",
+      "verified_sha256": "3f5cd8bae97fdfbf3ef98863f68d1ba3ba1fed8411d40bf673e67c19918c3ad6",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 72
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 312
+            }
+          },
+          "rows_fed": 784,
+          "rows_consumed": 384
+        },
+        "2026-10-01_2026-10-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 66
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 294
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-10-16_2026-10-31": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 66
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 318
+            }
+          },
+          "rows_fed": 784,
+          "rows_consumed": 384
+        },
+        "2026-11-01_2026-11-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 60
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 300
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-11-16_2026-11-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 57
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 303
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-12-01_2026-12-15": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 66
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 294
+            }
+          },
+          "rows_fed": 760,
+          "rows_consumed": 360
+        },
+        "2026-12-16_2026-12-30": {
+          "sessions": {
+            "us_open": {
+              "warmup_bars": 200,
+              "slice_bars": 51
+            },
+            "us_closed": {
+              "warmup_bars": 200,
+              "slice_bars": 285
+            }
+          },
+          "rows_fed": 736,
+          "rows_consumed": 336
+        }
+      },
+      "rows_fed_total": 5344,
+      "rows_consumed_total": 2544
+    }
+  ],
+  "fine_refs": [
+    {
+      "key": "okx/BNB-USDT-SWAP/10s",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/BNB-USDT-SWAP/10s/BNB-USDT-SWAP_10s.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3\\okx\\BNB-USDT-SWAP\\10s\\BNB-USDT-SWAP_10s.parquet",
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "timeframe": "10s",
+      "rows": 906121,
+      "manifest_rows": 906121,
+      "verified_rows": 906121,
+      "sha256": "737d62166c568711eb38fd354392b57abe940010c0a7751c552a54888a8e6efd",
+      "manifest_sha256": "737d62166c568711eb38fd354392b57abe940010c0a7751c552a54888a8e6efd",
+      "verified_sha256": "737d62166c568711eb38fd354392b57abe940010c0a7751c552a54888a8e6efd",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "rows_fed": 117052,
+          "rows_consumed": 117052
+        },
+        "2026-10-01_2026-10-15": {
+          "rows_fed": 100049,
+          "rows_consumed": 100049
+        },
+        "2026-10-16_2026-10-31": {
+          "rows_fed": 114126,
+          "rows_consumed": 114126
+        },
+        "2026-11-01_2026-11-15": {
+          "rows_fed": 116600,
+          "rows_consumed": 116600
+        },
+        "2026-11-16_2026-11-30": {
+          "rows_fed": 122480,
+          "rows_consumed": 122480
+        },
+        "2026-12-01_2026-12-15": {
+          "rows_fed": 124076,
+          "rows_consumed": 124076
+        },
+        "2026-12-16_2026-12-30": {
+          "rows_fed": 111454,
+          "rows_consumed": 111454
+        }
+      },
+      "rows_fed_total": 805837,
+      "rows_consumed_total": 805837
+    },
+    {
+      "key": "okx/BTC-USDT-SWAP/10s",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/BTC-USDT-SWAP/10s/BTC-USDT-SWAP_10s.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3\\okx\\BTC-USDT-SWAP\\10s\\BTC-USDT-SWAP_10s.parquet",
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "timeframe": "10s",
+      "rows": 1036040,
+      "manifest_rows": 1036040,
+      "verified_rows": 1036040,
+      "sha256": "ad539cda00c6677acc8f0c2d15420188c05e7b5b243c79731f66eb1c09d2350a",
+      "manifest_sha256": "ad539cda00c6677acc8f0c2d15420188c05e7b5b243c79731f66eb1c09d2350a",
+      "verified_sha256": "ad539cda00c6677acc8f0c2d15420188c05e7b5b243c79731f66eb1c09d2350a",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "rows_fed": 138148,
+          "rows_consumed": 138148
+        },
+        "2026-10-01_2026-10-15": {
+          "rows_fed": 129575,
+          "rows_consumed": 129575
+        },
+        "2026-10-16_2026-10-31": {
+          "rows_fed": 138158,
+          "rows_consumed": 138158
+        },
+        "2026-11-01_2026-11-15": {
+          "rows_fed": 129533,
+          "rows_consumed": 129533
+        },
+        "2026-11-16_2026-11-30": {
+          "rows_fed": 129582,
+          "rows_consumed": 129582
+        },
+        "2026-12-01_2026-12-15": {
+          "rows_fed": 129211,
+          "rows_consumed": 129211
+        },
+        "2026-12-16_2026-12-30": {
+          "rows_fed": 120930,
+          "rows_consumed": 120930
+        }
+      },
+      "rows_fed_total": 915137,
+      "rows_consumed_total": 915137
+    },
+    {
+      "key": "okx/ETH-USDT-SWAP/10s",
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/ETH-USDT-SWAP/10s/ETH-USDT-SWAP_10s.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3\\okx\\ETH-USDT-SWAP\\10s\\ETH-USDT-SWAP_10s.parquet",
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "timeframe": "10s",
+      "rows": 1035418,
+      "manifest_rows": 1035418,
+      "verified_rows": 1035418,
+      "sha256": "c6d769298b49a0c0eda54dd84972e7b89460ccacede87c143feab5fdaecae254",
+      "manifest_sha256": "c6d769298b49a0c0eda54dd84972e7b89460ccacede87c143feab5fdaecae254",
+      "verified_sha256": "c6d769298b49a0c0eda54dd84972e7b89460ccacede87c143feab5fdaecae254",
+      "governance_status": "PASS",
+      "start_ms": null,
+      "end_ms_exclusive": null,
+      "by_slice": {
+        "2026-09-15_2026-09-30": {
+          "rows_fed": 138154,
+          "rows_consumed": 138154
+        },
+        "2026-10-01_2026-10-15": {
+          "rows_fed": 129588,
+          "rows_consumed": 129588
+        },
+        "2026-10-16_2026-10-31": {
+          "rows_fed": 137819,
+          "rows_consumed": 137819
+        },
+        "2026-11-01_2026-11-15": {
+          "rows_fed": 128841,
+          "rows_consumed": 128841
+        },
+        "2026-11-16_2026-11-30": {
+          "rows_fed": 129583,
+          "rows_consumed": 129583
+        },
+        "2026-12-01_2026-12-15": {
+          "rows_fed": 129569,
+          "rows_consumed": 129569
+        },
+        "2026-12-16_2026-12-30": {
+          "rows_fed": 120930,
+          "rows_consumed": 120930
+        }
+      },
+      "rows_fed_total": 914484,
+      "rows_consumed_total": 914484
+    }
+  ],
+  "fine_rows_examined_by_configs_by_slice": {
+    "2026-09-15_2026-09-30": 419638,
+    "2026-10-01_2026-10-15": 482035,
+    "2026-10-16_2026-10-31": 401816,
+    "2026-11-01_2026-11-15": 566958,
+    "2026-11-16_2026-11-30": 872184,
+    "2026-12-01_2026-12-15": 485970,
+    "2026-12-16_2026-12-30": 249072
+  }
+}

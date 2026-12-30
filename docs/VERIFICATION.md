@@ -86,6 +86,21 @@ python strategy/run_best_backtest.py --exchange both --verify-matrix
 python matrix/verify/full_audit.py
 ```
 
+## 7-bis. v5 验证结果（60m/2h/4h）
+
+**v5：PASS。**
+
+- 每引擎 16,128 行（每交易所 8,064；60m/2h/4h 各 2,688）；missing/extra/dups/nulls 0。
+- 双引擎逐键：compared=16,128, mismatch_rows=0；`n_trades_closed` 最大差 0；
+  `final_equity` 最大差 9.09e-13。
+- 台账抽样 32/32；cap 违规 0；`exit_px==governed close` 每周期 200/200；
+  trades vs summary 0 mismatch。
+- provenance 每引擎/交易所 12/12（9 strategy + 3 fine）；v5 manifest 24/24 PASS；
+  6 fine_ref PASS；252/252 session_warmup 条目 OK。
+- 参考模拟器：Nautilus 6/6（seed 101）、VectorBT 6/6（seed 202）。
+- 报告：`matrix_v5/verify/FINAL_VERIFICATION_REPORT_V5.md`、`full_audit_report.json`。
+- 跨周期分析：`matrix_v5/compare/` + `docs/V5_MATRIX_AND_ANALYSIS.md`。
+
 ## 8. 未验证/限制（必须如实披露）
 
 - 没有真实交易所下单/成交回报集成：策略核心只输出逻辑订单请求

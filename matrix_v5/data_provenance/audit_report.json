@@ -1,0 +1,451 @@
+{
+  "created_at_utc": "2026-12-30T18:37:16.461025+00:00",
+  "datasets": {
+    "okx/BTC-USDT-SWAP/60m": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BTC-USDT-SWAP/60m/BTC-USDT-SWAP_60m.parquet",
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "timeframe": "60m",
+      "rows": 8712,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "dc00d30a8d38500fb03f0c119d8380af18109e6cb39fef6c8b15f3d9937ad81d",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "okx/BTC-USDT-SWAP/2h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BTC-USDT-SWAP/2h/BTC-USDT-SWAP_2h.parquet",
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "timeframe": "2h",
+      "rows": 4356,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "1eec137f5258e4109fb9d14a5b29fcf28d0961c2887d371f6acc27747bf7a9d1",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "okx/BTC-USDT-SWAP/4h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BTC-USDT-SWAP/4h/BTC-USDT-SWAP_4h.parquet",
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "timeframe": "4h",
+      "rows": 2178,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "e6964020391401dbb6c12fc326ca82296d4d09f710e175c7a1586cb36e503c15",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "okx/ETH-USDT-SWAP/60m": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/ETH-USDT-SWAP/60m/ETH-USDT-SWAP_60m.parquet",
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "timeframe": "60m",
+      "rows": 8712,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "3f5cd8bae97fdfbf3ef98863f68d1ba3ba1fed8411d40bf673e67c19918c3ad6",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "okx/ETH-USDT-SWAP/2h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/ETH-USDT-SWAP/2h/ETH-USDT-SWAP_2h.parquet",
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "timeframe": "2h",
+      "rows": 4356,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "4b63aa87fa15239b468d7fa207ab226798071b731605df73001297a66bf0de90",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "okx/ETH-USDT-SWAP/4h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/ETH-USDT-SWAP/4h/ETH-USDT-SWAP_4h.parquet",
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "timeframe": "4h",
+      "rows": 2178,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "c3b6828122ae7aad7a1e304bd1aa81779997d41b143a948d367f47aac06b1f33",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "okx/BNB-USDT-SWAP/60m": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BNB-USDT-SWAP/60m/BNB-USDT-SWAP_60m.parquet",
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "timeframe": "60m",
+      "rows": 8712,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "c97fe2ce674d7b7c4a07b54b2b3a2ca4f8275ebe84a86a21b2aac935c11b766a",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "okx/BNB-USDT-SWAP/2h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BNB-USDT-SWAP/2h/BNB-USDT-SWAP_2h.parquet",
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "timeframe": "2h",
+      "rows": 4356,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "76a04c532ae336e01414f10b55889111226726bd2a372840464e2d1613d96534",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "okx/BNB-USDT-SWAP/4h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/okx/BNB-USDT-SWAP/4h/BNB-USDT-SWAP_4h.parquet",
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "timeframe": "4h",
+      "rows": 2178,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "d0fe9a26fcb4beb4545b0b53d0b26f7960a20012c4db3c419552966ce7139f44",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "bybit/BTCUSDT/60m": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/bybit/BTCUSDT/60m/BTCUSDT_60m.parquet",
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "timeframe": "60m",
+      "rows": 8712,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "723f3d09d4755e4ce006ef11caadcf3f26d1f25ca783e2c712a74caae92d7613",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "bybit/BTCUSDT/2h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/bybit/BTCUSDT/2h/BTCUSDT_2h.parquet",
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "timeframe": "2h",
+      "rows": 4356,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "277459d9cde8eb048120c6c320f4ffb98eb28497d5e486749e267ee65fe62bd9",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "bybit/BTCUSDT/4h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/bybit/BTCUSDT/4h/BTCUSDT_4h.parquet",
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "timeframe": "4h",
+      "rows": 2178,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "3b44c75e4fb4e55a0aaf4a418c884ceda88654e494bb8a0c3fd0ca21cc3ade0d",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "bybit/ETHUSDT/60m": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/bybit/ETHUSDT/60m/ETHUSDT_60m.parquet",
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "timeframe": "60m",
+      "rows": 8712,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "7a1895a14edef13ca7f4a833e0e31a2b68d4ad3229b66abaf89f0994542ef92c",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "bybit/ETHUSDT/2h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/bybit/ETHUSDT/2h/ETHUSDT_2h.parquet",
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "timeframe": "2h",
+      "rows": 4356,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "9cc6d492ec3ee37445fc7453cdbecfc66e94761486faa68fae99c13159003c59",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "bybit/ETHUSDT/4h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/bybit/ETHUSDT/4h/ETHUSDT_4h.parquet",
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "timeframe": "4h",
+      "rows": 2178,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "c59514c5a91d5764fd4cf8a9b9645b44ff3c0f06293ae1fbe9087f09041dd267",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "bybit/BNBUSDT/60m": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/bybit/BNBUSDT/60m/BNBUSDT_60m.parquet",
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "timeframe": "60m",
+      "rows": 8712,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "2031c6583e2bb34032058876ce419f069c64c0c6d5da51f46d8a2e581b8f09e2",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "bybit/BNBUSDT/2h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/bybit/BNBUSDT/2h/BNBUSDT_2h.parquet",
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "timeframe": "2h",
+      "rows": 4356,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "e59a45d6ac845ab6ff7853418b87fd30a8d95c13faf2d7e877f66924b78bda52",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    },
+    "bybit/BNBUSDT/4h": {
+      "path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v5/bybit/BNBUSDT/4h/BNBUSDT_4h.parquet",
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "timeframe": "4h",
+      "rows": 2178,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-30 00:00:00+00:00",
+      "invariants": {
+        "monotonic_increasing": true,
+        "no_duplicates": true,
+        "ohlc_geometry_valid": true,
+        "positive_prices": true,
+        "non_negative_volume": true,
+        "finite_ohlc": true
+      },
+      "governance_status": "PASS",
+      "sha256": "5eeea78720afe6e959aa28a2f1dbcbcb1b0ea152848504db233d18f216f5c15d",
+      "incomplete_buckets_dropped": 0,
+      "recompose_exact": true,
+      "source_timeframe": "5m"
+    }
+  },
+  "seam": {
+    "okx/BTC-USDT-SWAP/5m": {
+      "base_path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v4/okx/BTC-USDT-SWAP/5m/BTC-USDT-SWAP_5m.parquet",
+      "base_rows": 52416,
+      "warmup_path": "//fnos2/iflow/database/01_raw_lake/okx/futures_swap/BTC-USDT-SWAP/kline_v5_warmup_v5/5m/BTC-USDT-SWAP_5m_warmup_v5.parquet",
+      "warmup_rows": 52128,
+      "seam_gap_ms": 300000,
+      "seam_contiguous": true
+    },
+    "okx/ETH-USDT-SWAP/5m": {
+      "base_path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v4/okx/ETH-USDT-SWAP/5m/ETH-USDT-SWAP_5m.parquet",
+      "base_rows": 52416,
+      "warmup_path": "//fnos2/iflow/database/01_raw_lake/okx/futures_swap/ETH-USDT-SWAP/kline_v5_warmup_v5/5m/ETH-USDT-SWAP_5m_warmup_v5.parquet",
+      "warmup_rows": 52128,
+      "seam_gap_ms": 300000,
+      "seam_contiguous": true
+    },
+    "okx/BNB-USDT-SWAP/5m": {
+      "base_path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v4/okx/BNB-USDT-SWAP/5m/BNB-USDT-SWAP_5m.parquet",
+      "base_rows": 52416,
+      "warmup_path": "//fnos2/iflow/database/01_raw_lake/okx/futures_swap/BNB-USDT-SWAP/kline_v5_warmup_v5/5m/BNB-USDT-SWAP_5m_warmup_v5.parquet",
+      "warmup_rows": 52128,
+      "seam_gap_ms": 300000,
+      "seam_contiguous": true
+    },
+    "bybit/BTCUSDT/5m": {
+      "base_path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v4/bybit/BTCUSDT/5m/BTCUSDT_5m.parquet",
+      "base_rows": 52416,
+      "warmup_path": "//fnos2/iflow/database/01_raw_lake/bybit/linear_v5_warmup_v5/BTCUSDT/5m/BTCUSDT_5m_warmup_v5.parquet",
+      "warmup_rows": 52128,
+      "seam_gap_ms": 300000,
+      "seam_contiguous": true
+    },
+    "bybit/ETHUSDT/5m": {
+      "base_path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v4/bybit/ETHUSDT/5m/ETHUSDT_5m.parquet",
+      "base_rows": 52416,
+      "warmup_path": "//fnos2/iflow/database/01_raw_lake/bybit/linear_v5_warmup_v5/ETHUSDT/5m/ETHUSDT_5m_warmup_v5.parquet",
+      "warmup_rows": 52128,
+      "seam_gap_ms": 300000,
+      "seam_contiguous": true
+    },
+    "bybit/BNBUSDT/5m": {
+      "base_path": "//fnos2/iflow/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v4/bybit/BNBUSDT/5m/BNBUSDT_5m.parquet",
+      "base_rows": 52416,
+      "warmup_path": "//fnos2/iflow/database/01_raw_lake/bybit/linear_v5_warmup_v5/BNBUSDT/5m/BNBUSDT_5m_warmup_v5.parquet",
+      "warmup_rows": 52128,
+      "seam_gap_ms": 300000,
+      "seam_contiguous": true
+    }
+  }
+}

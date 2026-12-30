@@ -131,6 +131,21 @@ side, qty, entry_ts, exit_ts, entry_px, exit_px, gross_pnl, fees, net_pnl, reaso
 5. **双引擎对账**：读取 `summary_combined.parquet`，比较
    `total_net_pnl_nautilus` 与 `total_net_pnl_vectorbt`、`n_trades_closed_*` 等。
 
+## 7-bis. v5 产物（`matrix_v5/`）
+
+| 路径 | 内容 |
+|---|---|
+| `matrix_v5/spec/SPEC_V5.md` | v5 冻结规格（60m/2h/4h，1,152 配置/交易所/切片） |
+| `matrix_v5/results/summary_{nautilus,vectorbt}_{okx,bybit}.parquet` | 各 8,064 行；双引擎各 16,128 行 |
+| `matrix_v5/results/rankings/ranking_{okx,bybit}_1152.csv` | 每交易所 1,152 配置的 7 切片聚合排名 |
+| `matrix_v5/results/marginals/` | v5 边际统计与切片汇总 |
+| `matrix_v5/results/trades/{nautilus,vectorbt}/{okx,bybit}/*.parquet` | v5 双引擎全量已平仓交易台账 |
+| `matrix_v5/compare/summary_combined.parquet` | v5 双引擎宽表 16,128 行 |
+| `matrix_v5/compare/trade_frequency*.csv`、`trade_quartile_by_timeframe.csv`、`trades_vs_return_relation.csv`、`cross_timeframe_summary.csv` | 跨周期（v3 15m/30m + v4 45m + v5 60m/2h/4h）交易频率 vs 期望收益分析数据 |
+| `matrix_v5/verify/` | v5 独立审计报告（PASS）、参考模拟器与 `trade_freq_analysis.py` |
+| `matrix_v5/engines/` | v5 双引擎源码 |
+| `matrix_v5/data_provenance/` | v5 manifest/audit/session_warmup 快照 |
+
 ## 8. 已知非代码产物/限制
 
 - 原始 governed 5m/10s parquet 数据不在仓库中；重跑全矩阵需要数据湖

@@ -1,0 +1,13 @@
+timeframe,exchange,session,config_slices,mean_trades_per_day,median_trades_per_day,mean_net_per_slice,mean_gross_per_slice,mean_fees_per_slice
+15m,okx,all_day (v3),1344,2.96,2.38,-2.93,187.04,193.7
+15m,bybit,all_day (v3),1344,2.93,2.33,-70.35,128.18,205.13
+30m,okx,all_day (v3),1344,1.64,1.33,17.88,102.67,89.25
+30m,bybit,all_day (v3),1344,1.66,1.33,41.77,136.26,98.43
+45m,okx,open+closed (independent runs summed),1344,1.15,0.93,49.18,91.25,51.33
+45m,bybit,open+closed (independent runs summed),1344,1.16,0.93,54.68,105.03,56.93
+60m,okx,open+closed (independent runs summed),1344,0.84,0.67,10.13,35.71,33.14
+60m,bybit,open+closed (independent runs summed),1344,0.84,0.67,60.62,88.23,36.02
+2h,okx,open+closed (independent runs summed),1344,0.5,0.4,28.97,35.68,14.65
+2h,bybit,open+closed (independent runs summed),1344,0.48,0.38,21.11,27.39,15.11
+4h,okx,open+closed (independent runs summed),1344,0.26,0.2,34.51,28.81,5.09
+4h,bybit,open+closed (independent runs summed),1344,0.25,0.2,54.44,46.33,5.39

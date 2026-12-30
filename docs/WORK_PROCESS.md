@@ -126,6 +126,20 @@ v4 由数据/审计侧与引擎侧分工完成：
 - 注意：`total_net_pnl` 含切片末未平仓浮动盈亏；最佳配置交易台账的已平仓
   `net_pnl` 合计分别为 OKX 1,918.19、Bybit 3,599.02（差额为未平仓与费用）。
 
+## 6-bis. 阶段 6：v5（60m/2h/4h）与跨周期分析
+
+- 数据侧把 5m 基座扩展至 2026-01-01..2026-12-30，合成 60m/2h/4h（桶内需
+  12/24/48 根 5m），生成 `smc_matrix_v5` 治理清单：24/24 PASS（18 策略 + 6 5m base）、
+  6 fine_ref PASS、252/252 暖机条目 OK；SPEC_V5 更新 2026 全年 NYSE 假日（10 天）。
+- 双引擎（nautilus-v5 / vectorbt-v5）在隔离目录实现并跑全矩阵：
+  1,152 配置/交易所/切片 ×7 ×2 = 16,128 行/引擎；Nautilus 84 jobs / 约 94s，
+  VectorBT 约 46s；双引擎 16,128/16,128 一致，0 mismatch，最大浮点差 9.09e-13。
+- 独立审计：ref_sim 6/6 + 6/6；provenance 12/12/引擎/交易所；全部 PASS。
+- 跨周期交易频率—预期收益分析：使用 v3（15m/30m）、v4（45m）、v5（60m/2h/4h）
+  汇总，输出 `matrix_v5/compare/trade_frequency*.csv`、`cross_timeframe_summary.csv`、
+  `trades_vs_return_relation.csv`、`trade_quartile_by_timeframe.csv`；
+  结论见 `docs/V5_MATRIX_AND_ANALYSIS.md`。
+
 ## 7. 已披露的限制与风险
 
 - 数据窗口只有 2026-09-15..2026-12-30 的 7 个切片（约 3.5 个月），且最佳配置

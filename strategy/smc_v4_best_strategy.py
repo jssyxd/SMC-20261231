@@ -36,14 +36,19 @@ from zoneinfo import ZoneInfo
 import math
 
 NY_TZ = ZoneInfo("America/New_York")
-NYSE_HOLIDAYS_2026 = {date(2026, 7, 3), date(2026, 9, 7), date(2026, 11, 26), date(2026, 12, 25)}
+NYSE_HOLIDAYS_2026 = {
+    date(2026, 1, 1), date(2026, 1, 19), date(2026, 2, 16), date(2026, 4, 3),
+    date(2026, 5, 25), date(2026, 6, 19), date(2026, 7, 3), date(2026, 9, 7),
+    date(2026, 11, 26), date(2026, 12, 25),
+}
 EARLY_CLOSE_2026 = {date(2026, 11, 27), date(2026, 12, 24)}
 OPEN_SEC = 9 * 3600 + 30 * 60
 CLOSE_SEC = 16 * 3600
 EARLY_CLOSE_SEC = 13 * 3600
 
 TF_MS = {"10m": 600_000, "20m": 1_200_000, "25m": 1_500_000,
-         "40m": 2_400_000, "45m": 2_700_000}
+         "40m": 2_400_000, "45m": 2_700_000, "60m": 3_600_000,
+         "2h": 7_200_000, "4h": 14_400_000}
 WARMUP_BARS = 200
 MAKER_FEE = 0.0002
 TAKER_FEE = 0.0005

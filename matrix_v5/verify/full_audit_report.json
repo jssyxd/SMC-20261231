@@ -1,0 +1,220 @@
+{
+  "nautilus": {
+    "coverage": {
+      "rows": 16128,
+      "expected": 16128,
+      "missing": 0,
+      "extra": 0,
+      "dups": 0,
+      "null_cells": 0,
+      "missing_examples": []
+    },
+    "cap": [
+      {
+        "exchange": "okx",
+        "configs": 5882,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "bybit",
+        "configs": 5829,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      }
+    ],
+    "price_checks": [
+      {
+        "exchange": "okx",
+        "60m_exit_px_eq_governed_close": "200/200",
+        "2h_exit_px_eq_governed_close": "200/200",
+        "4h_exit_px_eq_governed_close": "200/200",
+        "m1_existing_nonbar_entry_ts_share": 0.0,
+        "m2_limit_close_nonbar_entry_ts_share": 0.1637,
+        "m3_limit_0.1atr_nonbar_entry_ts_share": 0.7248
+      },
+      {
+        "exchange": "bybit",
+        "60m_exit_px_eq_governed_close": "200/200",
+        "2h_exit_px_eq_governed_close": "200/200",
+        "4h_exit_px_eq_governed_close": "200/200",
+        "m1_existing_nonbar_entry_ts_share": 0.0,
+        "m2_limit_close_nonbar_entry_ts_share": 0.1473,
+        "m3_limit_0.1atr_nonbar_entry_ts_share": 0.7313
+      }
+    ],
+    "provenance": {
+      "okx": {
+        "datasets": 12,
+        "sha_ok": 12,
+        "rows_ok": 12,
+        "manifest_file_sha_ok": null,
+        "rows_consumed": {
+          "strategy": 4318272,
+          "fine": 1208590464
+        },
+        "issues": []
+      },
+      "bybit": {
+        "datasets": 12,
+        "sha_ok": 12,
+        "rows_ok": 12,
+        "manifest_file_sha_ok": null,
+        "rows_consumed": {
+          "strategy": 4318272,
+          "fine": 1196283072
+        },
+        "issues": []
+      }
+    },
+    "trade_vs_summary": [
+      {
+        "exchange": "okx",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 3.410605131648481e-13,
+        "gross_max_diff": 3.410605131648481e-13
+      },
+      {
+        "exchange": "bybit",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 3.410605131648481e-13,
+        "gross_max_diff": 4.547473508864641e-13
+      }
+    ]
+  },
+  "vectorbt": {
+    "coverage": {
+      "rows": 16128,
+      "expected": 16128,
+      "missing": 0,
+      "extra": 0,
+      "dups": 0,
+      "null_cells": 0,
+      "missing_examples": []
+    },
+    "cap": [
+      {
+        "exchange": "okx",
+        "configs": 5882,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "bybit",
+        "configs": 5829,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      }
+    ],
+    "price_checks": [
+      {
+        "exchange": "okx",
+        "60m_exit_px_eq_governed_close": "200/200",
+        "2h_exit_px_eq_governed_close": "200/200",
+        "4h_exit_px_eq_governed_close": "200/200",
+        "m1_existing_nonbar_entry_ts_share": 0.0,
+        "m2_limit_close_nonbar_entry_ts_share": 0.1637,
+        "m3_limit_0.1atr_nonbar_entry_ts_share": 0.7248
+      },
+      {
+        "exchange": "bybit",
+        "60m_exit_px_eq_governed_close": "200/200",
+        "2h_exit_px_eq_governed_close": "200/200",
+        "4h_exit_px_eq_governed_close": "200/200",
+        "m1_existing_nonbar_entry_ts_share": 0.0,
+        "m2_limit_close_nonbar_entry_ts_share": 0.1473,
+        "m3_limit_0.1atr_nonbar_entry_ts_share": 0.7313
+      }
+    ],
+    "provenance": {
+      "okx": {
+        "datasets": 12,
+        "sha_ok": 12,
+        "rows_ok": 12,
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 13356,
+          "fine": 2635458
+        },
+        "issues": []
+      },
+      "bybit": {
+        "datasets": 12,
+        "sha_ok": 12,
+        "rows_ok": 12,
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 13356,
+          "fine": 2577647
+        },
+        "issues": []
+      }
+    },
+    "trade_vs_summary": [
+      {
+        "exchange": "okx",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.2737367544323206e-13,
+        "gross_max_diff": 3.410605131648481e-13
+      },
+      {
+        "exchange": "bybit",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 4.547473508864641e-13,
+        "gross_max_diff": 4.547473508864641e-13
+      }
+    ]
+  },
+  "parity": {
+    "compared": 16128,
+    "n_trades_closed": {
+      "max_abs_diff": 0.0,
+      "within_tol": 16128,
+      "mismatch": 0
+    },
+    "gross_pnl": {
+      "max_abs_diff": 2.2737367544323206e-13,
+      "within_tol": 16128,
+      "mismatch": 0
+    },
+    "fees": {
+      "max_abs_diff": 1.4210854715202004e-14,
+      "within_tol": 16128,
+      "mismatch": 0
+    },
+    "net_pnl_realized": {
+      "max_abs_diff": 2.8421709430404007e-13,
+      "within_tol": 16128,
+      "mismatch": 0
+    },
+    "final_equity": {
+      "max_abs_diff": 9.094947017729282e-13,
+      "within_tol": 16128,
+      "mismatch": 0
+    },
+    "total_net_pnl": {
+      "max_abs_diff": 9.094947017729282e-13,
+      "within_tol": 16128,
+      "mismatch": 0
+    },
+    "mismatch_rows": 0
+  },
+  "ledger_sample": {
+    "sampled": 32,
+    "equal": 32,
+    "diff": 0,
+    "details": []
+  }
+}

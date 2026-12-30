@@ -121,6 +121,21 @@ Bybit 3,599.02）小于 `total_net_pnl`；差额来自切片末未平仓持仓�
 
 ---
 
+## 2.3 v5 扩展（60m/2h/4h）与跨周期分析
+
+v5 矩阵新增 `60m / 2h / 4h`（1,152 配置/交易所/切片；每交易所 8,064 行；
+每引擎 16,128 行；双引擎 16,128/16,128 一致，0 mismatch，最大差 9.09e-13）。
+结果：OKX 正收益 697/1,152，最佳 `us_closed` 60m BTC+ETH+BNB 60 short_only m3
++1,413.97；Bybit 正收益 734/1,152，最佳 `us_closed` 60m BTC+ETH 75 long_short m3
++1,869.99。v5 整体配置池净收益为正（OKX +98,937.63 / Bybit +183,005.79），
+但最佳配置低于 v4 最佳（45m）。
+
+跨周期交易频率—预期收益分析（v3 15m/30m + v4 45m + v5 60m/2h/4h）详见
+`docs/V5_MATRIX_AND_ANALYSIS.md`，数据在 `matrix_v5/compare/`。核心结论：
+1m/5m 高频下手续费（平均 fees/slice 440–937 USDT）远超毛利润，净收益深度为负；
+30m–4h 低频率区间净期望为正，但 2h/4h 交易数少（0.25–0.50 笔/天）、统计噪声大。
+完整报告：`matrix_v5/verify/FINAL_VERIFICATION_REPORT_V5.md`。
+
 ## 3. 仓库结构
 
 ```
@@ -135,13 +150,21 @@ docs/
   WORK_PROCESS.md            # 完整工作过程（数据治理→引擎→修复→v4→审计）
   ARTIFACTS.md               # 所有产物清单、字段 schema、如何读取/复现
   VERIFICATION.md            # 验证门槛、双引擎一致性、独立审计结果
+  V5_MATRIX_AND_ANALYSIS.md  # v5（60m/2h/4h）结果与跨周期交易频率—收益分析
 matrix/
-  SPEC_V4.md                 # 冻结规格
+  SPEC_V4.md                 # v4 冻结规格
   results/                   # 汇总 parquet、1920 排名、边际统计、最佳配置台账、全量交易台账
   engines/                   # 双引擎源码（NautilusTrader / VectorBT v4）
   verify/                    # 独立审计脚本与最终报告
   data_provenance/           # governed 清单/审计/暖机审计快照
   spec/SPEC_V4.md
+matrix_v5/
+  spec/SPEC_V5.md            # v5 冻结规格
+  results/                   # v5 8,064×2 行摘要、1152 排名、边际统计、全量交易台账
+  compare/                   # 跨周期交易频率—收益分析 CSV + 双引擎宽表
+  engines/                   # 双引擎源码 v5
+  verify/                    # v5 独立审计报告与脚本
+  data_provenance/           # v5 governed 清单/审计/暖机审计快照
 requirements.txt
 ```
 
