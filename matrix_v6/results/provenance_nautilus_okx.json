@@ -1,0 +1,1155 @@
+{
+  "exchange": "okx",
+  "engine": "nautilus",
+  "spec": "SPEC_V6.md section 5",
+  "manifest_path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v6\\manifest.json",
+  "manifest_created_utc": "2026-12-31",
+  "manifest_dataset_count": 66,
+  "slices": [
+    "2026-09-15_2026-09-30",
+    "2026-10-01_2026-10-15",
+    "2026-10-16_2026-10-31",
+    "2026-11-01_2026-11-15",
+    "2026-11-16_2026-11-30",
+    "2026-12-01_2026-12-15",
+    "2026-12-16_2026-12-30"
+  ],
+  "slice_windows": {
+    "2026-09-15_2026-09-30": [
+      "2026-09-15 00:00:00+00:00",
+      "2026-09-30 23:59:00+00:00"
+    ],
+    "2026-10-01_2026-10-15": [
+      "2026-10-01 00:00:00+00:00",
+      "2026-10-15 23:59:00+00:00"
+    ],
+    "2026-10-16_2026-10-31": [
+      "2026-10-16 00:00:00+00:00",
+      "2026-10-31 23:59:00+00:00"
+    ],
+    "2026-11-01_2026-11-15": [
+      "2026-11-01 00:00:00+00:00",
+      "2026-11-15 23:59:00+00:00"
+    ],
+    "2026-11-16_2026-11-30": [
+      "2026-11-16 00:00:00+00:00",
+      "2026-11-30 23:59:00+00:00"
+    ],
+    "2026-12-01_2026-12-15": [
+      "2026-12-01 00:00:00+00:00",
+      "2026-12-15 23:59:00+00:00"
+    ],
+    "2026-12-16_2026-12-30": [
+      "2026-12-16 00:00:00+00:00",
+      "2026-12-29 23:59:00+00:00"
+    ]
+  },
+  "datasets": [
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/10m",
+      "key": "okx/BNB-USDT-SWAP/10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/10m/BNB-USDT-SWAP_10m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/10m/BNB-USDT-SWAP_10m.parquet",
+      "sha256": "7bf0fc72097f9859916de6b1f572324a3994d0e1a76f2b0e3142aaaade94889c",
+      "manifest_sha256": "7bf0fc72097f9859916de6b1f572324a3994d0e1a76f2b0e3142aaaade94889c",
+      "rows": 52272,
+      "manifest_rows": 52272,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 2504,
+        "2026-10-01_2026-10-15": 2360,
+        "2026-10-16_2026-10-31": 2504,
+        "2026-11-01_2026-11-15": 2360,
+        "2026-11-16_2026-11-30": 2360,
+        "2026-12-01_2026-12-15": 2360,
+        "2026-12-16_2026-12-30": 2216
+      },
+      "rows_consumed_strategy": 799872,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 120192,
+        "2026-10-01_2026-10-15": 113280,
+        "2026-10-16_2026-10-31": 120192,
+        "2026-11-01_2026-11-15": 113280,
+        "2026-11-16_2026-11-30": 113280,
+        "2026-12-01_2026-12-15": 113280,
+        "2026-12-16_2026-12-30": 106368
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/1d",
+      "key": "okx/BNB-USDT-SWAP/1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/1d/BNB-USDT-SWAP_1d.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/1d/BNB-USDT-SWAP_1d.parquet",
+      "sha256": "25add13d9a45ea3a1e27b4104c1994eab6e0e0016a61c2800032e79533f0eb89",
+      "manifest_sha256": "25add13d9a45ea3a1e27b4104c1994eab6e0e0016a61c2800032e79533f0eb89",
+      "rows": 363,
+      "manifest_rows": 363,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 216,
+        "2026-10-01_2026-10-15": 215,
+        "2026-10-16_2026-10-31": 216,
+        "2026-11-01_2026-11-15": 215,
+        "2026-11-16_2026-11-30": 215,
+        "2026-12-01_2026-12-15": 215,
+        "2026-12-16_2026-12-30": 214
+      },
+      "rows_consumed_strategy": 72288,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 10368,
+        "2026-10-01_2026-10-15": 10320,
+        "2026-10-16_2026-10-31": 10368,
+        "2026-11-01_2026-11-15": 10320,
+        "2026-11-16_2026-11-30": 10320,
+        "2026-12-01_2026-12-15": 10320,
+        "2026-12-16_2026-12-30": 10272
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/1m",
+      "key": "okx/BNB-USDT-SWAP/1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/1m/BNB-USDT-SWAP_1m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/1m/BNB-USDT-SWAP_1m.parquet",
+      "sha256": "38a4d040e1be32aa02ba9967cd5a9f7c56926a02066cdd3a3516c85d3bd7cec4",
+      "manifest_sha256": "38a4d040e1be32aa02ba9967cd5a9f7c56926a02066cdd3a3516c85d3bd7cec4",
+      "rows": 172709,
+      "manifest_rows": 172709,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 23184,
+        "2026-10-01_2026-10-15": 21800,
+        "2026-10-16_2026-10-31": 23240,
+        "2026-11-01_2026-11-15": 21800,
+        "2026-11-16_2026-11-30": 21800,
+        "2026-12-01_2026-12-15": 21800,
+        "2026-12-16_2026-12-30": 20360
+      },
+      "rows_consumed_strategy": 7391232,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 1112832,
+        "2026-10-01_2026-10-15": 1046400,
+        "2026-10-16_2026-10-31": 1115520,
+        "2026-11-01_2026-11-15": 1046400,
+        "2026-11-16_2026-11-30": 1046400,
+        "2026-12-01_2026-12-15": 1046400,
+        "2026-12-16_2026-12-30": 977280
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/20m",
+      "key": "okx/BNB-USDT-SWAP/20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/20m/BNB-USDT-SWAP_20m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/20m/BNB-USDT-SWAP_20m.parquet",
+      "sha256": "0a7d03cb2a587be3e58041d194125c048e2ccd822ea2a7285c40e2a72bd22a0e",
+      "manifest_sha256": "0a7d03cb2a587be3e58041d194125c048e2ccd822ea2a7285c40e2a72bd22a0e",
+      "rows": 26136,
+      "manifest_rows": 26136,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1352,
+        "2026-10-01_2026-10-15": 1280,
+        "2026-10-16_2026-10-31": 1352,
+        "2026-11-01_2026-11-15": 1280,
+        "2026-11-16_2026-11-30": 1280,
+        "2026-12-01_2026-12-15": 1280,
+        "2026-12-16_2026-12-30": 1208
+      },
+      "rows_consumed_strategy": 433536,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 64896,
+        "2026-10-01_2026-10-15": 61440,
+        "2026-10-16_2026-10-31": 64896,
+        "2026-11-01_2026-11-15": 61440,
+        "2026-11-16_2026-11-30": 61440,
+        "2026-12-01_2026-12-15": 61440,
+        "2026-12-16_2026-12-30": 57984
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/2h",
+      "key": "okx/BNB-USDT-SWAP/2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/2h/BNB-USDT-SWAP_2h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/2h/BNB-USDT-SWAP_2h.parquet",
+      "sha256": "dc0a010458c946bbd2aeebea13cd3abaf46179612041396391f7ddaeea03b215",
+      "manifest_sha256": "dc0a010458c946bbd2aeebea13cd3abaf46179612041396391f7ddaeea03b215",
+      "rows": 4356,
+      "manifest_rows": 4356,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 392,
+        "2026-10-01_2026-10-15": 380,
+        "2026-10-16_2026-10-31": 392,
+        "2026-11-01_2026-11-15": 380,
+        "2026-11-16_2026-11-30": 380,
+        "2026-12-01_2026-12-15": 380,
+        "2026-12-16_2026-12-30": 368
+      },
+      "rows_consumed_strategy": 128256,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 18816,
+        "2026-10-01_2026-10-15": 18240,
+        "2026-10-16_2026-10-31": 18816,
+        "2026-11-01_2026-11-15": 18240,
+        "2026-11-16_2026-11-30": 18240,
+        "2026-12-01_2026-12-15": 18240,
+        "2026-12-16_2026-12-30": 17664
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/30m",
+      "key": "okx/BNB-USDT-SWAP/30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/30m/BNB-USDT-SWAP_30m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/30m/BNB-USDT-SWAP_30m.parquet",
+      "sha256": "c094ff43f06bd4413dd83974008bceec05aaf36c20c69ec13962e9764092436f",
+      "manifest_sha256": "c094ff43f06bd4413dd83974008bceec05aaf36c20c69ec13962e9764092436f",
+      "rows": 17424,
+      "manifest_rows": 17424,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 968,
+        "2026-10-01_2026-10-15": 920,
+        "2026-10-16_2026-10-31": 968,
+        "2026-11-01_2026-11-15": 920,
+        "2026-11-16_2026-11-30": 920,
+        "2026-12-01_2026-12-15": 920,
+        "2026-12-16_2026-12-30": 872
+      },
+      "rows_consumed_strategy": 311424,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 46464,
+        "2026-10-01_2026-10-15": 44160,
+        "2026-10-16_2026-10-31": 46464,
+        "2026-11-01_2026-11-15": 44160,
+        "2026-11-16_2026-11-30": 44160,
+        "2026-12-01_2026-12-15": 44160,
+        "2026-12-16_2026-12-30": 41856
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/45m",
+      "key": "okx/BNB-USDT-SWAP/45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/45m/BNB-USDT-SWAP_45m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/45m/BNB-USDT-SWAP_45m.parquet",
+      "sha256": "21bc1e2af433d42f4fd7dc58bcd4f702ffb94ef9dbaffb61bae13b1ca4909a92",
+      "manifest_sha256": "21bc1e2af433d42f4fd7dc58bcd4f702ffb94ef9dbaffb61bae13b1ca4909a92",
+      "rows": 11616,
+      "manifest_rows": 11616,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 712,
+        "2026-10-01_2026-10-15": 680,
+        "2026-10-16_2026-10-31": 712,
+        "2026-11-01_2026-11-15": 680,
+        "2026-11-16_2026-11-30": 680,
+        "2026-12-01_2026-12-15": 680,
+        "2026-12-16_2026-12-30": 648
+      },
+      "rows_consumed_strategy": 460032,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 68352,
+        "2026-10-01_2026-10-15": 65280,
+        "2026-10-16_2026-10-31": 68352,
+        "2026-11-01_2026-11-15": 65280,
+        "2026-11-16_2026-11-30": 65280,
+        "2026-12-01_2026-12-15": 65280,
+        "2026-12-16_2026-12-30": 62208
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/4h",
+      "key": "okx/BNB-USDT-SWAP/4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/4h/BNB-USDT-SWAP_4h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/4h/BNB-USDT-SWAP_4h.parquet",
+      "sha256": "70b579f215b50354f78cf2b7276ac33d1f87738d7df914526fc5ca10e5c1ed09",
+      "manifest_sha256": "70b579f215b50354f78cf2b7276ac33d1f87738d7df914526fc5ca10e5c1ed09",
+      "rows": 2178,
+      "manifest_rows": 2178,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 296,
+        "2026-10-01_2026-10-15": 290,
+        "2026-10-16_2026-10-31": 296,
+        "2026-11-01_2026-11-15": 290,
+        "2026-11-16_2026-11-30": 290,
+        "2026-12-01_2026-12-15": 290,
+        "2026-12-16_2026-12-30": 284
+      },
+      "rows_consumed_strategy": 97728,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 14208,
+        "2026-10-01_2026-10-15": 13920,
+        "2026-10-16_2026-10-31": 14208,
+        "2026-11-01_2026-11-15": 13920,
+        "2026-11-16_2026-11-30": 13920,
+        "2026-12-01_2026-12-15": 13920,
+        "2026-12-16_2026-12-30": 13632
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/5m",
+      "key": "okx/BNB-USDT-SWAP/5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/5m/BNB-USDT-SWAP_5m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/5m/BNB-USDT-SWAP_5m.parquet",
+      "sha256": "e425ffec0831c11d8a0c7a80b1533152bfed2b09e3ecc4df34c52be5ec547b8a",
+      "manifest_sha256": "e425ffec0831c11d8a0c7a80b1533152bfed2b09e3ecc4df34c52be5ec547b8a",
+      "rows": 104544,
+      "manifest_rows": 104544,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 4808,
+        "2026-10-01_2026-10-15": 4520,
+        "2026-10-16_2026-10-31": 4808,
+        "2026-11-01_2026-11-15": 4520,
+        "2026-11-16_2026-11-30": 4520,
+        "2026-12-01_2026-12-15": 4520,
+        "2026-12-16_2026-12-30": 4232
+      },
+      "rows_consumed_strategy": 1532544,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 230784,
+        "2026-10-01_2026-10-15": 216960,
+        "2026-10-16_2026-10-31": 230784,
+        "2026-11-01_2026-11-15": 216960,
+        "2026-11-16_2026-11-30": 216960,
+        "2026-12-01_2026-12-15": 216960,
+        "2026-12-16_2026-12-30": 203136
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/60m",
+      "key": "okx/BNB-USDT-SWAP/60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/60m/BNB-USDT-SWAP_60m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/60m/BNB-USDT-SWAP_60m.parquet",
+      "sha256": "f6db1b73ac5d66c355f16ce3efde9928ada0c1152eea179da4b8b8be0fa746ff",
+      "manifest_sha256": "f6db1b73ac5d66c355f16ce3efde9928ada0c1152eea179da4b8b8be0fa746ff",
+      "rows": 8712,
+      "manifest_rows": 8712,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 584,
+        "2026-10-01_2026-10-15": 560,
+        "2026-10-16_2026-10-31": 584,
+        "2026-11-01_2026-11-15": 560,
+        "2026-11-16_2026-11-30": 560,
+        "2026-12-01_2026-12-15": 560,
+        "2026-12-16_2026-12-30": 536
+      },
+      "rows_consumed_strategy": 378624,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 56064,
+        "2026-10-01_2026-10-15": 53760,
+        "2026-10-16_2026-10-31": 56064,
+        "2026-11-01_2026-11-15": 53760,
+        "2026-11-16_2026-11-30": 53760,
+        "2026-12-01_2026-12-15": 53760,
+        "2026-12-16_2026-12-30": 51456
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/10m",
+      "key": "okx/BTC-USDT-SWAP/10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/10m/BTC-USDT-SWAP_10m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/10m/BTC-USDT-SWAP_10m.parquet",
+      "sha256": "ae61d027641f26414f51f008a08fceef73b62c91d6a30c537b10df7d34bc285c",
+      "manifest_sha256": "ae61d027641f26414f51f008a08fceef73b62c91d6a30c537b10df7d34bc285c",
+      "rows": 52272,
+      "manifest_rows": 52272,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 2504,
+        "2026-10-01_2026-10-15": 2360,
+        "2026-10-16_2026-10-31": 2504,
+        "2026-11-01_2026-11-15": 2360,
+        "2026-11-16_2026-11-30": 2360,
+        "2026-12-01_2026-12-15": 2360,
+        "2026-12-16_2026-12-30": 2216
+      },
+      "rows_consumed_strategy": 2399616,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 360576,
+        "2026-10-01_2026-10-15": 339840,
+        "2026-10-16_2026-10-31": 360576,
+        "2026-11-01_2026-11-15": 339840,
+        "2026-11-16_2026-11-30": 339840,
+        "2026-12-01_2026-12-15": 339840,
+        "2026-12-16_2026-12-30": 319104
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/1d",
+      "key": "okx/BTC-USDT-SWAP/1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/1d/BTC-USDT-SWAP_1d.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/1d/BTC-USDT-SWAP_1d.parquet",
+      "sha256": "8f345d5b6388692eda5cb28d48ae73959ea119074a468e632321886c9bc6e071",
+      "manifest_sha256": "8f345d5b6388692eda5cb28d48ae73959ea119074a468e632321886c9bc6e071",
+      "rows": 363,
+      "manifest_rows": 363,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 216,
+        "2026-10-01_2026-10-15": 215,
+        "2026-10-16_2026-10-31": 216,
+        "2026-11-01_2026-11-15": 215,
+        "2026-11-16_2026-11-30": 215,
+        "2026-12-01_2026-12-15": 215,
+        "2026-12-16_2026-12-30": 214
+      },
+      "rows_consumed_strategy": 216864,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 31104,
+        "2026-10-01_2026-10-15": 30960,
+        "2026-10-16_2026-10-31": 31104,
+        "2026-11-01_2026-11-15": 30960,
+        "2026-11-16_2026-11-30": 30960,
+        "2026-12-01_2026-12-15": 30960,
+        "2026-12-16_2026-12-30": 30816
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/1m",
+      "key": "okx/BTC-USDT-SWAP/1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/1m/BTC-USDT-SWAP_1m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/1m/BTC-USDT-SWAP_1m.parquet",
+      "sha256": "a59fe534f5255e3b95d88f7e42fd4be4edf44b9a032f60b0a98660fd81ebb415",
+      "manifest_sha256": "a59fe534f5255e3b95d88f7e42fd4be4edf44b9a032f60b0a98660fd81ebb415",
+      "rows": 172796,
+      "manifest_rows": 172796,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 23237,
+        "2026-10-01_2026-10-15": 21800,
+        "2026-10-16_2026-10-31": 23240,
+        "2026-11-01_2026-11-15": 21800,
+        "2026-11-16_2026-11-30": 21800,
+        "2026-12-01_2026-12-15": 21800,
+        "2026-12-16_2026-12-30": 20360
+      },
+      "rows_consumed_strategy": 22181328,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 3346128,
+        "2026-10-01_2026-10-15": 3139200,
+        "2026-10-16_2026-10-31": 3346560,
+        "2026-11-01_2026-11-15": 3139200,
+        "2026-11-16_2026-11-30": 3139200,
+        "2026-12-01_2026-12-15": 3139200,
+        "2026-12-16_2026-12-30": 2931840
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/20m",
+      "key": "okx/BTC-USDT-SWAP/20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/20m/BTC-USDT-SWAP_20m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/20m/BTC-USDT-SWAP_20m.parquet",
+      "sha256": "80dac20a90c9e2053fd873e1c5129dad3524bad264798158f7a25d63a5137871",
+      "manifest_sha256": "80dac20a90c9e2053fd873e1c5129dad3524bad264798158f7a25d63a5137871",
+      "rows": 26136,
+      "manifest_rows": 26136,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1352,
+        "2026-10-01_2026-10-15": 1280,
+        "2026-10-16_2026-10-31": 1352,
+        "2026-11-01_2026-11-15": 1280,
+        "2026-11-16_2026-11-30": 1280,
+        "2026-12-01_2026-12-15": 1280,
+        "2026-12-16_2026-12-30": 1208
+      },
+      "rows_consumed_strategy": 1300608,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 194688,
+        "2026-10-01_2026-10-15": 184320,
+        "2026-10-16_2026-10-31": 194688,
+        "2026-11-01_2026-11-15": 184320,
+        "2026-11-16_2026-11-30": 184320,
+        "2026-12-01_2026-12-15": 184320,
+        "2026-12-16_2026-12-30": 173952
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/2h",
+      "key": "okx/BTC-USDT-SWAP/2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/2h/BTC-USDT-SWAP_2h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/2h/BTC-USDT-SWAP_2h.parquet",
+      "sha256": "7ae99df4bcb553f9bb562bf567dff1419c08f292d5c1ef9a7b0829e0879307a7",
+      "manifest_sha256": "7ae99df4bcb553f9bb562bf567dff1419c08f292d5c1ef9a7b0829e0879307a7",
+      "rows": 4356,
+      "manifest_rows": 4356,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 392,
+        "2026-10-01_2026-10-15": 380,
+        "2026-10-16_2026-10-31": 392,
+        "2026-11-01_2026-11-15": 380,
+        "2026-11-16_2026-11-30": 380,
+        "2026-12-01_2026-12-15": 380,
+        "2026-12-16_2026-12-30": 368
+      },
+      "rows_consumed_strategy": 384768,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 56448,
+        "2026-10-01_2026-10-15": 54720,
+        "2026-10-16_2026-10-31": 56448,
+        "2026-11-01_2026-11-15": 54720,
+        "2026-11-16_2026-11-30": 54720,
+        "2026-12-01_2026-12-15": 54720,
+        "2026-12-16_2026-12-30": 52992
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/30m",
+      "key": "okx/BTC-USDT-SWAP/30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/30m/BTC-USDT-SWAP_30m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/30m/BTC-USDT-SWAP_30m.parquet",
+      "sha256": "47b13f963033b607b7d271e697c5532ce4df955d5a31a3df1ac085de98ec15ab",
+      "manifest_sha256": "47b13f963033b607b7d271e697c5532ce4df955d5a31a3df1ac085de98ec15ab",
+      "rows": 17424,
+      "manifest_rows": 17424,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 968,
+        "2026-10-01_2026-10-15": 920,
+        "2026-10-16_2026-10-31": 968,
+        "2026-11-01_2026-11-15": 920,
+        "2026-11-16_2026-11-30": 920,
+        "2026-12-01_2026-12-15": 920,
+        "2026-12-16_2026-12-30": 872
+      },
+      "rows_consumed_strategy": 934272,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 139392,
+        "2026-10-01_2026-10-15": 132480,
+        "2026-10-16_2026-10-31": 139392,
+        "2026-11-01_2026-11-15": 132480,
+        "2026-11-16_2026-11-30": 132480,
+        "2026-12-01_2026-12-15": 132480,
+        "2026-12-16_2026-12-30": 125568
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/45m",
+      "key": "okx/BTC-USDT-SWAP/45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/45m/BTC-USDT-SWAP_45m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/45m/BTC-USDT-SWAP_45m.parquet",
+      "sha256": "668b36a6662d44515d99116adc7abc55066a066cea52718332eba4404167b48c",
+      "manifest_sha256": "668b36a6662d44515d99116adc7abc55066a066cea52718332eba4404167b48c",
+      "rows": 11616,
+      "manifest_rows": 11616,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 712,
+        "2026-10-01_2026-10-15": 680,
+        "2026-10-16_2026-10-31": 712,
+        "2026-11-01_2026-11-15": 680,
+        "2026-11-16_2026-11-30": 680,
+        "2026-12-01_2026-12-15": 680,
+        "2026-12-16_2026-12-30": 648
+      },
+      "rows_consumed_strategy": 1380096,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 205056,
+        "2026-10-01_2026-10-15": 195840,
+        "2026-10-16_2026-10-31": 205056,
+        "2026-11-01_2026-11-15": 195840,
+        "2026-11-16_2026-11-30": 195840,
+        "2026-12-01_2026-12-15": 195840,
+        "2026-12-16_2026-12-30": 186624
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/4h",
+      "key": "okx/BTC-USDT-SWAP/4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/4h/BTC-USDT-SWAP_4h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/4h/BTC-USDT-SWAP_4h.parquet",
+      "sha256": "d05ba4b0292dbda9728933c871e85cab8c7f3f35287c9b99cfadc7b0436b3da4",
+      "manifest_sha256": "d05ba4b0292dbda9728933c871e85cab8c7f3f35287c9b99cfadc7b0436b3da4",
+      "rows": 2178,
+      "manifest_rows": 2178,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 296,
+        "2026-10-01_2026-10-15": 290,
+        "2026-10-16_2026-10-31": 296,
+        "2026-11-01_2026-11-15": 290,
+        "2026-11-16_2026-11-30": 290,
+        "2026-12-01_2026-12-15": 290,
+        "2026-12-16_2026-12-30": 284
+      },
+      "rows_consumed_strategy": 293184,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 42624,
+        "2026-10-01_2026-10-15": 41760,
+        "2026-10-16_2026-10-31": 42624,
+        "2026-11-01_2026-11-15": 41760,
+        "2026-11-16_2026-11-30": 41760,
+        "2026-12-01_2026-12-15": 41760,
+        "2026-12-16_2026-12-30": 40896
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/5m",
+      "key": "okx/BTC-USDT-SWAP/5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/5m/BTC-USDT-SWAP_5m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/5m/BTC-USDT-SWAP_5m.parquet",
+      "sha256": "8c5ba5aeba0fa479011bbe440d093d21eee514f48a4d3c84fc67d5cea41ec85e",
+      "manifest_sha256": "8c5ba5aeba0fa479011bbe440d093d21eee514f48a4d3c84fc67d5cea41ec85e",
+      "rows": 104544,
+      "manifest_rows": 104544,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 4808,
+        "2026-10-01_2026-10-15": 4520,
+        "2026-10-16_2026-10-31": 4808,
+        "2026-11-01_2026-11-15": 4520,
+        "2026-11-16_2026-11-30": 4520,
+        "2026-12-01_2026-12-15": 4520,
+        "2026-12-16_2026-12-30": 4232
+      },
+      "rows_consumed_strategy": 4597632,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 692352,
+        "2026-10-01_2026-10-15": 650880,
+        "2026-10-16_2026-10-31": 692352,
+        "2026-11-01_2026-11-15": 650880,
+        "2026-11-16_2026-11-30": 650880,
+        "2026-12-01_2026-12-15": 650880,
+        "2026-12-16_2026-12-30": 609408
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/60m",
+      "key": "okx/BTC-USDT-SWAP/60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/60m/BTC-USDT-SWAP_60m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/60m/BTC-USDT-SWAP_60m.parquet",
+      "sha256": "1a1236b07f39e5b6392d43df750c1c828ae87b066bb3c85449ae536e2d30d81c",
+      "manifest_sha256": "1a1236b07f39e5b6392d43df750c1c828ae87b066bb3c85449ae536e2d30d81c",
+      "rows": 8712,
+      "manifest_rows": 8712,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 584,
+        "2026-10-01_2026-10-15": 560,
+        "2026-10-16_2026-10-31": 584,
+        "2026-11-01_2026-11-15": 560,
+        "2026-11-16_2026-11-30": 560,
+        "2026-12-01_2026-12-15": 560,
+        "2026-12-16_2026-12-30": 536
+      },
+      "rows_consumed_strategy": 1135872,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 168192,
+        "2026-10-01_2026-10-15": 161280,
+        "2026-10-16_2026-10-31": 168192,
+        "2026-11-01_2026-11-15": 161280,
+        "2026-11-16_2026-11-30": 161280,
+        "2026-12-01_2026-12-15": 161280,
+        "2026-12-16_2026-12-30": 154368
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/10m",
+      "key": "okx/ETH-USDT-SWAP/10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/10m/ETH-USDT-SWAP_10m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/10m/ETH-USDT-SWAP_10m.parquet",
+      "sha256": "ab8359b6ebf06c58ea7c0f704e1982060f1b214b259125fb97e33360e322fbbc",
+      "manifest_sha256": "ab8359b6ebf06c58ea7c0f704e1982060f1b214b259125fb97e33360e322fbbc",
+      "rows": 52272,
+      "manifest_rows": 52272,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 2504,
+        "2026-10-01_2026-10-15": 2360,
+        "2026-10-16_2026-10-31": 2504,
+        "2026-11-01_2026-11-15": 2360,
+        "2026-11-16_2026-11-30": 2360,
+        "2026-12-01_2026-12-15": 2360,
+        "2026-12-16_2026-12-30": 2216
+      },
+      "rows_consumed_strategy": 2399616,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 360576,
+        "2026-10-01_2026-10-15": 339840,
+        "2026-10-16_2026-10-31": 360576,
+        "2026-11-01_2026-11-15": 339840,
+        "2026-11-16_2026-11-30": 339840,
+        "2026-12-01_2026-12-15": 339840,
+        "2026-12-16_2026-12-30": 319104
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/1d",
+      "key": "okx/ETH-USDT-SWAP/1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/1d/ETH-USDT-SWAP_1d.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/1d/ETH-USDT-SWAP_1d.parquet",
+      "sha256": "40f02c5eebf6762981bd17ed7aa4c86f9524003954fbc6c458b4c29881751d99",
+      "manifest_sha256": "40f02c5eebf6762981bd17ed7aa4c86f9524003954fbc6c458b4c29881751d99",
+      "rows": 363,
+      "manifest_rows": 363,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 216,
+        "2026-10-01_2026-10-15": 215,
+        "2026-10-16_2026-10-31": 216,
+        "2026-11-01_2026-11-15": 215,
+        "2026-11-16_2026-11-30": 215,
+        "2026-12-01_2026-12-15": 215,
+        "2026-12-16_2026-12-30": 214
+      },
+      "rows_consumed_strategy": 216864,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 31104,
+        "2026-10-01_2026-10-15": 30960,
+        "2026-10-16_2026-10-31": 31104,
+        "2026-11-01_2026-11-15": 30960,
+        "2026-11-16_2026-11-30": 30960,
+        "2026-12-01_2026-12-15": 30960,
+        "2026-12-16_2026-12-30": 30816
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/1m",
+      "key": "okx/ETH-USDT-SWAP/1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/1m/ETH-USDT-SWAP_1m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/1m/ETH-USDT-SWAP_1m.parquet",
+      "sha256": "eb09dff56ce66a219480a5e9aad7b0204373665981e63a2adcbbba9b8131bbf6",
+      "manifest_sha256": "eb09dff56ce66a219480a5e9aad7b0204373665981e63a2adcbbba9b8131bbf6",
+      "rows": 172796,
+      "manifest_rows": 172796,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 23237,
+        "2026-10-01_2026-10-15": 21800,
+        "2026-10-16_2026-10-31": 23240,
+        "2026-11-01_2026-11-15": 21800,
+        "2026-11-16_2026-11-30": 21800,
+        "2026-12-01_2026-12-15": 21800,
+        "2026-12-16_2026-12-30": 20360
+      },
+      "rows_consumed_strategy": 22181328,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 3346128,
+        "2026-10-01_2026-10-15": 3139200,
+        "2026-10-16_2026-10-31": 3346560,
+        "2026-11-01_2026-11-15": 3139200,
+        "2026-11-16_2026-11-30": 3139200,
+        "2026-12-01_2026-12-15": 3139200,
+        "2026-12-16_2026-12-30": 2931840
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/20m",
+      "key": "okx/ETH-USDT-SWAP/20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/20m/ETH-USDT-SWAP_20m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/20m/ETH-USDT-SWAP_20m.parquet",
+      "sha256": "8c398ff3d90c7834b98d6a49017f059084c00276f5212e8a65abf7f0373d242b",
+      "manifest_sha256": "8c398ff3d90c7834b98d6a49017f059084c00276f5212e8a65abf7f0373d242b",
+      "rows": 26136,
+      "manifest_rows": 26136,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1352,
+        "2026-10-01_2026-10-15": 1280,
+        "2026-10-16_2026-10-31": 1352,
+        "2026-11-01_2026-11-15": 1280,
+        "2026-11-16_2026-11-30": 1280,
+        "2026-12-01_2026-12-15": 1280,
+        "2026-12-16_2026-12-30": 1208
+      },
+      "rows_consumed_strategy": 1300608,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 194688,
+        "2026-10-01_2026-10-15": 184320,
+        "2026-10-16_2026-10-31": 194688,
+        "2026-11-01_2026-11-15": 184320,
+        "2026-11-16_2026-11-30": 184320,
+        "2026-12-01_2026-12-15": 184320,
+        "2026-12-16_2026-12-30": 173952
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/2h",
+      "key": "okx/ETH-USDT-SWAP/2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/2h/ETH-USDT-SWAP_2h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/2h/ETH-USDT-SWAP_2h.parquet",
+      "sha256": "be526015262487f855300962feec5297c20de085fdb7a697369f185672b73bdc",
+      "manifest_sha256": "be526015262487f855300962feec5297c20de085fdb7a697369f185672b73bdc",
+      "rows": 4356,
+      "manifest_rows": 4356,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 392,
+        "2026-10-01_2026-10-15": 380,
+        "2026-10-16_2026-10-31": 392,
+        "2026-11-01_2026-11-15": 380,
+        "2026-11-16_2026-11-30": 380,
+        "2026-12-01_2026-12-15": 380,
+        "2026-12-16_2026-12-30": 368
+      },
+      "rows_consumed_strategy": 384768,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 56448,
+        "2026-10-01_2026-10-15": 54720,
+        "2026-10-16_2026-10-31": 56448,
+        "2026-11-01_2026-11-15": 54720,
+        "2026-11-16_2026-11-30": 54720,
+        "2026-12-01_2026-12-15": 54720,
+        "2026-12-16_2026-12-30": 52992
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/30m",
+      "key": "okx/ETH-USDT-SWAP/30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/30m/ETH-USDT-SWAP_30m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/30m/ETH-USDT-SWAP_30m.parquet",
+      "sha256": "6d5fc485d9a9dd2a48a70a413739f397b11344cc97c336627ff74e8661d7ca0d",
+      "manifest_sha256": "6d5fc485d9a9dd2a48a70a413739f397b11344cc97c336627ff74e8661d7ca0d",
+      "rows": 17424,
+      "manifest_rows": 17424,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 968,
+        "2026-10-01_2026-10-15": 920,
+        "2026-10-16_2026-10-31": 968,
+        "2026-11-01_2026-11-15": 920,
+        "2026-11-16_2026-11-30": 920,
+        "2026-12-01_2026-12-15": 920,
+        "2026-12-16_2026-12-30": 872
+      },
+      "rows_consumed_strategy": 934272,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 139392,
+        "2026-10-01_2026-10-15": 132480,
+        "2026-10-16_2026-10-31": 139392,
+        "2026-11-01_2026-11-15": 132480,
+        "2026-11-16_2026-11-30": 132480,
+        "2026-12-01_2026-12-15": 132480,
+        "2026-12-16_2026-12-30": 125568
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/45m",
+      "key": "okx/ETH-USDT-SWAP/45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/45m/ETH-USDT-SWAP_45m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/45m/ETH-USDT-SWAP_45m.parquet",
+      "sha256": "6d214e6bb61faa4a66c8ffc0c275dd6c1cc6d0366a778eccc81a0d052eb2c57d",
+      "manifest_sha256": "6d214e6bb61faa4a66c8ffc0c275dd6c1cc6d0366a778eccc81a0d052eb2c57d",
+      "rows": 11616,
+      "manifest_rows": 11616,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 712,
+        "2026-10-01_2026-10-15": 680,
+        "2026-10-16_2026-10-31": 712,
+        "2026-11-01_2026-11-15": 680,
+        "2026-11-16_2026-11-30": 680,
+        "2026-12-01_2026-12-15": 680,
+        "2026-12-16_2026-12-30": 648
+      },
+      "rows_consumed_strategy": 1380096,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 205056,
+        "2026-10-01_2026-10-15": 195840,
+        "2026-10-16_2026-10-31": 205056,
+        "2026-11-01_2026-11-15": 195840,
+        "2026-11-16_2026-11-30": 195840,
+        "2026-12-01_2026-12-15": 195840,
+        "2026-12-16_2026-12-30": 186624
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/4h",
+      "key": "okx/ETH-USDT-SWAP/4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/4h/ETH-USDT-SWAP_4h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/4h/ETH-USDT-SWAP_4h.parquet",
+      "sha256": "9f0a416c30a8ab5416c5402f9a1f68adc208f407d783594daddd162877c4532a",
+      "manifest_sha256": "9f0a416c30a8ab5416c5402f9a1f68adc208f407d783594daddd162877c4532a",
+      "rows": 2178,
+      "manifest_rows": 2178,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 296,
+        "2026-10-01_2026-10-15": 290,
+        "2026-10-16_2026-10-31": 296,
+        "2026-11-01_2026-11-15": 290,
+        "2026-11-16_2026-11-30": 290,
+        "2026-12-01_2026-12-15": 290,
+        "2026-12-16_2026-12-30": 284
+      },
+      "rows_consumed_strategy": 293184,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 42624,
+        "2026-10-01_2026-10-15": 41760,
+        "2026-10-16_2026-10-31": 42624,
+        "2026-11-01_2026-11-15": 41760,
+        "2026-11-16_2026-11-30": 41760,
+        "2026-12-01_2026-12-15": 41760,
+        "2026-12-16_2026-12-30": 40896
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/5m",
+      "key": "okx/ETH-USDT-SWAP/5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/5m/ETH-USDT-SWAP_5m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/5m/ETH-USDT-SWAP_5m.parquet",
+      "sha256": "ecdc0a5396cb9508c19790f4f6495d62c9bb6b5542ffca56e144d93145c6d8f5",
+      "manifest_sha256": "ecdc0a5396cb9508c19790f4f6495d62c9bb6b5542ffca56e144d93145c6d8f5",
+      "rows": 104544,
+      "manifest_rows": 104544,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 4808,
+        "2026-10-01_2026-10-15": 4520,
+        "2026-10-16_2026-10-31": 4808,
+        "2026-11-01_2026-11-15": 4520,
+        "2026-11-16_2026-11-30": 4520,
+        "2026-12-01_2026-12-15": 4520,
+        "2026-12-16_2026-12-30": 4232
+      },
+      "rows_consumed_strategy": 4597632,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 692352,
+        "2026-10-01_2026-10-15": 650880,
+        "2026-10-16_2026-10-31": 692352,
+        "2026-11-01_2026-11-15": 650880,
+        "2026-11-16_2026-11-30": 650880,
+        "2026-12-01_2026-12-15": 650880,
+        "2026-12-16_2026-12-30": 609408
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/60m",
+      "key": "okx/ETH-USDT-SWAP/60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/60m/ETH-USDT-SWAP_60m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/60m/ETH-USDT-SWAP_60m.parquet",
+      "sha256": "6904b0a9470d5b37d2d04479409a3b62986dcf7008668692599b2e0dea6c06f8",
+      "manifest_sha256": "6904b0a9470d5b37d2d04479409a3b62986dcf7008668692599b2e0dea6c06f8",
+      "rows": 8712,
+      "manifest_rows": 8712,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 584,
+        "2026-10-01_2026-10-15": 560,
+        "2026-10-16_2026-10-31": 584,
+        "2026-11-01_2026-11-15": 560,
+        "2026-11-16_2026-11-30": 560,
+        "2026-12-01_2026-12-15": 560,
+        "2026-12-16_2026-12-30": 536
+      },
+      "rows_consumed_strategy": 1135872,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 168192,
+        "2026-10-01_2026-10-15": 161280,
+        "2026-10-16_2026-10-31": 168192,
+        "2026-11-01_2026-11-15": 161280,
+        "2026-11-16_2026-11-30": 161280,
+        "2026-12-01_2026-12-15": 161280,
+        "2026-12-16_2026-12-30": 154368
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "okx/BNB-USDT-SWAP/10s",
+      "key": "okx/BNB-USDT-SWAP/10s",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/BNB-USDT-SWAP/10s/BNB-USDT-SWAP_10s.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/BNB-USDT-SWAP/10s/BNB-USDT-SWAP_10s.parquet",
+      "sha256": "737d62166c568711eb38fd354392b57abe940010c0a7751c552a54888a8e6efd",
+      "manifest_sha256": "737d62166c568711eb38fd354392b57abe940010c0a7751c552a54888a8e6efd",
+      "rows": 906121,
+      "manifest_rows": 906121,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 117053,
+        "2026-10-01_2026-10-15": 100050,
+        "2026-10-16_2026-10-31": 114127,
+        "2026-11-01_2026-11-15": 116601,
+        "2026-11-16_2026-11-30": 122481,
+        "2026-12-01_2026-12-15": 124077,
+        "2026-12-16_2026-12-30": 111454
+      },
+      "rows_consumed_strategy": 0,
+      "rows_consumed_fine": 335230688,
+      "rows_consumed_fine_per_slice": {
+        "2026-09-15_2026-09-30": 48694048,
+        "2026-10-01_2026-10-15": 41620800,
+        "2026-10-16_2026-10-31": 47476832,
+        "2026-11-01_2026-11-15": 48506016,
+        "2026-11-16_2026-11-30": 50952096,
+        "2026-12-01_2026-12-15": 51616032,
+        "2026-12-16_2026-12-30": 46364864
+      }
+    },
+    {
+      "dataset_key": "okx/BTC-USDT-SWAP/10s",
+      "key": "okx/BTC-USDT-SWAP/10s",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/BTC-USDT-SWAP/10s/BTC-USDT-SWAP_10s.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/BTC-USDT-SWAP/10s/BTC-USDT-SWAP_10s.parquet",
+      "sha256": "ad539cda00c6677acc8f0c2d15420188c05e7b5b243c79731f66eb1c09d2350a",
+      "manifest_sha256": "ad539cda00c6677acc8f0c2d15420188c05e7b5b243c79731f66eb1c09d2350a",
+      "rows": 1036040,
+      "manifest_rows": 1036040,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 138149,
+        "2026-10-01_2026-10-15": 129576,
+        "2026-10-16_2026-10-31": 138159,
+        "2026-11-01_2026-11-15": 129534,
+        "2026-11-16_2026-11-30": 129583,
+        "2026-12-01_2026-12-15": 129212,
+        "2026-12-16_2026-12-30": 120930
+      },
+      "rows_consumed_strategy": 0,
+      "rows_consumed_fine": 1142098464,
+      "rows_consumed_fine_per_slice": {
+        "2026-09-15_2026-09-30": 172409952,
+        "2026-10-01_2026-10-15": 161710848,
+        "2026-10-16_2026-10-31": 172422432,
+        "2026-11-01_2026-11-15": 161658432,
+        "2026-11-16_2026-11-30": 161719584,
+        "2026-12-01_2026-12-15": 161256576,
+        "2026-12-16_2026-12-30": 150920640
+      }
+    },
+    {
+      "dataset_key": "okx/ETH-USDT-SWAP/10s",
+      "key": "okx/ETH-USDT-SWAP/10s",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/ETH-USDT-SWAP/10s/ETH-USDT-SWAP_10s.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/ETH-USDT-SWAP/10s/ETH-USDT-SWAP_10s.parquet",
+      "sha256": "c6d769298b49a0c0eda54dd84972e7b89460ccacede87c143feab5fdaecae254",
+      "manifest_sha256": "c6d769298b49a0c0eda54dd84972e7b89460ccacede87c143feab5fdaecae254",
+      "rows": 1035418,
+      "manifest_rows": 1035418,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 138155,
+        "2026-10-01_2026-10-15": 129589,
+        "2026-10-16_2026-10-31": 137820,
+        "2026-11-01_2026-11-15": 128842,
+        "2026-11-16_2026-11-30": 129584,
+        "2026-12-01_2026-12-15": 129570,
+        "2026-12-16_2026-12-30": 120930
+      },
+      "rows_consumed_strategy": 0,
+      "rows_consumed_fine": 1141283520,
+      "rows_consumed_fine_per_slice": {
+        "2026-09-15_2026-09-30": 172417440,
+        "2026-10-01_2026-10-15": 161727072,
+        "2026-10-16_2026-10-31": 171999360,
+        "2026-11-01_2026-11-15": 160794816,
+        "2026-11-16_2026-11-30": 161720832,
+        "2026-12-01_2026-12-15": 161703360,
+        "2026-12-16_2026-12-30": 150920640
+      }
+    }
+  ],
+  "derived_timeframes": {
+    "okx/BTC-USDT-SWAP/15m": {
+      "timeframe": "15m",
+      "sl_variant": "sl250",
+      "source_dataset_key": "okx/BTC-USDT-SWAP/5m",
+      "rule": "UTC epoch-aligned 3x5m full buckets only (SPEC_V6 section 1)",
+      "source_rows": 104544,
+      "derived_rows": 34848,
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1736,
+        "2026-10-01_2026-10-15": 1640,
+        "2026-10-16_2026-10-31": 1736,
+        "2026-11-01_2026-11-15": 1640,
+        "2026-11-16_2026-11-30": 1640,
+        "2026-12-01_2026-12-15": 1640,
+        "2026-12-16_2026-12-30": 1544
+      },
+      "rows_consumed_strategy": 1666944,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 249984,
+        "2026-10-01_2026-10-15": 236160,
+        "2026-10-16_2026-10-31": 249984,
+        "2026-11-01_2026-11-15": 236160,
+        "2026-11-16_2026-11-30": 236160,
+        "2026-12-01_2026-12-15": 236160,
+        "2026-12-16_2026-12-30": 222336
+      }
+    },
+    "okx/ETH-USDT-SWAP/15m": {
+      "timeframe": "15m",
+      "sl_variant": "sl250",
+      "source_dataset_key": "okx/ETH-USDT-SWAP/5m",
+      "rule": "UTC epoch-aligned 3x5m full buckets only (SPEC_V6 section 1)",
+      "source_rows": 104544,
+      "derived_rows": 34848,
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1736,
+        "2026-10-01_2026-10-15": 1640,
+        "2026-10-16_2026-10-31": 1736,
+        "2026-11-01_2026-11-15": 1640,
+        "2026-11-16_2026-11-30": 1640,
+        "2026-12-01_2026-12-15": 1640,
+        "2026-12-16_2026-12-30": 1544
+      },
+      "rows_consumed_strategy": 1666944,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 249984,
+        "2026-10-01_2026-10-15": 236160,
+        "2026-10-16_2026-10-31": 249984,
+        "2026-11-01_2026-11-15": 236160,
+        "2026-11-16_2026-11-30": 236160,
+        "2026-12-01_2026-12-15": 236160,
+        "2026-12-16_2026-12-30": 222336
+      }
+    },
+    "okx/BNB-USDT-SWAP/15m": {
+      "timeframe": "15m",
+      "sl_variant": "sl250",
+      "source_dataset_key": "okx/BNB-USDT-SWAP/5m",
+      "rule": "UTC epoch-aligned 3x5m full buckets only (SPEC_V6 section 1)",
+      "source_rows": 104544,
+      "derived_rows": 34848,
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1736,
+        "2026-10-01_2026-10-15": 1640,
+        "2026-10-16_2026-10-31": 1736,
+        "2026-11-01_2026-11-15": 1640,
+        "2026-11-16_2026-11-30": 1640,
+        "2026-12-01_2026-12-15": 1640,
+        "2026-12-16_2026-12-30": 1544
+      },
+      "rows_consumed_strategy": 555648,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 83328,
+        "2026-10-01_2026-10-15": 78720,
+        "2026-10-16_2026-10-31": 83328,
+        "2026-11-01_2026-11-15": 78720,
+        "2026-11-16_2026-11-30": 78720,
+        "2026-12-01_2026-12-15": 78720,
+        "2026-12-16_2026-12-30": 74112
+      }
+    }
+  }
+}

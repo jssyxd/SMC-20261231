@@ -140,6 +140,22 @@ v4 由数据/审计侧与引擎侧分工完成：
   `trades_vs_return_relation.csv`、`trade_quartile_by_timeframe.csv`；
   结论见 `docs/V5_MATRIX_AND_ANALYSIS.md`。
 
+## 6-ter. 阶段 7：v6（SL/TF 等价性 + rea-quant 归因）
+
+- 13 个 `(timeframe, sl_variant)` 单元：Arm A sl250（1m–60m，SL=2.5ATR/TP=2R）与
+  Arm B base（45m–1d，SL=1.5ATR/TP=2R）；全天流、无 session；每所每切片 2,496 配置，
+  每引擎 34,944 行（每所 17,472）。
+- 数据治理：v6 66 个策略数据集 PASS（含 15m；1m 来自 v3，其余由 v5 5m 整桶合成）、
+  fine 6/6、warmup 462/462；修正了 manifest 切片边界（与 v3/v4/v5 `(start, end]` 一致）
+  并补齐 governed 15m；引擎内存派生 15m 与 governed 15m 逐值一致。
+- 双引擎全量运行（Nautilus 6 workers 约 2,060s；VectorBT 约 46s），34,944/34,944
+  逐键一致（0 mismatch，最大差 3.64e-12）；独立审计 PASS；ref_sim 16/16 ×2。
+- rea-quant 归因：8 个 ledger（4 best + 4 arm 抽样）dissect OK，报告见
+  `matrix_v6/attribution/ATTRIBUTION_V6.md`。
+- 关键结果：Arm A 总体 -1,079,363.17（亏损全部来自 1m/5m）；Arm B 总体
+  +603,560.40；Arm A 剔除 1m/5m 后（10m–60m sl250）反优于 Arm B；
+  同周期 60m 放宽 SL 净差 -234,875.96。
+
 ## 7. 已披露的限制与风险
 
 - 数据窗口只有 2026-09-15..2026-12-30 的 7 个切片（约 3.5 个月），且最佳配置

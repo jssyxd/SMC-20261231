@@ -1,0 +1,716 @@
+{
+  "stats": {
+    "okx": {
+      "summary_rows": 17472,
+      "trade_rows": 567823,
+      "n_trades_closed": 567823,
+      "n_signals": 1390305,
+      "n_orders": 653607,
+      "n_fills": 1146637,
+      "n_open_positions": 10991,
+      "gross_pnl": 1833627.7289999982,
+      "fees": 2161271.5621301904,
+      "net_pnl_realized": -320232.29030261183,
+      "new_rows_examined": 6550195,
+      "trades_rows_checked": 567823,
+      "max_concurrent_closed": 2
+    },
+    "okx_trade_level": {
+      "n_trades_checked": 567823,
+      "bad_proc": 0,
+      "bad_signal": 0,
+      "bad_limit": 0,
+      "bad_m1_touch": 0,
+      "bad_fine_first_touch": 0,
+      "fine_checked": 40647,
+      "bad_exit_idx": 0,
+      "bad_exit_trigger": 0,
+      "bad_early_trigger": 0,
+      "bad_exit_px": 0,
+      "bad_identities": 0,
+      "n_sl_dist_base": 58045,
+      "n_sl_dist_sl250": 509778
+    },
+    "bybit": {
+      "summary_rows": 17472,
+      "trade_rows": 568736,
+      "n_trades_closed": 568736,
+      "n_signals": 1386580,
+      "n_orders": 649912,
+      "n_fills": 1148125,
+      "n_open_positions": 10653,
+      "gross_pnl": 1962855.5165999993,
+      "fees": 2273949.1496962705,
+      "net_pnl_realized": -303199.045131191,
+      "new_rows_examined": 5989692,
+      "trades_rows_checked": 568736,
+      "max_concurrent_closed": 2
+    },
+    "bybit_trade_level": {
+      "n_trades_checked": 568736,
+      "bad_proc": 0,
+      "bad_signal": 0,
+      "bad_limit": 0,
+      "bad_m1_touch": 0,
+      "bad_fine_first_touch": 0,
+      "fine_checked": 40626,
+      "bad_exit_idx": 0,
+      "bad_exit_trigger": 0,
+      "bad_early_trigger": 0,
+      "bad_exit_px": 0,
+      "bad_identities": 0,
+      "n_sl_dist_base": 57948,
+      "n_sl_dist_sl250": 510788
+    },
+    "self_check_seconds": 42.79,
+    "all_passed": true,
+    "vbt_recon": {
+      "okx": {
+        "max_eq": 5.031270120525733e-07,
+        "max_gross": 1.8332002582610585e-12,
+        "max_fee": 1.7763568394002505e-15,
+        "n_vbt_trades": 567823,
+        "n_ledger_trades": 567823
+      },
+      "bybit": {
+        "max_eq": 4.796665962203406e-07,
+        "max_gross": 1.8332002582610585e-12,
+        "max_fee": 3.552713678800501e-15,
+        "n_vbt_trades": 568736,
+        "n_ledger_trades": 568736
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "okx: summary columns exact",
+      "passed": true,
+      "detail": "29 cols"
+    },
+    {
+      "name": "okx: sl_variant column immediately after timeframe",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: summary rows == 17472",
+      "passed": true,
+      "detail": "17472"
+    },
+    {
+      "name": "okx: no session column",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: exchange/engine labels",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: no duplicate keys",
+      "passed": true,
+      "detail": "unique=True"
+    },
+    {
+      "name": "okx: complete cartesian coverage (13 cells)",
+      "passed": true,
+      "detail": "17472/17472"
+    },
+    {
+      "name": "okx: summary nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "okx: 13 (tf,sl_variant) cells complete",
+      "passed": true,
+      "detail": "13 cells"
+    },
+    {
+      "name": "okx: every cell has 1344 rows",
+      "passed": true,
+      "detail": "min=1344, max=1344"
+    },
+    {
+      "name": "okx: 45m & 60m carry both variants",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: sl_variant changes outcomes (base vs sl250, 45m/60m)",
+      "passed": true,
+      "detail": "keys with differing n_trades=2395/2688"
+    },
+    {
+      "name": "okx: trades columns exact",
+      "passed": true,
+      "detail": "18 cols"
+    },
+    {
+      "name": "okx: trades nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "okx: trade side/reason/symbol/variant domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: trades keys subset of summary keys",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: n_trades_closed == trades count",
+      "passed": true,
+      "detail": "max diff 0.0"
+    },
+    {
+      "name": "okx: gross_pnl == sum(trades.gross_pnl)",
+      "passed": true,
+      "detail": "max diff 3.638e-12"
+    },
+    {
+      "name": "okx: net_pnl_realized == sum(trades.net_pnl)",
+      "passed": true,
+      "detail": "max diff 2.501e-12"
+    },
+    {
+      "name": "okx: fees == closed fees + open entry fees (>=0)",
+      "passed": true,
+      "detail": "negative residuals=0; min=-1.251e-12"
+    },
+    {
+      "name": "okx: n_open==0 => fees == trades fees",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: n_fills == 2*closed + open",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: n_orders >= entries (closed+open)",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: n_signals >= n_orders",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: n_open_positions <= max_positions",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: total_net_pnl == final_equity-5000",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "okx: return_pct == total_net_pnl/50",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "okx: max_drawdown_pct <= 0",
+      "passed": true,
+      "detail": "max=0.000000"
+    },
+    {
+      "name": "okx: sharpe_annualized finite",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: win_rate recompute",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "okx: profit_factor recompute",
+      "passed": true,
+      "detail": "max 1.776e-15"
+    },
+    {
+      "name": "okx: concurrent closed positions <= max_positions",
+      "passed": true,
+      "detail": "0 violations=0; max_concurrent_seen=2"
+    },
+    {
+      "name": "okx: same-symbol positions non-overlapping",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: exit_ts > entry_ts",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: entry_px/exit_px on tick grid",
+      "passed": true,
+      "detail": "entry 1.16e-10, exit 1.16e-10"
+    },
+    {
+      "name": "okx: qty on step grid & >= min & <= cap",
+      "passed": true,
+      "detail": "grid 0.00e+00, max_qty=500.0"
+    },
+    {
+      "name": "okx: provenance entries = 30 strategy + 3 fine = 33",
+      "passed": true,
+      "detail": "30+3"
+    },
+    {
+      "name": "okx: provenance 15m derived datasets = 3",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "okx: provenance sha/rows/status match manifest & files",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: provenance per-slice fed/consumed match recompute",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: provenance derived 15m fed/consumed match recompute",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: provenance fine 10s rows in slice window match",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: summary rows_consumed_fine totals == provenance",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: n_bars == independent all-day union count",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: data_start_utc/data_end_utc match recompute",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: rows_consumed_strategy == warmup+slice per universe",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: warmup_audit 210 entries PASS (warmup>=200, slice>0)",
+      "passed": true,
+      "detail": "checked=210, bad=0"
+    },
+    {
+      "name": "okx: warmup_audit matches independent recompute (manifest bounds)",
+      "passed": true,
+      "detail": "checked=210, mismatches=0"
+    },
+    {
+      "name": "okx: exit_ts exists in strategy dataset",
+      "passed": true,
+      "detail": "missing=0"
+    },
+    {
+      "name": "okx: exit_px == governed close at exit_ts",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: m1 entry_ts on strategy bar ts",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: m2/m3 entry_ts on governed 10s ts",
+      "passed": true,
+      "detail": "missing=0"
+    },
+    {
+      "name": "okx: trade-level processing/signal bar mapping",
+      "passed": true,
+      "detail": "checked=567823, bad_proc=0, bad_signal=0"
+    },
+    {
+      "name": "okx: trade entry_px == reconstructed limit",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: m1 limit touch at processing bar (low<=limit/high>=limit)",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: m2/m3 fine first-touch at entry_ts (sampled)",
+      "passed": true,
+      "detail": "checked=40647, mismatches=0"
+    },
+    {
+      "name": "okx: exit bar valid & strictly after entry processing bar",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: SL/TP trigger direction at exit bar matches reason (stop priority)",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: no earlier SL/TP trigger between entry and exit bar",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: exit_px == strategy close at exit_ts (trade-level)",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: per-trade gross/fee/net identities",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: sl_variant coverage in trades (base & sl250 both present)",
+      "passed": true,
+      "detail": "variants=['sl250', 'base']"
+    },
+    {
+      "name": "bybit: summary columns exact",
+      "passed": true,
+      "detail": "29 cols"
+    },
+    {
+      "name": "bybit: sl_variant column immediately after timeframe",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: summary rows == 17472",
+      "passed": true,
+      "detail": "17472"
+    },
+    {
+      "name": "bybit: no session column",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: exchange/engine labels",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: no duplicate keys",
+      "passed": true,
+      "detail": "unique=True"
+    },
+    {
+      "name": "bybit: complete cartesian coverage (13 cells)",
+      "passed": true,
+      "detail": "17472/17472"
+    },
+    {
+      "name": "bybit: summary nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "bybit: 13 (tf,sl_variant) cells complete",
+      "passed": true,
+      "detail": "13 cells"
+    },
+    {
+      "name": "bybit: every cell has 1344 rows",
+      "passed": true,
+      "detail": "min=1344, max=1344"
+    },
+    {
+      "name": "bybit: 45m & 60m carry both variants",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: sl_variant changes outcomes (base vs sl250, 45m/60m)",
+      "passed": true,
+      "detail": "keys with differing n_trades=2394/2688"
+    },
+    {
+      "name": "bybit: trades columns exact",
+      "passed": true,
+      "detail": "18 cols"
+    },
+    {
+      "name": "bybit: trades nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "bybit: trade side/reason/symbol/variant domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: trades keys subset of summary keys",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: n_trades_closed == trades count",
+      "passed": true,
+      "detail": "max diff 0.0"
+    },
+    {
+      "name": "bybit: gross_pnl == sum(trades.gross_pnl)",
+      "passed": true,
+      "detail": "max diff 3.070e-12"
+    },
+    {
+      "name": "bybit: net_pnl_realized == sum(trades.net_pnl)",
+      "passed": true,
+      "detail": "max diff 3.638e-12"
+    },
+    {
+      "name": "bybit: fees == closed fees + open entry fees (>=0)",
+      "passed": true,
+      "detail": "negative residuals=0; min=-1.137e-12"
+    },
+    {
+      "name": "bybit: n_open==0 => fees == trades fees",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: n_fills == 2*closed + open",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: n_orders >= entries (closed+open)",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: n_signals >= n_orders",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: n_open_positions <= max_positions",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: total_net_pnl == final_equity-5000",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "bybit: return_pct == total_net_pnl/50",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "bybit: max_drawdown_pct <= 0",
+      "passed": true,
+      "detail": "max=0.000000"
+    },
+    {
+      "name": "bybit: sharpe_annualized finite",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: win_rate recompute",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "bybit: profit_factor recompute",
+      "passed": true,
+      "detail": "max 3.553e-15"
+    },
+    {
+      "name": "bybit: concurrent closed positions <= max_positions",
+      "passed": true,
+      "detail": "0 violations=0; max_concurrent_seen=2"
+    },
+    {
+      "name": "bybit: same-symbol positions non-overlapping",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: exit_ts > entry_ts",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: entry_px/exit_px on tick grid",
+      "passed": true,
+      "detail": "entry 1.16e-10, exit 1.16e-10"
+    },
+    {
+      "name": "bybit: qty on step grid & >= min & <= cap",
+      "passed": true,
+      "detail": "grid 4.55e-13, max_qty=32.01"
+    },
+    {
+      "name": "bybit: provenance entries = 30 strategy + 3 fine = 33",
+      "passed": true,
+      "detail": "30+3"
+    },
+    {
+      "name": "bybit: provenance 15m derived datasets = 3",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "bybit: provenance sha/rows/status match manifest & files",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: provenance per-slice fed/consumed match recompute",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: provenance derived 15m fed/consumed match recompute",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: provenance fine 10s rows in slice window match",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: summary rows_consumed_fine totals == provenance",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: n_bars == independent all-day union count",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: data_start_utc/data_end_utc match recompute",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: rows_consumed_strategy == warmup+slice per universe",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: warmup_audit 210 entries PASS (warmup>=200, slice>0)",
+      "passed": true,
+      "detail": "checked=210, bad=0"
+    },
+    {
+      "name": "bybit: warmup_audit matches independent recompute (manifest bounds)",
+      "passed": true,
+      "detail": "checked=210, mismatches=0"
+    },
+    {
+      "name": "bybit: exit_ts exists in strategy dataset",
+      "passed": true,
+      "detail": "missing=0"
+    },
+    {
+      "name": "bybit: exit_px == governed close at exit_ts",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: m1 entry_ts on strategy bar ts",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: m2/m3 entry_ts on governed 10s ts",
+      "passed": true,
+      "detail": "missing=0"
+    },
+    {
+      "name": "bybit: trade-level processing/signal bar mapping",
+      "passed": true,
+      "detail": "checked=568736, bad_proc=0, bad_signal=0"
+    },
+    {
+      "name": "bybit: trade entry_px == reconstructed limit",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: m1 limit touch at processing bar (low<=limit/high>=limit)",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: m2/m3 fine first-touch at entry_ts (sampled)",
+      "passed": true,
+      "detail": "checked=40626, mismatches=0"
+    },
+    {
+      "name": "bybit: exit bar valid & strictly after entry processing bar",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: SL/TP trigger direction at exit bar matches reason (stop priority)",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: no earlier SL/TP trigger between entry and exit bar",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: exit_px == strategy close at exit_ts (trade-level)",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: per-trade gross/fee/net identities",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: sl_variant coverage in trades (base & sl250 both present)",
+      "passed": true,
+      "detail": "variants=['sl250', 'base']"
+    }
+  ]
+}

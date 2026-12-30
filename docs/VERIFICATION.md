@@ -101,6 +101,20 @@ python matrix/verify/full_audit.py
 - 报告：`matrix_v5/verify/FINAL_VERIFICATION_REPORT_V5.md`、`full_audit_report.json`。
 - 跨周期分析：`matrix_v5/compare/` + `docs/V5_MATRIX_AND_ANALYSIS.md`。
 
+## 7-ter. v6 验证结果（SL/TF 等价性矩阵）
+
+**v6：PASS。**
+
+- 每引擎 34,944 行（每交易所 17,472；13 单元各 1,344 行/交易所）；missing/extra/dups/nulls 0。
+- 双引擎逐键：compared=34,944, mismatch_rows=0；`n_trades_closed` 最大差 0；
+  `final_equity` 最大差 3.64e-12；台账 32/32（多重集合）一致。
+- 全部 ~568k 笔/交易所/引擎：fee/gross/net 恒等式、入场时间戳、触价、exit_px、
+  trades↔summary 均 0 违规；provenance 36/36（30 governed + 3 derived 15m + 3 fine）。
+- ref_sim_v6：Nautilus 16/16、VectorBT 16/16；15m 派生与 governed 15m 逐值一致。
+- rea-quant：8 个 ledger（4 best + 4 arm 抽样）全部 dissect OK。
+- 报告：`matrix_v6/verify/FINAL_VERIFICATION_REPORT_V6.md`、
+  `matrix_v6/attribution/ATTRIBUTION_V6.md`。
+
 ## 8. 未验证/限制（必须如实披露）
 
 - 没有真实交易所下单/成交回报集成：策略核心只输出逻辑订单请求

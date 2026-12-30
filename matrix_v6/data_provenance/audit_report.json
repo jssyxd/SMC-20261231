@@ -1,0 +1,1068 @@
+{
+  "overall_status": "PASS",
+  "datasets": {
+    "okx/BTC-USDT-SWAP/5m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 104544,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:55:00+00:00",
+      "sha256": "8c5ba5aeba0fa479011bbe440d093d21eee514f48a4d3c84fc67d5cea41ec85e"
+    },
+    "okx/BTC-USDT-SWAP/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:50:00+00:00",
+      "sha256": "ae61d027641f26414f51f008a08fceef73b62c91d6a30c537b10df7d34bc285c"
+    },
+    "okx/BTC-USDT-SWAP/20m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 26136,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:40:00+00:00",
+      "sha256": "80dac20a90c9e2053fd873e1c5129dad3524bad264798158f7a25d63a5137871"
+    },
+    "okx/BTC-USDT-SWAP/30m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 17424,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:30:00+00:00",
+      "sha256": "47b13f963033b607b7d271e697c5532ce4df955d5a31a3df1ac085de98ec15ab"
+    },
+    "okx/BTC-USDT-SWAP/45m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 11616,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:15:00+00:00",
+      "sha256": "668b36a6662d44515d99116adc7abc55066a066cea52718332eba4404167b48c"
+    },
+    "okx/BTC-USDT-SWAP/60m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 8712,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:00:00+00:00",
+      "sha256": "1a1236b07f39e5b6392d43df750c1c828ae87b066bb3c85449ae536e2d30d81c"
+    },
+    "okx/BTC-USDT-SWAP/2h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 4356,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 22:00:00+00:00",
+      "sha256": "7ae99df4bcb553f9bb562bf567dff1419c08f292d5c1ef9a7b0829e0879307a7"
+    },
+    "okx/BTC-USDT-SWAP/4h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 2178,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 20:00:00+00:00",
+      "sha256": "d05ba4b0292dbda9728933c871e85cab8c7f3f35287c9b99cfadc7b0436b3da4"
+    },
+    "okx/BTC-USDT-SWAP/1d": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 363,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 00:00:00+00:00",
+      "sha256": "8f345d5b6388692eda5cb28d48ae73959ea119074a468e632321886c9bc6e071"
+    },
+    "okx/BTC-USDT-SWAP/1m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 172796,
+      "start": "2026-09-01 00:00:00+00:00",
+      "end": "2026-12-29 23:59:00+00:00",
+      "sha256": "a59fe534f5255e3b95d88f7e42fd4be4edf44b9a032f60b0a98660fd81ebb415",
+      "note": "direct smc_matrix_v3 1m; OKX has 4 missing minutes documented in v3 audit"
+    },
+    "okx/ETH-USDT-SWAP/5m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 104544,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:55:00+00:00",
+      "sha256": "ecdc0a5396cb9508c19790f4f6495d62c9bb6b5542ffca56e144d93145c6d8f5"
+    },
+    "okx/ETH-USDT-SWAP/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:50:00+00:00",
+      "sha256": "ab8359b6ebf06c58ea7c0f704e1982060f1b214b259125fb97e33360e322fbbc"
+    },
+    "okx/ETH-USDT-SWAP/20m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 26136,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:40:00+00:00",
+      "sha256": "8c398ff3d90c7834b98d6a49017f059084c00276f5212e8a65abf7f0373d242b"
+    },
+    "okx/ETH-USDT-SWAP/30m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 17424,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:30:00+00:00",
+      "sha256": "6d5fc485d9a9dd2a48a70a413739f397b11344cc97c336627ff74e8661d7ca0d"
+    },
+    "okx/ETH-USDT-SWAP/45m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 11616,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:15:00+00:00",
+      "sha256": "6d214e6bb61faa4a66c8ffc0c275dd6c1cc6d0366a778eccc81a0d052eb2c57d"
+    },
+    "okx/ETH-USDT-SWAP/60m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 8712,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:00:00+00:00",
+      "sha256": "6904b0a9470d5b37d2d04479409a3b62986dcf7008668692599b2e0dea6c06f8"
+    },
+    "okx/ETH-USDT-SWAP/2h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 4356,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 22:00:00+00:00",
+      "sha256": "be526015262487f855300962feec5297c20de085fdb7a697369f185672b73bdc"
+    },
+    "okx/ETH-USDT-SWAP/4h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 2178,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 20:00:00+00:00",
+      "sha256": "9f0a416c30a8ab5416c5402f9a1f68adc208f407d783594daddd162877c4532a"
+    },
+    "okx/ETH-USDT-SWAP/1d": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 363,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 00:00:00+00:00",
+      "sha256": "40f02c5eebf6762981bd17ed7aa4c86f9524003954fbc6c458b4c29881751d99"
+    },
+    "okx/ETH-USDT-SWAP/1m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 172796,
+      "start": "2026-09-01 00:00:00+00:00",
+      "end": "2026-12-29 23:59:00+00:00",
+      "sha256": "eb09dff56ce66a219480a5e9aad7b0204373665981e63a2adcbbba9b8131bbf6",
+      "note": "direct smc_matrix_v3 1m; OKX has 4 missing minutes documented in v3 audit"
+    },
+    "okx/BNB-USDT-SWAP/5m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 104544,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:55:00+00:00",
+      "sha256": "e425ffec0831c11d8a0c7a80b1533152bfed2b09e3ecc4df34c52be5ec547b8a"
+    },
+    "okx/BNB-USDT-SWAP/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:50:00+00:00",
+      "sha256": "7bf0fc72097f9859916de6b1f572324a3994d0e1a76f2b0e3142aaaade94889c"
+    },
+    "okx/BNB-USDT-SWAP/20m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 26136,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:40:00+00:00",
+      "sha256": "0a7d03cb2a587be3e58041d194125c048e2ccd822ea2a7285c40e2a72bd22a0e"
+    },
+    "okx/BNB-USDT-SWAP/30m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 17424,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:30:00+00:00",
+      "sha256": "c094ff43f06bd4413dd83974008bceec05aaf36c20c69ec13962e9764092436f"
+    },
+    "okx/BNB-USDT-SWAP/45m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 11616,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:15:00+00:00",
+      "sha256": "21bc1e2af433d42f4fd7dc58bcd4f702ffb94ef9dbaffb61bae13b1ca4909a92"
+    },
+    "okx/BNB-USDT-SWAP/60m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 8712,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:00:00+00:00",
+      "sha256": "f6db1b73ac5d66c355f16ce3efde9928ada0c1152eea179da4b8b8be0fa746ff"
+    },
+    "okx/BNB-USDT-SWAP/2h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 4356,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 22:00:00+00:00",
+      "sha256": "dc0a010458c946bbd2aeebea13cd3abaf46179612041396391f7ddaeea03b215"
+    },
+    "okx/BNB-USDT-SWAP/4h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 2178,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 20:00:00+00:00",
+      "sha256": "70b579f215b50354f78cf2b7276ac33d1f87738d7df914526fc5ca10e5c1ed09"
+    },
+    "okx/BNB-USDT-SWAP/1d": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 363,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 00:00:00+00:00",
+      "sha256": "25add13d9a45ea3a1e27b4104c1994eab6e0e0016a61c2800032e79533f0eb89"
+    },
+    "okx/BNB-USDT-SWAP/1m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 172709,
+      "start": "2026-09-01 00:00:00+00:00",
+      "end": "2026-12-29 23:59:00+00:00",
+      "sha256": "38a4d040e1be32aa02ba9967cd5a9f7c56926a02066cdd3a3516c85d3bd7cec4",
+      "note": "direct smc_matrix_v3 1m; OKX has 4 missing minutes documented in v3 audit"
+    },
+    "bybit/BTCUSDT/5m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 104544,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:55:00+00:00",
+      "sha256": "00f088deed38e0382fb66c866dc596e1443e213db393824ed06523e3cd92cd34"
+    },
+    "bybit/BTCUSDT/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:50:00+00:00",
+      "sha256": "605c083eff6e1a572e1ea750b1ea05cb2008311e93db1872fa37eb28f6d3d144"
+    },
+    "bybit/BTCUSDT/20m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 26136,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:40:00+00:00",
+      "sha256": "255f0e1ed01d773baa704c858b8dfb13aac0e8ac0f570751b97b882bb001022d"
+    },
+    "bybit/BTCUSDT/30m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 17424,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:30:00+00:00",
+      "sha256": "8073c7713ab07a8abde48b6f1d9f139138a7865992993853298025b831a6ba43"
+    },
+    "bybit/BTCUSDT/45m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 11616,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:15:00+00:00",
+      "sha256": "540fb17b3e484d6cec077ef3201fced5284a7a6da3a901dee7c80329531bc322"
+    },
+    "bybit/BTCUSDT/60m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 8712,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:00:00+00:00",
+      "sha256": "b74ae73076a2ae7ceba17aeba1bee0fca1bf9768d5e460d637bc47b3b5229da3"
+    },
+    "bybit/BTCUSDT/2h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 4356,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 22:00:00+00:00",
+      "sha256": "486f67a0b03e9969337037e6f401c31e428c17403635ec2668012f512fb14a45"
+    },
+    "bybit/BTCUSDT/4h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 2178,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 20:00:00+00:00",
+      "sha256": "d6e29c1de651617308e86485ed05d93719b21ae230ebad47d9be2037d39ff6a9"
+    },
+    "bybit/BTCUSDT/1d": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 363,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 00:00:00+00:00",
+      "sha256": "504b32fcbe474a541f4c001e7aaf0fb9cdcc554201a0b190cb9f340981edfdca"
+    },
+    "bybit/BTCUSDT/1m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 172800,
+      "start": "2026-09-01 00:00:00+00:00",
+      "end": "2026-12-29 23:59:00+00:00",
+      "sha256": "2ad9d8ecafd009311dc436c99a72b25d90483bce57114ce7b02158435962e3d3",
+      "note": "direct smc_matrix_v3 1m; OKX has 4 missing minutes documented in v3 audit"
+    },
+    "bybit/ETHUSDT/5m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 104544,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:55:00+00:00",
+      "sha256": "0dc5ecebbb279927c1dc2914235df21cf1f1d3af6b7d6b6ee7ce91ee3a409c3a"
+    },
+    "bybit/ETHUSDT/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:50:00+00:00",
+      "sha256": "22e8141ec7c415dfba4bd4c8ebaf8b629665c2c22277886686d86e106220ed6d"
+    },
+    "bybit/ETHUSDT/20m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 26136,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:40:00+00:00",
+      "sha256": "35e856dfe44352962897cdcf513dd083e2364de6a3bf3deda7f03108a7d5d6cb"
+    },
+    "bybit/ETHUSDT/30m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 17424,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:30:00+00:00",
+      "sha256": "426fd45859b87df487e6648bcc91ba8d8ef43e97842823ce1f6a640f9688b738"
+    },
+    "bybit/ETHUSDT/45m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 11616,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:15:00+00:00",
+      "sha256": "89d629a519523ecdfcfa94ec6b865235b0142ec6d7ded7e3f16981ceb32aae25"
+    },
+    "bybit/ETHUSDT/60m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 8712,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:00:00+00:00",
+      "sha256": "b9e2a9c0f2ed90acd18f895180ee5e926e4b53e42268c972e76889916c0be83b"
+    },
+    "bybit/ETHUSDT/2h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 4356,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 22:00:00+00:00",
+      "sha256": "99f96bcd8359bb3f99f09af8ecac907ae4d6c426aab0c748eea7b5786f247eaf"
+    },
+    "bybit/ETHUSDT/4h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 2178,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 20:00:00+00:00",
+      "sha256": "50da595e925bb51548f7171340447d73f0bf486f9c99e27719b34a7536941e91"
+    },
+    "bybit/ETHUSDT/1d": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 363,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 00:00:00+00:00",
+      "sha256": "c0a0c4690a4044a41789c30d5b7550e31ac0d50ab97a5032f4b5b95761a51ac0"
+    },
+    "bybit/ETHUSDT/1m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 172800,
+      "start": "2026-09-01 00:00:00+00:00",
+      "end": "2026-12-29 23:59:00+00:00",
+      "sha256": "e44aa0c1d846f7c83efb429f2531f7863a5ccd8248e8a19fd17a88330878370b",
+      "note": "direct smc_matrix_v3 1m; OKX has 4 missing minutes documented in v3 audit"
+    },
+    "bybit/BNBUSDT/5m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 104544,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:55:00+00:00",
+      "sha256": "7d70929268e004fb22695b9a8d40a2c1883f7fa7c697b2bbac790073ee62ab26"
+    },
+    "bybit/BNBUSDT/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:50:00+00:00",
+      "sha256": "e85ad93ca88a2892ff76fd40e5186ade00529fff9b884115ac0b04d5262a4551"
+    },
+    "bybit/BNBUSDT/20m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 26136,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:40:00+00:00",
+      "sha256": "24145500c31b49d2b9f438aeede054c577cd5306469daecfcb988efa86651199"
+    },
+    "bybit/BNBUSDT/30m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 17424,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:30:00+00:00",
+      "sha256": "5904d261bb381aed481ebe4bcdd85eb570482099aa97ecb91b85bfb85ec5630d"
+    },
+    "bybit/BNBUSDT/45m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 11616,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:15:00+00:00",
+      "sha256": "2cb17715ffbee40b746196613eea14fdf182398078c164885283e156cbb48807"
+    },
+    "bybit/BNBUSDT/60m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 8712,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:00:00+00:00",
+      "sha256": "584a99df79542229c225902099ddb4f1967a2e79ecc43760f0095549b23cb78d"
+    },
+    "bybit/BNBUSDT/2h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 4356,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 22:00:00+00:00",
+      "sha256": "fc1de270d4166aae7d82d68d5372fb6fbbc3247c1de89ecbe16aea730fa35ab9"
+    },
+    "bybit/BNBUSDT/4h": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 2178,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 20:00:00+00:00",
+      "sha256": "313f594813e45296696c87935203472a7b088319bf183acf5efad89edecdf3dc"
+    },
+    "bybit/BNBUSDT/1d": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 363,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 00:00:00+00:00",
+      "sha256": "b413215c13d8d817cd258430a6845544a37434559b5e05ce7de5516218e95a90"
+    },
+    "bybit/BNBUSDT/1m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 172800,
+      "start": "2026-09-01 00:00:00+00:00",
+      "end": "2026-12-29 23:59:00+00:00",
+      "sha256": "71d540e44058a41ecb78ec383fc06bfbc9b3350e01cdabc397e06caf9435b779",
+      "note": "direct smc_matrix_v3 1m; OKX has 4 missing minutes documented in v3 audit"
+    },
+    "okx/BTC-USDT-SWAP/15m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 34848,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:45:00+00:00",
+      "sha256": "1a5242d2ceb518a483ea0d49c994fd450903ad08eda8cdd68ee388d2465aa2d9"
+    },
+    "okx/ETH-USDT-SWAP/15m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 34848,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:45:00+00:00",
+      "sha256": "633eef34caa61f8e46863a2f2b31a8135d0dc0b5bfe9190dfed0de85471990fc"
+    },
+    "okx/BNB-USDT-SWAP/15m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 34848,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:45:00+00:00",
+      "sha256": "28993d3e5adf6442b8e84bfa49e55d313c462fe07d6cdf0a1712fa80aa6cad1c"
+    },
+    "bybit/BTCUSDT/15m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 34848,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:45:00+00:00",
+      "sha256": "111c90edc232ea6140589cea66199db96aace64c7cf2b6dc2ea977e54696c2b9"
+    },
+    "bybit/ETHUSDT/15m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 34848,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:45:00+00:00",
+      "sha256": "a19b7939368eec2343f103a8e3acc5e3bb6e4922902176f496db002e62cdf912"
+    },
+    "bybit/BNBUSDT/15m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 34848,
+      "start": "2026-01-01 00:00:00+00:00",
+      "end": "2026-12-29 23:45:00+00:00",
+      "sha256": "ca3013bf6ac786310304fa8968921cdb4984ce768480944423f2f0be4f77c720"
+    }
+  },
+  "warmup_failures": {}
+}

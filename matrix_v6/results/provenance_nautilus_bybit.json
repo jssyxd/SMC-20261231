@@ -1,0 +1,1155 @@
+{
+  "exchange": "bybit",
+  "engine": "nautilus",
+  "spec": "SPEC_V6.md section 5",
+  "manifest_path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v6\\manifest.json",
+  "manifest_created_utc": "2026-12-31",
+  "manifest_dataset_count": 66,
+  "slices": [
+    "2026-09-15_2026-09-30",
+    "2026-10-01_2026-10-15",
+    "2026-10-16_2026-10-31",
+    "2026-11-01_2026-11-15",
+    "2026-11-16_2026-11-30",
+    "2026-12-01_2026-12-15",
+    "2026-12-16_2026-12-30"
+  ],
+  "slice_windows": {
+    "2026-09-15_2026-09-30": [
+      "2026-09-15 00:00:00+00:00",
+      "2026-09-30 23:59:00+00:00"
+    ],
+    "2026-10-01_2026-10-15": [
+      "2026-10-01 00:00:00+00:00",
+      "2026-10-15 23:59:00+00:00"
+    ],
+    "2026-10-16_2026-10-31": [
+      "2026-10-16 00:00:00+00:00",
+      "2026-10-31 23:59:00+00:00"
+    ],
+    "2026-11-01_2026-11-15": [
+      "2026-11-01 00:00:00+00:00",
+      "2026-11-15 23:59:00+00:00"
+    ],
+    "2026-11-16_2026-11-30": [
+      "2026-11-16 00:00:00+00:00",
+      "2026-11-30 23:59:00+00:00"
+    ],
+    "2026-12-01_2026-12-15": [
+      "2026-12-01 00:00:00+00:00",
+      "2026-12-15 23:59:00+00:00"
+    ],
+    "2026-12-16_2026-12-30": [
+      "2026-12-16 00:00:00+00:00",
+      "2026-12-29 23:59:00+00:00"
+    ]
+  },
+  "datasets": [
+    {
+      "dataset_key": "bybit/BNBUSDT/10m",
+      "key": "bybit/BNBUSDT/10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/10m/BNBUSDT_10m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/10m/BNBUSDT_10m.parquet",
+      "sha256": "e85ad93ca88a2892ff76fd40e5186ade00529fff9b884115ac0b04d5262a4551",
+      "manifest_sha256": "e85ad93ca88a2892ff76fd40e5186ade00529fff9b884115ac0b04d5262a4551",
+      "rows": 52272,
+      "manifest_rows": 52272,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 2504,
+        "2026-10-01_2026-10-15": 2360,
+        "2026-10-16_2026-10-31": 2504,
+        "2026-11-01_2026-11-15": 2360,
+        "2026-11-16_2026-11-30": 2360,
+        "2026-12-01_2026-12-15": 2360,
+        "2026-12-16_2026-12-30": 2216
+      },
+      "rows_consumed_strategy": 799872,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 120192,
+        "2026-10-01_2026-10-15": 113280,
+        "2026-10-16_2026-10-31": 120192,
+        "2026-11-01_2026-11-15": 113280,
+        "2026-11-16_2026-11-30": 113280,
+        "2026-12-01_2026-12-15": 113280,
+        "2026-12-16_2026-12-30": 106368
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/1d",
+      "key": "bybit/BNBUSDT/1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/1d/BNBUSDT_1d.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/1d/BNBUSDT_1d.parquet",
+      "sha256": "b413215c13d8d817cd258430a6845544a37434559b5e05ce7de5516218e95a90",
+      "manifest_sha256": "b413215c13d8d817cd258430a6845544a37434559b5e05ce7de5516218e95a90",
+      "rows": 363,
+      "manifest_rows": 363,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 216,
+        "2026-10-01_2026-10-15": 215,
+        "2026-10-16_2026-10-31": 216,
+        "2026-11-01_2026-11-15": 215,
+        "2026-11-16_2026-11-30": 215,
+        "2026-12-01_2026-12-15": 215,
+        "2026-12-16_2026-12-30": 214
+      },
+      "rows_consumed_strategy": 72288,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 10368,
+        "2026-10-01_2026-10-15": 10320,
+        "2026-10-16_2026-10-31": 10368,
+        "2026-11-01_2026-11-15": 10320,
+        "2026-11-16_2026-11-30": 10320,
+        "2026-12-01_2026-12-15": 10320,
+        "2026-12-16_2026-12-30": 10272
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/1m",
+      "key": "bybit/BNBUSDT/1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/1m/BNBUSDT_1m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/1m/BNBUSDT_1m.parquet",
+      "sha256": "71d540e44058a41ecb78ec383fc06bfbc9b3350e01cdabc397e06caf9435b779",
+      "manifest_sha256": "71d540e44058a41ecb78ec383fc06bfbc9b3350e01cdabc397e06caf9435b779",
+      "rows": 172800,
+      "manifest_rows": 172800,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 23240,
+        "2026-10-01_2026-10-15": 21800,
+        "2026-10-16_2026-10-31": 23240,
+        "2026-11-01_2026-11-15": 21800,
+        "2026-11-16_2026-11-30": 21800,
+        "2026-12-01_2026-12-15": 21800,
+        "2026-12-16_2026-12-30": 20360
+      },
+      "rows_consumed_strategy": 7393920,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 1115520,
+        "2026-10-01_2026-10-15": 1046400,
+        "2026-10-16_2026-10-31": 1115520,
+        "2026-11-01_2026-11-15": 1046400,
+        "2026-11-16_2026-11-30": 1046400,
+        "2026-12-01_2026-12-15": 1046400,
+        "2026-12-16_2026-12-30": 977280
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/20m",
+      "key": "bybit/BNBUSDT/20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/20m/BNBUSDT_20m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/20m/BNBUSDT_20m.parquet",
+      "sha256": "24145500c31b49d2b9f438aeede054c577cd5306469daecfcb988efa86651199",
+      "manifest_sha256": "24145500c31b49d2b9f438aeede054c577cd5306469daecfcb988efa86651199",
+      "rows": 26136,
+      "manifest_rows": 26136,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1352,
+        "2026-10-01_2026-10-15": 1280,
+        "2026-10-16_2026-10-31": 1352,
+        "2026-11-01_2026-11-15": 1280,
+        "2026-11-16_2026-11-30": 1280,
+        "2026-12-01_2026-12-15": 1280,
+        "2026-12-16_2026-12-30": 1208
+      },
+      "rows_consumed_strategy": 433536,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 64896,
+        "2026-10-01_2026-10-15": 61440,
+        "2026-10-16_2026-10-31": 64896,
+        "2026-11-01_2026-11-15": 61440,
+        "2026-11-16_2026-11-30": 61440,
+        "2026-12-01_2026-12-15": 61440,
+        "2026-12-16_2026-12-30": 57984
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/2h",
+      "key": "bybit/BNBUSDT/2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/2h/BNBUSDT_2h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/2h/BNBUSDT_2h.parquet",
+      "sha256": "fc1de270d4166aae7d82d68d5372fb6fbbc3247c1de89ecbe16aea730fa35ab9",
+      "manifest_sha256": "fc1de270d4166aae7d82d68d5372fb6fbbc3247c1de89ecbe16aea730fa35ab9",
+      "rows": 4356,
+      "manifest_rows": 4356,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 392,
+        "2026-10-01_2026-10-15": 380,
+        "2026-10-16_2026-10-31": 392,
+        "2026-11-01_2026-11-15": 380,
+        "2026-11-16_2026-11-30": 380,
+        "2026-12-01_2026-12-15": 380,
+        "2026-12-16_2026-12-30": 368
+      },
+      "rows_consumed_strategy": 128256,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 18816,
+        "2026-10-01_2026-10-15": 18240,
+        "2026-10-16_2026-10-31": 18816,
+        "2026-11-01_2026-11-15": 18240,
+        "2026-11-16_2026-11-30": 18240,
+        "2026-12-01_2026-12-15": 18240,
+        "2026-12-16_2026-12-30": 17664
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/30m",
+      "key": "bybit/BNBUSDT/30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/30m/BNBUSDT_30m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/30m/BNBUSDT_30m.parquet",
+      "sha256": "5904d261bb381aed481ebe4bcdd85eb570482099aa97ecb91b85bfb85ec5630d",
+      "manifest_sha256": "5904d261bb381aed481ebe4bcdd85eb570482099aa97ecb91b85bfb85ec5630d",
+      "rows": 17424,
+      "manifest_rows": 17424,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 968,
+        "2026-10-01_2026-10-15": 920,
+        "2026-10-16_2026-10-31": 968,
+        "2026-11-01_2026-11-15": 920,
+        "2026-11-16_2026-11-30": 920,
+        "2026-12-01_2026-12-15": 920,
+        "2026-12-16_2026-12-30": 872
+      },
+      "rows_consumed_strategy": 311424,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 46464,
+        "2026-10-01_2026-10-15": 44160,
+        "2026-10-16_2026-10-31": 46464,
+        "2026-11-01_2026-11-15": 44160,
+        "2026-11-16_2026-11-30": 44160,
+        "2026-12-01_2026-12-15": 44160,
+        "2026-12-16_2026-12-30": 41856
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/45m",
+      "key": "bybit/BNBUSDT/45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/45m/BNBUSDT_45m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/45m/BNBUSDT_45m.parquet",
+      "sha256": "2cb17715ffbee40b746196613eea14fdf182398078c164885283e156cbb48807",
+      "manifest_sha256": "2cb17715ffbee40b746196613eea14fdf182398078c164885283e156cbb48807",
+      "rows": 11616,
+      "manifest_rows": 11616,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 712,
+        "2026-10-01_2026-10-15": 680,
+        "2026-10-16_2026-10-31": 712,
+        "2026-11-01_2026-11-15": 680,
+        "2026-11-16_2026-11-30": 680,
+        "2026-12-01_2026-12-15": 680,
+        "2026-12-16_2026-12-30": 648
+      },
+      "rows_consumed_strategy": 460032,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 68352,
+        "2026-10-01_2026-10-15": 65280,
+        "2026-10-16_2026-10-31": 68352,
+        "2026-11-01_2026-11-15": 65280,
+        "2026-11-16_2026-11-30": 65280,
+        "2026-12-01_2026-12-15": 65280,
+        "2026-12-16_2026-12-30": 62208
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/4h",
+      "key": "bybit/BNBUSDT/4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/4h/BNBUSDT_4h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/4h/BNBUSDT_4h.parquet",
+      "sha256": "313f594813e45296696c87935203472a7b088319bf183acf5efad89edecdf3dc",
+      "manifest_sha256": "313f594813e45296696c87935203472a7b088319bf183acf5efad89edecdf3dc",
+      "rows": 2178,
+      "manifest_rows": 2178,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 296,
+        "2026-10-01_2026-10-15": 290,
+        "2026-10-16_2026-10-31": 296,
+        "2026-11-01_2026-11-15": 290,
+        "2026-11-16_2026-11-30": 290,
+        "2026-12-01_2026-12-15": 290,
+        "2026-12-16_2026-12-30": 284
+      },
+      "rows_consumed_strategy": 97728,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 14208,
+        "2026-10-01_2026-10-15": 13920,
+        "2026-10-16_2026-10-31": 14208,
+        "2026-11-01_2026-11-15": 13920,
+        "2026-11-16_2026-11-30": 13920,
+        "2026-12-01_2026-12-15": 13920,
+        "2026-12-16_2026-12-30": 13632
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/5m",
+      "key": "bybit/BNBUSDT/5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/5m/BNBUSDT_5m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/5m/BNBUSDT_5m.parquet",
+      "sha256": "7d70929268e004fb22695b9a8d40a2c1883f7fa7c697b2bbac790073ee62ab26",
+      "manifest_sha256": "7d70929268e004fb22695b9a8d40a2c1883f7fa7c697b2bbac790073ee62ab26",
+      "rows": 104544,
+      "manifest_rows": 104544,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 4808,
+        "2026-10-01_2026-10-15": 4520,
+        "2026-10-16_2026-10-31": 4808,
+        "2026-11-01_2026-11-15": 4520,
+        "2026-11-16_2026-11-30": 4520,
+        "2026-12-01_2026-12-15": 4520,
+        "2026-12-16_2026-12-30": 4232
+      },
+      "rows_consumed_strategy": 1532544,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 230784,
+        "2026-10-01_2026-10-15": 216960,
+        "2026-10-16_2026-10-31": 230784,
+        "2026-11-01_2026-11-15": 216960,
+        "2026-11-16_2026-11-30": 216960,
+        "2026-12-01_2026-12-15": 216960,
+        "2026-12-16_2026-12-30": 203136
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/60m",
+      "key": "bybit/BNBUSDT/60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/60m/BNBUSDT_60m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/60m/BNBUSDT_60m.parquet",
+      "sha256": "584a99df79542229c225902099ddb4f1967a2e79ecc43760f0095549b23cb78d",
+      "manifest_sha256": "584a99df79542229c225902099ddb4f1967a2e79ecc43760f0095549b23cb78d",
+      "rows": 8712,
+      "manifest_rows": 8712,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 584,
+        "2026-10-01_2026-10-15": 560,
+        "2026-10-16_2026-10-31": 584,
+        "2026-11-01_2026-11-15": 560,
+        "2026-11-16_2026-11-30": 560,
+        "2026-12-01_2026-12-15": 560,
+        "2026-12-16_2026-12-30": 536
+      },
+      "rows_consumed_strategy": 378624,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 56064,
+        "2026-10-01_2026-10-15": 53760,
+        "2026-10-16_2026-10-31": 56064,
+        "2026-11-01_2026-11-15": 53760,
+        "2026-11-16_2026-11-30": 53760,
+        "2026-12-01_2026-12-15": 53760,
+        "2026-12-16_2026-12-30": 51456
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/10m",
+      "key": "bybit/BTCUSDT/10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/10m/BTCUSDT_10m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/10m/BTCUSDT_10m.parquet",
+      "sha256": "605c083eff6e1a572e1ea750b1ea05cb2008311e93db1872fa37eb28f6d3d144",
+      "manifest_sha256": "605c083eff6e1a572e1ea750b1ea05cb2008311e93db1872fa37eb28f6d3d144",
+      "rows": 52272,
+      "manifest_rows": 52272,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 2504,
+        "2026-10-01_2026-10-15": 2360,
+        "2026-10-16_2026-10-31": 2504,
+        "2026-11-01_2026-11-15": 2360,
+        "2026-11-16_2026-11-30": 2360,
+        "2026-12-01_2026-12-15": 2360,
+        "2026-12-16_2026-12-30": 2216
+      },
+      "rows_consumed_strategy": 2399616,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 360576,
+        "2026-10-01_2026-10-15": 339840,
+        "2026-10-16_2026-10-31": 360576,
+        "2026-11-01_2026-11-15": 339840,
+        "2026-11-16_2026-11-30": 339840,
+        "2026-12-01_2026-12-15": 339840,
+        "2026-12-16_2026-12-30": 319104
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/1d",
+      "key": "bybit/BTCUSDT/1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/1d/BTCUSDT_1d.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/1d/BTCUSDT_1d.parquet",
+      "sha256": "504b32fcbe474a541f4c001e7aaf0fb9cdcc554201a0b190cb9f340981edfdca",
+      "manifest_sha256": "504b32fcbe474a541f4c001e7aaf0fb9cdcc554201a0b190cb9f340981edfdca",
+      "rows": 363,
+      "manifest_rows": 363,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 216,
+        "2026-10-01_2026-10-15": 215,
+        "2026-10-16_2026-10-31": 216,
+        "2026-11-01_2026-11-15": 215,
+        "2026-11-16_2026-11-30": 215,
+        "2026-12-01_2026-12-15": 215,
+        "2026-12-16_2026-12-30": 214
+      },
+      "rows_consumed_strategy": 216864,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 31104,
+        "2026-10-01_2026-10-15": 30960,
+        "2026-10-16_2026-10-31": 31104,
+        "2026-11-01_2026-11-15": 30960,
+        "2026-11-16_2026-11-30": 30960,
+        "2026-12-01_2026-12-15": 30960,
+        "2026-12-16_2026-12-30": 30816
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/1m",
+      "key": "bybit/BTCUSDT/1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/1m/BTCUSDT_1m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/1m/BTCUSDT_1m.parquet",
+      "sha256": "2ad9d8ecafd009311dc436c99a72b25d90483bce57114ce7b02158435962e3d3",
+      "manifest_sha256": "2ad9d8ecafd009311dc436c99a72b25d90483bce57114ce7b02158435962e3d3",
+      "rows": 172800,
+      "manifest_rows": 172800,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 23240,
+        "2026-10-01_2026-10-15": 21800,
+        "2026-10-16_2026-10-31": 23240,
+        "2026-11-01_2026-11-15": 21800,
+        "2026-11-16_2026-11-30": 21800,
+        "2026-12-01_2026-12-15": 21800,
+        "2026-12-16_2026-12-30": 20360
+      },
+      "rows_consumed_strategy": 22181760,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 3346560,
+        "2026-10-01_2026-10-15": 3139200,
+        "2026-10-16_2026-10-31": 3346560,
+        "2026-11-01_2026-11-15": 3139200,
+        "2026-11-16_2026-11-30": 3139200,
+        "2026-12-01_2026-12-15": 3139200,
+        "2026-12-16_2026-12-30": 2931840
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/20m",
+      "key": "bybit/BTCUSDT/20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/20m/BTCUSDT_20m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/20m/BTCUSDT_20m.parquet",
+      "sha256": "255f0e1ed01d773baa704c858b8dfb13aac0e8ac0f570751b97b882bb001022d",
+      "manifest_sha256": "255f0e1ed01d773baa704c858b8dfb13aac0e8ac0f570751b97b882bb001022d",
+      "rows": 26136,
+      "manifest_rows": 26136,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1352,
+        "2026-10-01_2026-10-15": 1280,
+        "2026-10-16_2026-10-31": 1352,
+        "2026-11-01_2026-11-15": 1280,
+        "2026-11-16_2026-11-30": 1280,
+        "2026-12-01_2026-12-15": 1280,
+        "2026-12-16_2026-12-30": 1208
+      },
+      "rows_consumed_strategy": 1300608,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 194688,
+        "2026-10-01_2026-10-15": 184320,
+        "2026-10-16_2026-10-31": 194688,
+        "2026-11-01_2026-11-15": 184320,
+        "2026-11-16_2026-11-30": 184320,
+        "2026-12-01_2026-12-15": 184320,
+        "2026-12-16_2026-12-30": 173952
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/2h",
+      "key": "bybit/BTCUSDT/2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/2h/BTCUSDT_2h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/2h/BTCUSDT_2h.parquet",
+      "sha256": "486f67a0b03e9969337037e6f401c31e428c17403635ec2668012f512fb14a45",
+      "manifest_sha256": "486f67a0b03e9969337037e6f401c31e428c17403635ec2668012f512fb14a45",
+      "rows": 4356,
+      "manifest_rows": 4356,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 392,
+        "2026-10-01_2026-10-15": 380,
+        "2026-10-16_2026-10-31": 392,
+        "2026-11-01_2026-11-15": 380,
+        "2026-11-16_2026-11-30": 380,
+        "2026-12-01_2026-12-15": 380,
+        "2026-12-16_2026-12-30": 368
+      },
+      "rows_consumed_strategy": 384768,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 56448,
+        "2026-10-01_2026-10-15": 54720,
+        "2026-10-16_2026-10-31": 56448,
+        "2026-11-01_2026-11-15": 54720,
+        "2026-11-16_2026-11-30": 54720,
+        "2026-12-01_2026-12-15": 54720,
+        "2026-12-16_2026-12-30": 52992
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/30m",
+      "key": "bybit/BTCUSDT/30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/30m/BTCUSDT_30m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/30m/BTCUSDT_30m.parquet",
+      "sha256": "8073c7713ab07a8abde48b6f1d9f139138a7865992993853298025b831a6ba43",
+      "manifest_sha256": "8073c7713ab07a8abde48b6f1d9f139138a7865992993853298025b831a6ba43",
+      "rows": 17424,
+      "manifest_rows": 17424,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 968,
+        "2026-10-01_2026-10-15": 920,
+        "2026-10-16_2026-10-31": 968,
+        "2026-11-01_2026-11-15": 920,
+        "2026-11-16_2026-11-30": 920,
+        "2026-12-01_2026-12-15": 920,
+        "2026-12-16_2026-12-30": 872
+      },
+      "rows_consumed_strategy": 934272,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 139392,
+        "2026-10-01_2026-10-15": 132480,
+        "2026-10-16_2026-10-31": 139392,
+        "2026-11-01_2026-11-15": 132480,
+        "2026-11-16_2026-11-30": 132480,
+        "2026-12-01_2026-12-15": 132480,
+        "2026-12-16_2026-12-30": 125568
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/45m",
+      "key": "bybit/BTCUSDT/45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/45m/BTCUSDT_45m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/45m/BTCUSDT_45m.parquet",
+      "sha256": "540fb17b3e484d6cec077ef3201fced5284a7a6da3a901dee7c80329531bc322",
+      "manifest_sha256": "540fb17b3e484d6cec077ef3201fced5284a7a6da3a901dee7c80329531bc322",
+      "rows": 11616,
+      "manifest_rows": 11616,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 712,
+        "2026-10-01_2026-10-15": 680,
+        "2026-10-16_2026-10-31": 712,
+        "2026-11-01_2026-11-15": 680,
+        "2026-11-16_2026-11-30": 680,
+        "2026-12-01_2026-12-15": 680,
+        "2026-12-16_2026-12-30": 648
+      },
+      "rows_consumed_strategy": 1380096,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 205056,
+        "2026-10-01_2026-10-15": 195840,
+        "2026-10-16_2026-10-31": 205056,
+        "2026-11-01_2026-11-15": 195840,
+        "2026-11-16_2026-11-30": 195840,
+        "2026-12-01_2026-12-15": 195840,
+        "2026-12-16_2026-12-30": 186624
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/4h",
+      "key": "bybit/BTCUSDT/4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/4h/BTCUSDT_4h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/4h/BTCUSDT_4h.parquet",
+      "sha256": "d6e29c1de651617308e86485ed05d93719b21ae230ebad47d9be2037d39ff6a9",
+      "manifest_sha256": "d6e29c1de651617308e86485ed05d93719b21ae230ebad47d9be2037d39ff6a9",
+      "rows": 2178,
+      "manifest_rows": 2178,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 296,
+        "2026-10-01_2026-10-15": 290,
+        "2026-10-16_2026-10-31": 296,
+        "2026-11-01_2026-11-15": 290,
+        "2026-11-16_2026-11-30": 290,
+        "2026-12-01_2026-12-15": 290,
+        "2026-12-16_2026-12-30": 284
+      },
+      "rows_consumed_strategy": 293184,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 42624,
+        "2026-10-01_2026-10-15": 41760,
+        "2026-10-16_2026-10-31": 42624,
+        "2026-11-01_2026-11-15": 41760,
+        "2026-11-16_2026-11-30": 41760,
+        "2026-12-01_2026-12-15": 41760,
+        "2026-12-16_2026-12-30": 40896
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/5m",
+      "key": "bybit/BTCUSDT/5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/5m/BTCUSDT_5m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/5m/BTCUSDT_5m.parquet",
+      "sha256": "00f088deed38e0382fb66c866dc596e1443e213db393824ed06523e3cd92cd34",
+      "manifest_sha256": "00f088deed38e0382fb66c866dc596e1443e213db393824ed06523e3cd92cd34",
+      "rows": 104544,
+      "manifest_rows": 104544,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 4808,
+        "2026-10-01_2026-10-15": 4520,
+        "2026-10-16_2026-10-31": 4808,
+        "2026-11-01_2026-11-15": 4520,
+        "2026-11-16_2026-11-30": 4520,
+        "2026-12-01_2026-12-15": 4520,
+        "2026-12-16_2026-12-30": 4232
+      },
+      "rows_consumed_strategy": 4597632,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 692352,
+        "2026-10-01_2026-10-15": 650880,
+        "2026-10-16_2026-10-31": 692352,
+        "2026-11-01_2026-11-15": 650880,
+        "2026-11-16_2026-11-30": 650880,
+        "2026-12-01_2026-12-15": 650880,
+        "2026-12-16_2026-12-30": 609408
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/60m",
+      "key": "bybit/BTCUSDT/60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/60m/BTCUSDT_60m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/60m/BTCUSDT_60m.parquet",
+      "sha256": "b74ae73076a2ae7ceba17aeba1bee0fca1bf9768d5e460d637bc47b3b5229da3",
+      "manifest_sha256": "b74ae73076a2ae7ceba17aeba1bee0fca1bf9768d5e460d637bc47b3b5229da3",
+      "rows": 8712,
+      "manifest_rows": 8712,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 584,
+        "2026-10-01_2026-10-15": 560,
+        "2026-10-16_2026-10-31": 584,
+        "2026-11-01_2026-11-15": 560,
+        "2026-11-16_2026-11-30": 560,
+        "2026-12-01_2026-12-15": 560,
+        "2026-12-16_2026-12-30": 536
+      },
+      "rows_consumed_strategy": 1135872,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 168192,
+        "2026-10-01_2026-10-15": 161280,
+        "2026-10-16_2026-10-31": 168192,
+        "2026-11-01_2026-11-15": 161280,
+        "2026-11-16_2026-11-30": 161280,
+        "2026-12-01_2026-12-15": 161280,
+        "2026-12-16_2026-12-30": 154368
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/10m",
+      "key": "bybit/ETHUSDT/10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/10m/ETHUSDT_10m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/10m/ETHUSDT_10m.parquet",
+      "sha256": "22e8141ec7c415dfba4bd4c8ebaf8b629665c2c22277886686d86e106220ed6d",
+      "manifest_sha256": "22e8141ec7c415dfba4bd4c8ebaf8b629665c2c22277886686d86e106220ed6d",
+      "rows": 52272,
+      "manifest_rows": 52272,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 2504,
+        "2026-10-01_2026-10-15": 2360,
+        "2026-10-16_2026-10-31": 2504,
+        "2026-11-01_2026-11-15": 2360,
+        "2026-11-16_2026-11-30": 2360,
+        "2026-12-01_2026-12-15": 2360,
+        "2026-12-16_2026-12-30": 2216
+      },
+      "rows_consumed_strategy": 2399616,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 360576,
+        "2026-10-01_2026-10-15": 339840,
+        "2026-10-16_2026-10-31": 360576,
+        "2026-11-01_2026-11-15": 339840,
+        "2026-11-16_2026-11-30": 339840,
+        "2026-12-01_2026-12-15": 339840,
+        "2026-12-16_2026-12-30": 319104
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/1d",
+      "key": "bybit/ETHUSDT/1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/1d/ETHUSDT_1d.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/1d/ETHUSDT_1d.parquet",
+      "sha256": "c0a0c4690a4044a41789c30d5b7550e31ac0d50ab97a5032f4b5b95761a51ac0",
+      "manifest_sha256": "c0a0c4690a4044a41789c30d5b7550e31ac0d50ab97a5032f4b5b95761a51ac0",
+      "rows": 363,
+      "manifest_rows": 363,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 216,
+        "2026-10-01_2026-10-15": 215,
+        "2026-10-16_2026-10-31": 216,
+        "2026-11-01_2026-11-15": 215,
+        "2026-11-16_2026-11-30": 215,
+        "2026-12-01_2026-12-15": 215,
+        "2026-12-16_2026-12-30": 214
+      },
+      "rows_consumed_strategy": 216864,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 31104,
+        "2026-10-01_2026-10-15": 30960,
+        "2026-10-16_2026-10-31": 31104,
+        "2026-11-01_2026-11-15": 30960,
+        "2026-11-16_2026-11-30": 30960,
+        "2026-12-01_2026-12-15": 30960,
+        "2026-12-16_2026-12-30": 30816
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/1m",
+      "key": "bybit/ETHUSDT/1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/1m/ETHUSDT_1m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/1m/ETHUSDT_1m.parquet",
+      "sha256": "e44aa0c1d846f7c83efb429f2531f7863a5ccd8248e8a19fd17a88330878370b",
+      "manifest_sha256": "e44aa0c1d846f7c83efb429f2531f7863a5ccd8248e8a19fd17a88330878370b",
+      "rows": 172800,
+      "manifest_rows": 172800,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 23240,
+        "2026-10-01_2026-10-15": 21800,
+        "2026-10-16_2026-10-31": 23240,
+        "2026-11-01_2026-11-15": 21800,
+        "2026-11-16_2026-11-30": 21800,
+        "2026-12-01_2026-12-15": 21800,
+        "2026-12-16_2026-12-30": 20360
+      },
+      "rows_consumed_strategy": 22181760,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 3346560,
+        "2026-10-01_2026-10-15": 3139200,
+        "2026-10-16_2026-10-31": 3346560,
+        "2026-11-01_2026-11-15": 3139200,
+        "2026-11-16_2026-11-30": 3139200,
+        "2026-12-01_2026-12-15": 3139200,
+        "2026-12-16_2026-12-30": 2931840
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/20m",
+      "key": "bybit/ETHUSDT/20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/20m/ETHUSDT_20m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/20m/ETHUSDT_20m.parquet",
+      "sha256": "35e856dfe44352962897cdcf513dd083e2364de6a3bf3deda7f03108a7d5d6cb",
+      "manifest_sha256": "35e856dfe44352962897cdcf513dd083e2364de6a3bf3deda7f03108a7d5d6cb",
+      "rows": 26136,
+      "manifest_rows": 26136,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1352,
+        "2026-10-01_2026-10-15": 1280,
+        "2026-10-16_2026-10-31": 1352,
+        "2026-11-01_2026-11-15": 1280,
+        "2026-11-16_2026-11-30": 1280,
+        "2026-12-01_2026-12-15": 1280,
+        "2026-12-16_2026-12-30": 1208
+      },
+      "rows_consumed_strategy": 1300608,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 194688,
+        "2026-10-01_2026-10-15": 184320,
+        "2026-10-16_2026-10-31": 194688,
+        "2026-11-01_2026-11-15": 184320,
+        "2026-11-16_2026-11-30": 184320,
+        "2026-12-01_2026-12-15": 184320,
+        "2026-12-16_2026-12-30": 173952
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/2h",
+      "key": "bybit/ETHUSDT/2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/2h/ETHUSDT_2h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/2h/ETHUSDT_2h.parquet",
+      "sha256": "99f96bcd8359bb3f99f09af8ecac907ae4d6c426aab0c748eea7b5786f247eaf",
+      "manifest_sha256": "99f96bcd8359bb3f99f09af8ecac907ae4d6c426aab0c748eea7b5786f247eaf",
+      "rows": 4356,
+      "manifest_rows": 4356,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 392,
+        "2026-10-01_2026-10-15": 380,
+        "2026-10-16_2026-10-31": 392,
+        "2026-11-01_2026-11-15": 380,
+        "2026-11-16_2026-11-30": 380,
+        "2026-12-01_2026-12-15": 380,
+        "2026-12-16_2026-12-30": 368
+      },
+      "rows_consumed_strategy": 384768,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 56448,
+        "2026-10-01_2026-10-15": 54720,
+        "2026-10-16_2026-10-31": 56448,
+        "2026-11-01_2026-11-15": 54720,
+        "2026-11-16_2026-11-30": 54720,
+        "2026-12-01_2026-12-15": 54720,
+        "2026-12-16_2026-12-30": 52992
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/30m",
+      "key": "bybit/ETHUSDT/30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/30m/ETHUSDT_30m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/30m/ETHUSDT_30m.parquet",
+      "sha256": "426fd45859b87df487e6648bcc91ba8d8ef43e97842823ce1f6a640f9688b738",
+      "manifest_sha256": "426fd45859b87df487e6648bcc91ba8d8ef43e97842823ce1f6a640f9688b738",
+      "rows": 17424,
+      "manifest_rows": 17424,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 968,
+        "2026-10-01_2026-10-15": 920,
+        "2026-10-16_2026-10-31": 968,
+        "2026-11-01_2026-11-15": 920,
+        "2026-11-16_2026-11-30": 920,
+        "2026-12-01_2026-12-15": 920,
+        "2026-12-16_2026-12-30": 872
+      },
+      "rows_consumed_strategy": 934272,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 139392,
+        "2026-10-01_2026-10-15": 132480,
+        "2026-10-16_2026-10-31": 139392,
+        "2026-11-01_2026-11-15": 132480,
+        "2026-11-16_2026-11-30": 132480,
+        "2026-12-01_2026-12-15": 132480,
+        "2026-12-16_2026-12-30": 125568
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/45m",
+      "key": "bybit/ETHUSDT/45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/45m/ETHUSDT_45m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/45m/ETHUSDT_45m.parquet",
+      "sha256": "89d629a519523ecdfcfa94ec6b865235b0142ec6d7ded7e3f16981ceb32aae25",
+      "manifest_sha256": "89d629a519523ecdfcfa94ec6b865235b0142ec6d7ded7e3f16981ceb32aae25",
+      "rows": 11616,
+      "manifest_rows": 11616,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 712,
+        "2026-10-01_2026-10-15": 680,
+        "2026-10-16_2026-10-31": 712,
+        "2026-11-01_2026-11-15": 680,
+        "2026-11-16_2026-11-30": 680,
+        "2026-12-01_2026-12-15": 680,
+        "2026-12-16_2026-12-30": 648
+      },
+      "rows_consumed_strategy": 1380096,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 205056,
+        "2026-10-01_2026-10-15": 195840,
+        "2026-10-16_2026-10-31": 205056,
+        "2026-11-01_2026-11-15": 195840,
+        "2026-11-16_2026-11-30": 195840,
+        "2026-12-01_2026-12-15": 195840,
+        "2026-12-16_2026-12-30": 186624
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/4h",
+      "key": "bybit/ETHUSDT/4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/4h/ETHUSDT_4h.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/4h/ETHUSDT_4h.parquet",
+      "sha256": "50da595e925bb51548f7171340447d73f0bf486f9c99e27719b34a7536941e91",
+      "manifest_sha256": "50da595e925bb51548f7171340447d73f0bf486f9c99e27719b34a7536941e91",
+      "rows": 2178,
+      "manifest_rows": 2178,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 296,
+        "2026-10-01_2026-10-15": 290,
+        "2026-10-16_2026-10-31": 296,
+        "2026-11-01_2026-11-15": 290,
+        "2026-11-16_2026-11-30": 290,
+        "2026-12-01_2026-12-15": 290,
+        "2026-12-16_2026-12-30": 284
+      },
+      "rows_consumed_strategy": 293184,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 42624,
+        "2026-10-01_2026-10-15": 41760,
+        "2026-10-16_2026-10-31": 42624,
+        "2026-11-01_2026-11-15": 41760,
+        "2026-11-16_2026-11-30": 41760,
+        "2026-12-01_2026-12-15": 41760,
+        "2026-12-16_2026-12-30": 40896
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/5m",
+      "key": "bybit/ETHUSDT/5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/5m/ETHUSDT_5m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/5m/ETHUSDT_5m.parquet",
+      "sha256": "0dc5ecebbb279927c1dc2914235df21cf1f1d3af6b7d6b6ee7ce91ee3a409c3a",
+      "manifest_sha256": "0dc5ecebbb279927c1dc2914235df21cf1f1d3af6b7d6b6ee7ce91ee3a409c3a",
+      "rows": 104544,
+      "manifest_rows": 104544,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 4808,
+        "2026-10-01_2026-10-15": 4520,
+        "2026-10-16_2026-10-31": 4808,
+        "2026-11-01_2026-11-15": 4520,
+        "2026-11-16_2026-11-30": 4520,
+        "2026-12-01_2026-12-15": 4520,
+        "2026-12-16_2026-12-30": 4232
+      },
+      "rows_consumed_strategy": 4597632,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 692352,
+        "2026-10-01_2026-10-15": 650880,
+        "2026-10-16_2026-10-31": 692352,
+        "2026-11-01_2026-11-15": 650880,
+        "2026-11-16_2026-11-30": 650880,
+        "2026-12-01_2026-12-15": 650880,
+        "2026-12-16_2026-12-30": 609408
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/60m",
+      "key": "bybit/ETHUSDT/60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/60m/ETHUSDT_60m.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/60m/ETHUSDT_60m.parquet",
+      "sha256": "b9e2a9c0f2ed90acd18f895180ee5e926e4b53e42268c972e76889916c0be83b",
+      "manifest_sha256": "b9e2a9c0f2ed90acd18f895180ee5e926e4b53e42268c972e76889916c0be83b",
+      "rows": 8712,
+      "manifest_rows": 8712,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 584,
+        "2026-10-01_2026-10-15": 560,
+        "2026-10-16_2026-10-31": 584,
+        "2026-11-01_2026-11-15": 560,
+        "2026-11-16_2026-11-30": 560,
+        "2026-12-01_2026-12-15": 560,
+        "2026-12-16_2026-12-30": 536
+      },
+      "rows_consumed_strategy": 1135872,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 168192,
+        "2026-10-01_2026-10-15": 161280,
+        "2026-10-16_2026-10-31": 168192,
+        "2026-11-01_2026-11-15": 161280,
+        "2026-11-16_2026-11-30": 161280,
+        "2026-12-01_2026-12-15": 161280,
+        "2026-12-16_2026-12-30": 154368
+      },
+      "rows_consumed_fine": 0
+    },
+    {
+      "dataset_key": "bybit/BNBUSDT/10s",
+      "key": "bybit/BNBUSDT/10s",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/bybit/BNBUSDT/10s/BNBUSDT_10s.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/bybit/BNBUSDT/10s/BNBUSDT_10s.parquet",
+      "sha256": "3be02dff8428c36c516a318328b767656265e447bf28738ecd3cd61a2c2f4eba",
+      "manifest_sha256": "3be02dff8428c36c516a318328b767656265e447bf28738ecd3cd61a2c2f4eba",
+      "rows": 751171,
+      "manifest_rows": 751171,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 104301,
+        "2026-10-01_2026-10-15": 91345,
+        "2026-10-16_2026-10-31": 108531,
+        "2026-11-01_2026-11-15": 109214,
+        "2026-11-16_2026-11-30": 115309,
+        "2026-12-01_2026-12-15": 118292,
+        "2026-12-16_2026-12-30": 104185
+      },
+      "rows_consumed_strategy": 0,
+      "rows_consumed_fine": 312489632,
+      "rows_consumed_fine_per_slice": {
+        "2026-09-15_2026-09-30": 43389216,
+        "2026-10-01_2026-10-15": 37999520,
+        "2026-10-16_2026-10-31": 45148896,
+        "2026-11-01_2026-11-15": 45433024,
+        "2026-11-16_2026-11-30": 47968544,
+        "2026-12-01_2026-12-15": 49209472,
+        "2026-12-16_2026-12-30": 43340960
+      }
+    },
+    {
+      "dataset_key": "bybit/BTCUSDT/10s",
+      "key": "bybit/BTCUSDT/10s",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/bybit/BTCUSDT/10s/BTCUSDT_10s.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/bybit/BTCUSDT/10s/BTCUSDT_10s.parquet",
+      "sha256": "55374d266c323f7e59ba92eba2db49478329af261a728fa2e65590b3969990c0",
+      "manifest_sha256": "55374d266c323f7e59ba92eba2db49478329af261a728fa2e65590b3969990c0",
+      "rows": 913428,
+      "manifest_rows": 913428,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 137723,
+        "2026-10-01_2026-10-15": 128827,
+        "2026-10-16_2026-10-31": 137735,
+        "2026-11-01_2026-11-15": 129151,
+        "2026-11-16_2026-11-30": 129515,
+        "2026-12-01_2026-12-15": 129546,
+        "2026-12-16_2026-12-30": 120937
+      },
+      "rows_consumed_strategy": 0,
+      "rows_consumed_fine": 1139965632,
+      "rows_consumed_fine_per_slice": {
+        "2026-09-15_2026-09-30": 171878304,
+        "2026-10-01_2026-10-15": 160776096,
+        "2026-10-16_2026-10-31": 171893280,
+        "2026-11-01_2026-11-15": 161180448,
+        "2026-11-16_2026-11-30": 161634720,
+        "2026-12-01_2026-12-15": 161673408,
+        "2026-12-16_2026-12-30": 150929376
+      }
+    },
+    {
+      "dataset_key": "bybit/ETHUSDT/10s",
+      "key": "bybit/ETHUSDT/10s",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/bybit/ETHUSDT/10s/ETHUSDT_10s.parquet",
+      "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/bybit/ETHUSDT/10s/ETHUSDT_10s.parquet",
+      "sha256": "858a101b31d31d7cce1e59be676cc8bf58da2dbc1fc679a0fb67dec57add459c",
+      "manifest_sha256": "858a101b31d31d7cce1e59be676cc8bf58da2dbc1fc679a0fb67dec57add459c",
+      "rows": 913048,
+      "manifest_rows": 913048,
+      "governance_status": "PASS",
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 137715,
+        "2026-10-01_2026-10-15": 128749,
+        "2026-10-16_2026-10-31": 137848,
+        "2026-11-01_2026-11-15": 129061,
+        "2026-11-16_2026-11-30": 129355,
+        "2026-12-01_2026-12-15": 129479,
+        "2026-12-16_2026-12-30": 120847
+      },
+      "rows_consumed_strategy": 0,
+      "rows_consumed_fine": 1139491392,
+      "rows_consumed_fine_per_slice": {
+        "2026-09-15_2026-09-30": 171868320,
+        "2026-10-01_2026-10-15": 160678752,
+        "2026-10-16_2026-10-31": 172034304,
+        "2026-11-01_2026-11-15": 161068128,
+        "2026-11-16_2026-11-30": 161435040,
+        "2026-12-01_2026-12-15": 161589792,
+        "2026-12-16_2026-12-30": 150817056
+      }
+    }
+  ],
+  "derived_timeframes": {
+    "bybit/BTCUSDT/15m": {
+      "timeframe": "15m",
+      "sl_variant": "sl250",
+      "source_dataset_key": "bybit/BTCUSDT/5m",
+      "rule": "UTC epoch-aligned 3x5m full buckets only (SPEC_V6 section 1)",
+      "source_rows": 104544,
+      "derived_rows": 34848,
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1736,
+        "2026-10-01_2026-10-15": 1640,
+        "2026-10-16_2026-10-31": 1736,
+        "2026-11-01_2026-11-15": 1640,
+        "2026-11-16_2026-11-30": 1640,
+        "2026-12-01_2026-12-15": 1640,
+        "2026-12-16_2026-12-30": 1544
+      },
+      "rows_consumed_strategy": 1666944,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 249984,
+        "2026-10-01_2026-10-15": 236160,
+        "2026-10-16_2026-10-31": 249984,
+        "2026-11-01_2026-11-15": 236160,
+        "2026-11-16_2026-11-30": 236160,
+        "2026-12-01_2026-12-15": 236160,
+        "2026-12-16_2026-12-30": 222336
+      }
+    },
+    "bybit/ETHUSDT/15m": {
+      "timeframe": "15m",
+      "sl_variant": "sl250",
+      "source_dataset_key": "bybit/ETHUSDT/5m",
+      "rule": "UTC epoch-aligned 3x5m full buckets only (SPEC_V6 section 1)",
+      "source_rows": 104544,
+      "derived_rows": 34848,
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1736,
+        "2026-10-01_2026-10-15": 1640,
+        "2026-10-16_2026-10-31": 1736,
+        "2026-11-01_2026-11-15": 1640,
+        "2026-11-16_2026-11-30": 1640,
+        "2026-12-01_2026-12-15": 1640,
+        "2026-12-16_2026-12-30": 1544
+      },
+      "rows_consumed_strategy": 1666944,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 249984,
+        "2026-10-01_2026-10-15": 236160,
+        "2026-10-16_2026-10-31": 249984,
+        "2026-11-01_2026-11-15": 236160,
+        "2026-11-16_2026-11-30": 236160,
+        "2026-12-01_2026-12-15": 236160,
+        "2026-12-16_2026-12-30": 222336
+      }
+    },
+    "bybit/BNBUSDT/15m": {
+      "timeframe": "15m",
+      "sl_variant": "sl250",
+      "source_dataset_key": "bybit/BNBUSDT/5m",
+      "rule": "UTC epoch-aligned 3x5m full buckets only (SPEC_V6 section 1)",
+      "source_rows": 104544,
+      "derived_rows": 34848,
+      "rows_fed_per_slice": {
+        "2026-09-15_2026-09-30": 1736,
+        "2026-10-01_2026-10-15": 1640,
+        "2026-10-16_2026-10-31": 1736,
+        "2026-11-01_2026-11-15": 1640,
+        "2026-11-16_2026-11-30": 1640,
+        "2026-12-01_2026-12-15": 1640,
+        "2026-12-16_2026-12-30": 1544
+      },
+      "rows_consumed_strategy": 555648,
+      "rows_consumed_strategy_per_slice": {
+        "2026-09-15_2026-09-30": 83328,
+        "2026-10-01_2026-10-15": 78720,
+        "2026-10-16_2026-10-31": 83328,
+        "2026-11-01_2026-11-15": 78720,
+        "2026-11-16_2026-11-30": 78720,
+        "2026-12-01_2026-12-15": 78720,
+        "2026-12-16_2026-12-30": 74112
+      }
+    }
+  }
+}

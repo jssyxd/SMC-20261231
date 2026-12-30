@@ -1,0 +1,805 @@
+{
+  "matrix": "smc_matrix_v6",
+  "created_utc": "2026-12-31",
+  "description": "SL/TF equivalence matrix governed dataset: 1m from v3; 5m..1d composed from v5 5m (complete full buckets only)",
+  "timeframes": [
+    "1m",
+    "5m",
+    "10m",
+    "15m",
+    "20m",
+    "30m",
+    "45m",
+    "60m",
+    "2h",
+    "4h",
+    "1d"
+  ],
+  "tf_ms": {
+    "1m": 60000,
+    "5m": 300000,
+    "10m": 600000,
+    "15m": 900000,
+    "20m": 1200000,
+    "30m": 1800000,
+    "45m": 2700000,
+    "60m": 3600000,
+    "2h": 7200000,
+    "4h": 14400000,
+    "1d": 86400000
+  },
+  "slices": [
+    {
+      "name": "2026-09-15_2026-09-30",
+      "start": "2026-09-15",
+      "end_exclusive": "2026-10-01",
+      "start_ms": 1789430400000,
+      "end_ms": 1790812800000,
+      "bounds": "(start_ms, end_ms]"
+    },
+    {
+      "name": "2026-10-01_2026-10-15",
+      "start": "2026-10-01",
+      "end_exclusive": "2026-10-16",
+      "start_ms": 1790812800000,
+      "end_ms": 1792108800000,
+      "bounds": "(start_ms, end_ms]"
+    },
+    {
+      "name": "2026-10-16_2026-10-31",
+      "start": "2026-10-16",
+      "end_exclusive": "2026-11-01",
+      "start_ms": 1792108800000,
+      "end_ms": 1793491200000,
+      "bounds": "(start_ms, end_ms]"
+    },
+    {
+      "name": "2026-11-01_2026-11-15",
+      "start": "2026-11-01",
+      "end_exclusive": "2026-11-16",
+      "start_ms": 1793491200000,
+      "end_ms": 1794787200000,
+      "bounds": "(start_ms, end_ms]"
+    },
+    {
+      "name": "2026-11-16_2026-11-30",
+      "start": "2026-11-16",
+      "end_exclusive": "2026-12-01",
+      "start_ms": 1794787200000,
+      "end_ms": 1796083200000,
+      "bounds": "(start_ms, end_ms]"
+    },
+    {
+      "name": "2026-12-01_2026-12-15",
+      "start": "2026-12-01",
+      "end_exclusive": "2026-12-16",
+      "start_ms": 1796083200000,
+      "end_ms": 1797379200000,
+      "bounds": "(start_ms, end_ms]"
+    },
+    {
+      "name": "2026-12-16_2026-12-30",
+      "start": "2026-12-16",
+      "end_exclusive": "2026-12-30",
+      "start_ms": 1797379200000,
+      "end_ms": 1798588800000,
+      "bounds": "(start_ms, end_ms]"
+    }
+  ],
+  "datasets": [
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/1m/BNBUSDT_1m.parquet",
+      "rows": 172800,
+      "sha256": "71d540e44058a41ecb78ec383fc06bfbc9b3350e01cdabc397e06caf9435b779",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v3_1m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/5m/BNBUSDT_5m.parquet",
+      "rows": 104544,
+      "sha256": "7d70929268e004fb22695b9a8d40a2c1883f7fa7c697b2bbac790073ee62ab26",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/10m/BNBUSDT_10m.parquet",
+      "rows": 52272,
+      "sha256": "e85ad93ca88a2892ff76fd40e5186ade00529fff9b884115ac0b04d5262a4551",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "15m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v6\\bybit\\BNBUSDT\\15m\\BNBUSDT_15m.parquet",
+      "rows": 34848,
+      "sha256": "ca3013bf6ac786310304fa8968921cdb4984ce768480944423f2f0be4f77c720",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/20m/BNBUSDT_20m.parquet",
+      "rows": 26136,
+      "sha256": "24145500c31b49d2b9f438aeede054c577cd5306469daecfcb988efa86651199",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/30m/BNBUSDT_30m.parquet",
+      "rows": 17424,
+      "sha256": "5904d261bb381aed481ebe4bcdd85eb570482099aa97ecb91b85bfb85ec5630d",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/45m/BNBUSDT_45m.parquet",
+      "rows": 11616,
+      "sha256": "2cb17715ffbee40b746196613eea14fdf182398078c164885283e156cbb48807",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/60m/BNBUSDT_60m.parquet",
+      "rows": 8712,
+      "sha256": "584a99df79542229c225902099ddb4f1967a2e79ecc43760f0095549b23cb78d",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/2h/BNBUSDT_2h.parquet",
+      "rows": 4356,
+      "sha256": "fc1de270d4166aae7d82d68d5372fb6fbbc3247c1de89ecbe16aea730fa35ab9",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/4h/BNBUSDT_4h.parquet",
+      "rows": 2178,
+      "sha256": "313f594813e45296696c87935203472a7b088319bf183acf5efad89edecdf3dc",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "tf": "1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BNBUSDT/1d/BNBUSDT_1d.parquet",
+      "rows": 363,
+      "sha256": "b413215c13d8d817cd258430a6845544a37434559b5e05ce7de5516218e95a90",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/1m/BTCUSDT_1m.parquet",
+      "rows": 172800,
+      "sha256": "2ad9d8ecafd009311dc436c99a72b25d90483bce57114ce7b02158435962e3d3",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v3_1m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/5m/BTCUSDT_5m.parquet",
+      "rows": 104544,
+      "sha256": "00f088deed38e0382fb66c866dc596e1443e213db393824ed06523e3cd92cd34",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/10m/BTCUSDT_10m.parquet",
+      "rows": 52272,
+      "sha256": "605c083eff6e1a572e1ea750b1ea05cb2008311e93db1872fa37eb28f6d3d144",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v6\\bybit\\BTCUSDT\\15m\\BTCUSDT_15m.parquet",
+      "rows": 34848,
+      "sha256": "111c90edc232ea6140589cea66199db96aace64c7cf2b6dc2ea977e54696c2b9",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/20m/BTCUSDT_20m.parquet",
+      "rows": 26136,
+      "sha256": "255f0e1ed01d773baa704c858b8dfb13aac0e8ac0f570751b97b882bb001022d",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/30m/BTCUSDT_30m.parquet",
+      "rows": 17424,
+      "sha256": "8073c7713ab07a8abde48b6f1d9f139138a7865992993853298025b831a6ba43",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/45m/BTCUSDT_45m.parquet",
+      "rows": 11616,
+      "sha256": "540fb17b3e484d6cec077ef3201fced5284a7a6da3a901dee7c80329531bc322",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/60m/BTCUSDT_60m.parquet",
+      "rows": 8712,
+      "sha256": "b74ae73076a2ae7ceba17aeba1bee0fca1bf9768d5e460d637bc47b3b5229da3",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/2h/BTCUSDT_2h.parquet",
+      "rows": 4356,
+      "sha256": "486f67a0b03e9969337037e6f401c31e428c17403635ec2668012f512fb14a45",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/4h/BTCUSDT_4h.parquet",
+      "rows": 2178,
+      "sha256": "d6e29c1de651617308e86485ed05d93719b21ae230ebad47d9be2037d39ff6a9",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/BTCUSDT/1d/BTCUSDT_1d.parquet",
+      "rows": 363,
+      "sha256": "504b32fcbe474a541f4c001e7aaf0fb9cdcc554201a0b190cb9f340981edfdca",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/1m/ETHUSDT_1m.parquet",
+      "rows": 172800,
+      "sha256": "e44aa0c1d846f7c83efb429f2531f7863a5ccd8248e8a19fd17a88330878370b",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v3_1m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/5m/ETHUSDT_5m.parquet",
+      "rows": 104544,
+      "sha256": "0dc5ecebbb279927c1dc2914235df21cf1f1d3af6b7d6b6ee7ce91ee3a409c3a",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/10m/ETHUSDT_10m.parquet",
+      "rows": 52272,
+      "sha256": "22e8141ec7c415dfba4bd4c8ebaf8b629665c2c22277886686d86e106220ed6d",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "15m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v6\\bybit\\ETHUSDT\\15m\\ETHUSDT_15m.parquet",
+      "rows": 34848,
+      "sha256": "a19b7939368eec2343f103a8e3acc5e3bb6e4922902176f496db002e62cdf912",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/20m/ETHUSDT_20m.parquet",
+      "rows": 26136,
+      "sha256": "35e856dfe44352962897cdcf513dd083e2364de6a3bf3deda7f03108a7d5d6cb",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/30m/ETHUSDT_30m.parquet",
+      "rows": 17424,
+      "sha256": "426fd45859b87df487e6648bcc91ba8d8ef43e97842823ce1f6a640f9688b738",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/45m/ETHUSDT_45m.parquet",
+      "rows": 11616,
+      "sha256": "89d629a519523ecdfcfa94ec6b865235b0142ec6d7ded7e3f16981ceb32aae25",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/60m/ETHUSDT_60m.parquet",
+      "rows": 8712,
+      "sha256": "b9e2a9c0f2ed90acd18f895180ee5e926e4b53e42268c972e76889916c0be83b",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/2h/ETHUSDT_2h.parquet",
+      "rows": 4356,
+      "sha256": "99f96bcd8359bb3f99f09af8ecac907ae4d6c426aab0c748eea7b5786f247eaf",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/4h/ETHUSDT_4h.parquet",
+      "rows": 2178,
+      "sha256": "50da595e925bb51548f7171340447d73f0bf486f9c99e27719b34a7536941e91",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/bybit/ETHUSDT/1d/ETHUSDT_1d.parquet",
+      "rows": 363,
+      "sha256": "c0a0c4690a4044a41789c30d5b7550e31ac0d50ab97a5032f4b5b95761a51ac0",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/1m/BNB-USDT-SWAP_1m.parquet",
+      "rows": 172709,
+      "sha256": "38a4d040e1be32aa02ba9967cd5a9f7c56926a02066cdd3a3516c85d3bd7cec4",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v3_1m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/5m/BNB-USDT-SWAP_5m.parquet",
+      "rows": 104544,
+      "sha256": "e425ffec0831c11d8a0c7a80b1533152bfed2b09e3ecc4df34c52be5ec547b8a",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/10m/BNB-USDT-SWAP_10m.parquet",
+      "rows": 52272,
+      "sha256": "7bf0fc72097f9859916de6b1f572324a3994d0e1a76f2b0e3142aaaade94889c",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "15m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v6\\okx\\BNB-USDT-SWAP\\15m\\BNB-USDT-SWAP_15m.parquet",
+      "rows": 34848,
+      "sha256": "28993d3e5adf6442b8e84bfa49e55d313c462fe07d6cdf0a1712fa80aa6cad1c",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/20m/BNB-USDT-SWAP_20m.parquet",
+      "rows": 26136,
+      "sha256": "0a7d03cb2a587be3e58041d194125c048e2ccd822ea2a7285c40e2a72bd22a0e",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/30m/BNB-USDT-SWAP_30m.parquet",
+      "rows": 17424,
+      "sha256": "c094ff43f06bd4413dd83974008bceec05aaf36c20c69ec13962e9764092436f",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/45m/BNB-USDT-SWAP_45m.parquet",
+      "rows": 11616,
+      "sha256": "21bc1e2af433d42f4fd7dc58bcd4f702ffb94ef9dbaffb61bae13b1ca4909a92",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/60m/BNB-USDT-SWAP_60m.parquet",
+      "rows": 8712,
+      "sha256": "f6db1b73ac5d66c355f16ce3efde9928ada0c1152eea179da4b8b8be0fa746ff",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/2h/BNB-USDT-SWAP_2h.parquet",
+      "rows": 4356,
+      "sha256": "dc0a010458c946bbd2aeebea13cd3abaf46179612041396391f7ddaeea03b215",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/4h/BNB-USDT-SWAP_4h.parquet",
+      "rows": 2178,
+      "sha256": "70b579f215b50354f78cf2b7276ac33d1f87738d7df914526fc5ca10e5c1ed09",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "tf": "1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BNB-USDT-SWAP/1d/BNB-USDT-SWAP_1d.parquet",
+      "rows": 363,
+      "sha256": "25add13d9a45ea3a1e27b4104c1994eab6e0e0016a61c2800032e79533f0eb89",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/1m/BTC-USDT-SWAP_1m.parquet",
+      "rows": 172796,
+      "sha256": "a59fe534f5255e3b95d88f7e42fd4be4edf44b9a032f60b0a98660fd81ebb415",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v3_1m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/5m/BTC-USDT-SWAP_5m.parquet",
+      "rows": 104544,
+      "sha256": "8c5ba5aeba0fa479011bbe440d093d21eee514f48a4d3c84fc67d5cea41ec85e",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/10m/BTC-USDT-SWAP_10m.parquet",
+      "rows": 52272,
+      "sha256": "ae61d027641f26414f51f008a08fceef73b62c91d6a30c537b10df7d34bc285c",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "15m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v6\\okx\\BTC-USDT-SWAP\\15m\\BTC-USDT-SWAP_15m.parquet",
+      "rows": 34848,
+      "sha256": "1a5242d2ceb518a483ea0d49c994fd450903ad08eda8cdd68ee388d2465aa2d9",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/20m/BTC-USDT-SWAP_20m.parquet",
+      "rows": 26136,
+      "sha256": "80dac20a90c9e2053fd873e1c5129dad3524bad264798158f7a25d63a5137871",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/30m/BTC-USDT-SWAP_30m.parquet",
+      "rows": 17424,
+      "sha256": "47b13f963033b607b7d271e697c5532ce4df955d5a31a3df1ac085de98ec15ab",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/45m/BTC-USDT-SWAP_45m.parquet",
+      "rows": 11616,
+      "sha256": "668b36a6662d44515d99116adc7abc55066a066cea52718332eba4404167b48c",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/60m/BTC-USDT-SWAP_60m.parquet",
+      "rows": 8712,
+      "sha256": "1a1236b07f39e5b6392d43df750c1c828ae87b066bb3c85449ae536e2d30d81c",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/2h/BTC-USDT-SWAP_2h.parquet",
+      "rows": 4356,
+      "sha256": "7ae99df4bcb553f9bb562bf567dff1419c08f292d5c1ef9a7b0829e0879307a7",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/4h/BTC-USDT-SWAP_4h.parquet",
+      "rows": 2178,
+      "sha256": "d05ba4b0292dbda9728933c871e85cab8c7f3f35287c9b99cfadc7b0436b3da4",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/BTC-USDT-SWAP/1d/BTC-USDT-SWAP_1d.parquet",
+      "rows": 363,
+      "sha256": "8f345d5b6388692eda5cb28d48ae73959ea119074a468e632321886c9bc6e071",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "1m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/1m/ETH-USDT-SWAP_1m.parquet",
+      "rows": 172796,
+      "sha256": "eb09dff56ce66a219480a5e9aad7b0204373665981e63a2adcbbba9b8131bbf6",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v3_1m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "5m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/5m/ETH-USDT-SWAP_5m.parquet",
+      "rows": 104544,
+      "sha256": "ecdc0a5396cb9508c19790f4f6495d62c9bb6b5542ffca56e144d93145c6d8f5",
+      "governance_status": "PASS",
+      "source": "smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "10m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/10m/ETH-USDT-SWAP_10m.parquet",
+      "rows": 52272,
+      "sha256": "ab8359b6ebf06c58ea7c0f704e1982060f1b214b259125fb97e33360e322fbbc",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "15m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v6\\okx\\ETH-USDT-SWAP\\15m\\ETH-USDT-SWAP_15m.parquet",
+      "rows": 34848,
+      "sha256": "633eef34caa61f8e46863a2f2b31a8135d0dc0b5bfe9190dfed0de85471990fc",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "20m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/20m/ETH-USDT-SWAP_20m.parquet",
+      "rows": 26136,
+      "sha256": "8c398ff3d90c7834b98d6a49017f059084c00276f5212e8a65abf7f0373d242b",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "30m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/30m/ETH-USDT-SWAP_30m.parquet",
+      "rows": 17424,
+      "sha256": "6d5fc485d9a9dd2a48a70a413739f397b11344cc97c336627ff74e8661d7ca0d",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "45m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/45m/ETH-USDT-SWAP_45m.parquet",
+      "rows": 11616,
+      "sha256": "6d214e6bb61faa4a66c8ffc0c275dd6c1cc6d0366a778eccc81a0d052eb2c57d",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "60m",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/60m/ETH-USDT-SWAP_60m.parquet",
+      "rows": 8712,
+      "sha256": "6904b0a9470d5b37d2d04479409a3b62986dcf7008668692599b2e0dea6c06f8",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "2h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/2h/ETH-USDT-SWAP_2h.parquet",
+      "rows": 4356,
+      "sha256": "be526015262487f855300962feec5297c20de085fdb7a697369f185672b73bdc",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "4h",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/4h/ETH-USDT-SWAP_4h.parquet",
+      "rows": 2178,
+      "sha256": "9f0a416c30a8ab5416c5402f9a1f68adc208f407d783594daddd162877c4532a",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "1d",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v6/okx/ETH-USDT-SWAP/1d/ETH-USDT-SWAP_1d.parquet",
+      "rows": 363,
+      "sha256": "40f02c5eebf6762981bd17ed7aa4c86f9524003954fbc6c458b4c29881751d99",
+      "governance_status": "PASS",
+      "source": "composed_from_smc_matrix_v5_5m"
+    }
+  ],
+  "fine_ref_v3": [
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/BTC-USDT-SWAP/10s/BTC-USDT-SWAP_10s.parquet",
+      "rows": 1036040,
+      "sha256": "ad539cda00c6677acc8f0c2d15420188c05e7b5b243c79731f66eb1c09d2350a",
+      "governance_status": "PASS"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/ETH-USDT-SWAP/10s/ETH-USDT-SWAP_10s.parquet",
+      "rows": 1035418,
+      "sha256": "c6d769298b49a0c0eda54dd84972e7b89460ccacede87c143feab5fdaecae254",
+      "governance_status": "PASS"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BNB-USDT-SWAP",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/okx/BNB-USDT-SWAP/10s/BNB-USDT-SWAP_10s.parquet",
+      "rows": 906121,
+      "sha256": "737d62166c568711eb38fd354392b57abe940010c0a7751c552a54888a8e6efd",
+      "governance_status": "PASS"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/bybit/BTCUSDT/10s/BTCUSDT_10s.parquet",
+      "rows": 913428,
+      "sha256": "55374d266c323f7e59ba92eba2db49478329af261a728fa2e65590b3969990c0",
+      "governance_status": "PASS"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/bybit/ETHUSDT/10s/ETHUSDT_10s.parquet",
+      "rows": 913048,
+      "sha256": "858a101b31d31d7cce1e59be676cc8bf58da2dbc1fc679a0fb67dec57add459c",
+      "governance_status": "PASS"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BNBUSDT",
+      "path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_matrix_v3/bybit/BNBUSDT/10s/BNBUSDT_10s.parquet",
+      "rows": 751171,
+      "sha256": "3be02dff8428c36c516a318328b767656265e447bf28738ecd3cd61a2c2f4eba",
+      "governance_status": "PASS"
+    }
+  ],
+  "warmup_audit_count": 462,
+  "warmup_failures": 0,
+  "overall_status": "PASS",
+  "slice_convention": "v3/v4/v5: (start_ms, end_ms] with next-day 00:00 end; last slice ends 2026-12-30 00:00 UTC"
+}

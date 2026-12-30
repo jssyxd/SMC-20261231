@@ -1,0 +1,58 @@
+[
+  {
+    "name": "all_bybit_A",
+    "returncode": 0,
+    "seconds": 27.7,
+    "stdout_tail": "STRATEGY.md -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_bybit_A\\dissect\\STRATEGY.md\nreport.html -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_bybit_A\\dissect\\report.html\nshare-card  -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_bybit_A\\dissect\\share-card.svg\nVerdict: Bot=55/100 (CONFIRMED_SYSTEMATIC_BOT) | Archetype~=cross_sectional_stat_arb (51%) | Obs=NO_OHLCV_DATA | NetPnL=$-4,270.43 | Conformance=PASS\n",
+    "stderr_tail": ""
+  },
+  {
+    "name": "all_bybit_B",
+    "returncode": 0,
+    "seconds": 26.8,
+    "stdout_tail": "STRATEGY.md -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_bybit_B\\dissect\\STRATEGY.md\nreport.html -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_bybit_B\\dissect\\report.html\nshare-card  -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_bybit_B\\dissect\\share-card.svg\nVerdict: Bot=56/100 (CONFIRMED_SYSTEMATIC_BOT) | Archetype~=cross_sectional_stat_arb (51%) | Obs=NO_OHLCV_DATA | NetPnL=$+94,375.57 | Conformance=PASS\n",
+    "stderr_tail": ""
+  },
+  {
+    "name": "all_okx_A",
+    "returncode": 0,
+    "seconds": 27.1,
+    "stdout_tail": "STRATEGY.md -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_okx_A\\dissect\\STRATEGY.md\nreport.html -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_okx_A\\dissect\\report.html\nshare-card  -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_okx_A\\dissect\\share-card.svg\nVerdict: Bot=55/100 (CONFIRMED_SYSTEMATIC_BOT) | Archetype~=cross_sectional_stat_arb (51%) | Obs=NO_OHLCV_DATA | NetPnL=$-12,960.93 | Conformance=PASS\n",
+    "stderr_tail": ""
+  },
+  {
+    "name": "all_okx_B",
+    "returncode": 0,
+    "seconds": 29.3,
+    "stdout_tail": "STRATEGY.md -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_okx_B\\dissect\\STRATEGY.md\nreport.html -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_okx_B\\dissect\\report.html\nshare-card  -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\all_okx_B\\dissect\\share-card.svg\nVerdict: Bot=56/100 (CONFIRMED_SYSTEMATIC_BOT) | Archetype~=cross_sectional_stat_arb (51%) | Obs=NO_OHLCV_DATA | NetPnL=$+91,345.64 | Conformance=PASS\n",
+    "stderr_tail": ""
+  },
+  {
+    "name": "best_bybit_A",
+    "returncode": 0,
+    "seconds": 26.3,
+    "stdout_tail": "STRATEGY.md -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_bybit_A\\dissect\\STRATEGY.md\nreport.html -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_bybit_A\\dissect\\report.html\nshare-card  -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_bybit_A\\dissect\\share-card.svg\nVerdict: Bot=72/100 (CONFIRMED_SYSTEMATIC_BOT) | Archetype~=trend_momentum_breakout (71%) | Obs=OBSERVABLE | NetPnL=$+3,075.65 | Conformance=PASS\n",
+    "stderr_tail": ""
+  },
+  {
+    "name": "best_bybit_B",
+    "returncode": 0,
+    "seconds": 27.1,
+    "stdout_tail": "STRATEGY.md -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_bybit_B\\dissect\\STRATEGY.md\nreport.html -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_bybit_B\\dissect\\report.html\nshare-card  -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_bybit_B\\dissect\\share-card.svg\nVerdict: Bot=51/100 (LIKELY_SYSTEMATIC_OR_SEMI_AUTO) | Archetype~=trend_momentum_breakout (71%) | Obs=OBSERVABLE | NetPnL=$+2,327.71 | Conformance=PASS\n",
+    "stderr_tail": ""
+  },
+  {
+    "name": "best_okx_A",
+    "returncode": 0,
+    "seconds": 24.2,
+    "stdout_tail": "STRATEGY.md -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_okx_A\\dissect\\STRATEGY.md\nreport.html -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_okx_A\\dissect\\report.html\nshare-card  -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_okx_A\\dissect\\share-card.svg\nVerdict: Bot=72/100 (CONFIRMED_SYSTEMATIC_BOT) | Archetype~=trend_momentum_breakout (71%) | Obs=OBSERVABLE | NetPnL=$+2,957.93 | Conformance=PASS\n",
+    "stderr_tail": ""
+  },
+  {
+    "name": "best_okx_B",
+    "returncode": 0,
+    "seconds": 26.2,
+    "stdout_tail": "STRATEGY.md -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_okx_B\\dissect\\STRATEGY.md\nreport.html -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_okx_B\\dissect\\report.html\nshare-card  -> D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\rea_quant_runs\\best_okx_B\\dissect\\share-card.svg\nVerdict: Bot=54/100 (LIKELY_SYSTEMATIC_OR_SEMI_AUTO) | Archetype~=trend_momentum_breakout (71%) | Obs=OBSERVABLE | NetPnL=$+2,298.96 | Conformance=PASS\n",
+    "stderr_tail": ""
+  }
+]

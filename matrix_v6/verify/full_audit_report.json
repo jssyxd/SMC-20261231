@@ -1,0 +1,787 @@
+{
+  "nautilus": {
+    "coverage": {
+      "rows": 34944,
+      "expected": 34944,
+      "missing": 0,
+      "extra": 0,
+      "dups": 0,
+      "null_cells": 0,
+      "missing_examples": [],
+      "cell_rows_nonstandard": []
+    },
+    "cap": [
+      {
+        "exchange": "okx",
+        "configs": 16426,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "bybit",
+        "configs": 16402,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      }
+    ],
+    "price_checks": [
+      {
+        "exchange": "okx",
+        "1m_sl250_exit_px_eq_governed_close": "120/120",
+        "5m_sl250_exit_px_eq_governed_close": "120/120",
+        "10m_sl250_exit_px_eq_governed_close": "120/120",
+        "15m_sl250_exit_px_eq_governed_close": "120/120",
+        "20m_sl250_exit_px_eq_governed_close": "120/120",
+        "30m_sl250_exit_px_eq_governed_close": "120/120",
+        "45m_sl250_exit_px_eq_governed_close": "120/120",
+        "60m_sl250_exit_px_eq_governed_close": "120/120",
+        "45m_base_exit_px_eq_governed_close": "120/120",
+        "60m_base_exit_px_eq_governed_close": "120/120",
+        "2h_base_exit_px_eq_governed_close": "120/120",
+        "4h_base_exit_px_eq_governed_close": "120/120",
+        "1d_base_exit_px_eq_governed_close": "120/120"
+      },
+      {
+        "exchange": "bybit",
+        "1m_sl250_exit_px_eq_governed_close": "120/120",
+        "5m_sl250_exit_px_eq_governed_close": "120/120",
+        "10m_sl250_exit_px_eq_governed_close": "120/120",
+        "15m_sl250_exit_px_eq_governed_close": "120/120",
+        "20m_sl250_exit_px_eq_governed_close": "120/120",
+        "30m_sl250_exit_px_eq_governed_close": "120/120",
+        "45m_sl250_exit_px_eq_governed_close": "120/120",
+        "60m_sl250_exit_px_eq_governed_close": "120/120",
+        "45m_base_exit_px_eq_governed_close": "120/120",
+        "60m_base_exit_px_eq_governed_close": "120/120",
+        "2h_base_exit_px_eq_governed_close": "120/120",
+        "4h_base_exit_px_eq_governed_close": "120/120",
+        "1d_base_exit_px_eq_governed_close": "120/120"
+      }
+    ],
+    "provenance": {
+      "okx": {
+        "datasets": 36,
+        "sha_ok": 36,
+        "rows_ok": 36,
+        "strategy_covered": 33,
+        "strategy_expected": 33,
+        "fine_covered": 3,
+        "derived_entries": 3,
+        "derived_matched": 3,
+        "manifest_file_sha_ok": true,
+        "manifest_sha_note": null,
+        "rows_consumed": {
+          "strategy": 85143552,
+          "fine": 2618612672
+        },
+        "missing": [],
+        "issues": []
+      },
+      "bybit": {
+        "datasets": 36,
+        "sha_ok": 36,
+        "rows_ok": 36,
+        "strategy_covered": 33,
+        "strategy_expected": 33,
+        "fine_covered": 3,
+        "derived_entries": 3,
+        "derived_matched": 3,
+        "manifest_file_sha_ok": true,
+        "manifest_sha_note": null,
+        "rows_consumed": {
+          "strategy": 85147104,
+          "fine": 2591946656
+        },
+        "missing": [],
+        "issues": []
+      }
+    },
+    "trade_vs_summary": [
+      {
+        "exchange": "okx",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.7284841053187847e-12,
+        "gross_max_diff": 3.183231456205249e-12
+      },
+      {
+        "exchange": "bybit",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.7284841053187847e-12,
+        "gross_max_diff": 2.8421709430404007e-12
+      }
+    ],
+    "ledger_invariants": [
+      {
+        "exchange": "okx",
+        "n_trades": 567823,
+        "max_abs_fee_formula_diff": 0.0,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 0.0,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 0.0,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": {
+          "m1_existing": 0,
+          "m2_limit_close": 0,
+          "m3_limit_0.1atr": 0
+        },
+        "fine_touch_sample": {
+          "checked": 4000,
+          "touched": 4000,
+          "missing_fine_ts": 0
+        },
+        "cell_trade_stats": {
+          "1m_sl250": {
+            "trades_closed": 240835,
+            "mean_notional": 6457.184639642079,
+            "mean_fee_per_trade": 4.519496386202961,
+            "mean_gross_per_trade": 0.8599868760769772,
+            "mean_net_per_trade": -3.659509510125984,
+            "tp_rate": 0.34949654327651714
+          },
+          "5m_sl250": {
+            "trades_closed": 95791,
+            "mean_notional": 6000.655093767682,
+            "mean_fee_per_trade": 4.199257798311114,
+            "mean_gross_per_trade": 3.3688458780052395,
+            "mean_net_per_trade": -0.8304119203058759,
+            "tp_rate": 0.36823918739756345
+          },
+          "10m_sl250": {
+            "trades_closed": 56270,
+            "mean_notional": 5096.276737597299,
+            "mean_fee_per_trade": 3.5635895205103965,
+            "mean_gross_per_trade": 4.641531277767894,
+            "mean_net_per_trade": 1.0779417572574974,
+            "tp_rate": 0.3689888039808068
+          },
+          "15m_sl250": {
+            "trades_closed": 40306,
+            "mean_notional": 4527.584793040739,
+            "mean_fee_per_trade": 3.165997440882499,
+            "mean_gross_per_trade": 5.395258566962729,
+            "mean_net_per_trade": 2.22926112608023,
+            "tp_rate": 0.3705403661985809
+          },
+          "20m_sl250": {
+            "trades_closed": 31145,
+            "mean_notional": 4099.023588986996,
+            "mean_fee_per_trade": 2.865559290496067,
+            "mean_gross_per_trade": 3.7734329105795363,
+            "mean_net_per_trade": 0.9078736200834695,
+            "tp_rate": 0.3572001926472949
+          },
+          "30m_sl250": {
+            "trades_closed": 20674,
+            "mean_notional": 3490.296858087453,
+            "mean_fee_per_trade": 2.4367786714506146,
+            "mean_gross_per_trade": 8.090099448582757,
+            "mean_net_per_trade": 5.6533207771321425,
+            "tp_rate": 0.3788333172100222
+          },
+          "45m_sl250": {
+            "trades_closed": 13994,
+            "mean_notional": 2819.9570045805344,
+            "mean_fee_per_trade": 1.9682669032635418,
+            "mean_gross_per_trade": 7.071924410461646,
+            "mean_net_per_trade": 5.103657507198106,
+            "tp_rate": 0.3813062741174789
+          },
+          "60m_sl250": {
+            "trades_closed": 10763,
+            "mean_notional": 2405.1891985691723,
+            "mean_fee_per_trade": 1.6794105122865375,
+            "mean_gross_per_trade": 3.1993453869738935,
+            "mean_net_per_trade": 1.5199348746873556,
+            "tp_rate": 0.3527826814085292
+          },
+          "45m_base": {
+            "trades_closed": 23644,
+            "mean_notional": 4341.968971311961,
+            "mean_fee_per_trade": 3.0356785403798003,
+            "mean_gross_per_trade": 6.016362091862633,
+            "mean_net_per_trade": 2.9806835514828327,
+            "tp_rate": 0.37332938589071224
+          },
+          "60m_base": {
+            "trades_closed": 17926,
+            "mean_notional": 3927.592316199933,
+            "mean_fee_per_trade": 2.7439613954083457,
+            "mean_gross_per_trade": 9.580399603927278,
+            "mean_net_per_trade": 6.836438208518933,
+            "tp_rate": 0.3830748633270111
+          },
+          "2h_base": {
+            "trades_closed": 10385,
+            "mean_notional": 2923.12186066442,
+            "mean_fee_per_trade": 2.038091442734714,
+            "mean_gross_per_trade": 7.63367058257101,
+            "mean_net_per_trade": 5.595579139836295,
+            "tp_rate": 0.3958594126143476
+          },
+          "4h_base": {
+            "trades_closed": 5449,
+            "mean_notional": 1936.2683587263716,
+            "mean_fee_per_trade": 1.3517155763516244,
+            "mean_gross_per_trade": -1.043920480822157,
+            "mean_net_per_trade": -2.3956360571737814,
+            "tp_rate": 0.33400623967700493
+          },
+          "1d_base": {
+            "trades_closed": 641,
+            "mean_notional": 661.3479127925118,
+            "mean_fee_per_trade": 0.4430362976911076,
+            "mean_gross_per_trade": 30.286449141965697,
+            "mean_net_per_trade": 29.84341284427459,
+            "tp_rate": 0.500780031201248
+          }
+        }
+      },
+      {
+        "exchange": "bybit",
+        "n_trades": 568736,
+        "max_abs_fee_formula_diff": 0.0,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 0.0,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 0.0,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": {
+          "m1_existing": 0,
+          "m2_limit_close": 0,
+          "m3_limit_0.1atr": 0
+        },
+        "fine_touch_sample": {
+          "checked": 4000,
+          "touched": 4000,
+          "missing_fine_ts": 0
+        },
+        "cell_trade_stats": {
+          "1m_sl250": {
+            "trades_closed": 242879,
+            "mean_notional": 6669.323921341491,
+            "mean_fee_per_trade": 4.667852378402209,
+            "mean_gross_per_trade": 0.7184890089303738,
+            "mean_net_per_trade": -3.949363369471835,
+            "tp_rate": 0.34539420863886955
+          },
+          "5m_sl250": {
+            "trades_closed": 95577,
+            "mean_notional": 6346.985229154503,
+            "mean_fee_per_trade": 4.441278216872051,
+            "mean_gross_per_trade": 3.4753641702501574,
+            "mean_net_per_trade": -0.9659140466218931,
+            "tp_rate": 0.36422988794375216
+          },
+          "10m_sl250": {
+            "trades_closed": 55943,
+            "mean_notional": 5498.799581697441,
+            "mean_fee_per_trade": 3.845018238563002,
+            "mean_gross_per_trade": 6.256083084568221,
+            "mean_net_per_trade": 2.41106484600522,
+            "tp_rate": 0.37500670325152385
+          },
+          "15m_sl250": {
+            "trades_closed": 40089,
+            "mean_notional": 4844.951317917634,
+            "mean_fee_per_trade": 3.3883308795904115,
+            "mean_gross_per_trade": 4.117421427324212,
+            "mean_net_per_trade": 0.7290905477338006,
+            "tp_rate": 0.3643393449574696
+          },
+          "20m_sl250": {
+            "trades_closed": 31008,
+            "mean_notional": 4363.4328412022705,
+            "mean_fee_per_trade": 3.050785243130805,
+            "mean_gross_per_trade": 5.282724355005154,
+            "mean_net_per_trade": 2.2319391118743495,
+            "tp_rate": 0.36090686274509803
+          },
+          "30m_sl250": {
+            "trades_closed": 20197,
+            "mean_notional": 3682.06884354112,
+            "mean_fee_per_trade": 2.5711099069762837,
+            "mean_gross_per_trade": 8.529614338763162,
+            "mean_net_per_trade": 5.958504431786879,
+            "tp_rate": 0.3810466901024905
+          },
+          "45m_sl250": {
+            "trades_closed": 14484,
+            "mean_notional": 2982.779409803921,
+            "mean_fee_per_trade": 2.081864416999448,
+            "mean_gross_per_trade": 6.845483084783205,
+            "mean_net_per_trade": 4.763618667783755,
+            "tp_rate": 0.3747583540458437
+          },
+          "60m_sl250": {
+            "trades_closed": 10611,
+            "mean_notional": 2586.705223277731,
+            "mean_fee_per_trade": 1.8053611229139572,
+            "mean_gross_per_trade": 5.792488775798704,
+            "mean_net_per_trade": 3.987127652884745,
+            "tp_rate": 0.36188860616341534
+          },
+          "45m_base": {
+            "trades_closed": 23883,
+            "mean_notional": 4687.161151689486,
+            "mean_fee_per_trade": 3.27648498856132,
+            "mean_gross_per_trade": 6.804460314868315,
+            "mean_net_per_trade": 3.5279753263069957,
+            "tp_rate": 0.36971904702089353
+          },
+          "60m_base": {
+            "trades_closed": 17839,
+            "mean_notional": 4254.9514355288975,
+            "mean_fee_per_trade": 2.971521507062055,
+            "mean_gross_per_trade": 12.121904221088613,
+            "mean_net_per_trade": 9.150382714026561,
+            "tp_rate": 0.3945288413027636
+          },
+          "2h_base": {
+            "trades_closed": 10054,
+            "mean_notional": 3049.8749509647905,
+            "mean_fee_per_trade": 2.1281961968321066,
+            "mean_gross_per_trade": 4.135682504475826,
+            "mean_net_per_trade": 2.007486307643718,
+            "tp_rate": 0.37467674557390096
+          },
+          "4h_base": {
+            "trades_closed": 5552,
+            "mean_notional": 2086.6855881484153,
+            "mean_fee_per_trade": 1.4559781927377524,
+            "mean_gross_per_trade": 0.9595904178674264,
+            "mean_net_per_trade": -0.49638777487032737,
+            "tp_rate": 0.34384005763688763
+          },
+          "1d_base": {
+            "trades_closed": 620,
+            "mean_notional": 793.6036354838709,
+            "mean_fee_per_trade": 0.5337717658870968,
+            "mean_gross_per_trade": 30.294505967741927,
+            "mean_net_per_trade": 29.760734201854834,
+            "tp_rate": 0.49838709677419357
+          }
+        }
+      }
+    ]
+  },
+  "vectorbt": {
+    "coverage": {
+      "rows": 34944,
+      "expected": 34944,
+      "missing": 0,
+      "extra": 0,
+      "dups": 0,
+      "null_cells": 0,
+      "missing_examples": [],
+      "cell_rows_nonstandard": []
+    },
+    "cap": [
+      {
+        "exchange": "okx",
+        "configs": 16426,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "bybit",
+        "configs": 16402,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      }
+    ],
+    "price_checks": [
+      {
+        "exchange": "okx",
+        "1m_sl250_exit_px_eq_governed_close": "120/120",
+        "5m_sl250_exit_px_eq_governed_close": "120/120",
+        "10m_sl250_exit_px_eq_governed_close": "120/120",
+        "15m_sl250_exit_px_eq_governed_close": "120/120",
+        "20m_sl250_exit_px_eq_governed_close": "120/120",
+        "30m_sl250_exit_px_eq_governed_close": "120/120",
+        "45m_sl250_exit_px_eq_governed_close": "120/120",
+        "60m_sl250_exit_px_eq_governed_close": "120/120",
+        "45m_base_exit_px_eq_governed_close": "120/120",
+        "60m_base_exit_px_eq_governed_close": "120/120",
+        "2h_base_exit_px_eq_governed_close": "120/120",
+        "4h_base_exit_px_eq_governed_close": "120/120",
+        "1d_base_exit_px_eq_governed_close": "120/120"
+      },
+      {
+        "exchange": "bybit",
+        "1m_sl250_exit_px_eq_governed_close": "120/120",
+        "5m_sl250_exit_px_eq_governed_close": "120/120",
+        "10m_sl250_exit_px_eq_governed_close": "120/120",
+        "15m_sl250_exit_px_eq_governed_close": "120/120",
+        "20m_sl250_exit_px_eq_governed_close": "120/120",
+        "30m_sl250_exit_px_eq_governed_close": "120/120",
+        "45m_sl250_exit_px_eq_governed_close": "120/120",
+        "60m_sl250_exit_px_eq_governed_close": "120/120",
+        "45m_base_exit_px_eq_governed_close": "120/120",
+        "60m_base_exit_px_eq_governed_close": "120/120",
+        "2h_base_exit_px_eq_governed_close": "120/120",
+        "4h_base_exit_px_eq_governed_close": "120/120",
+        "1d_base_exit_px_eq_governed_close": "120/120"
+      }
+    ],
+    "provenance": {
+      "okx": {
+        "datasets": 36,
+        "sha_ok": 36,
+        "rows_ok": 36,
+        "strategy_covered": 33,
+        "strategy_expected": 33,
+        "fine_covered": 3,
+        "derived_entries": 3,
+        "derived_matched": 3,
+        "manifest_file_sha_ok": false,
+        "manifest_sha_note": "top-level manifest snapshot differs from current manifest (15m added after vbt run); per-dataset shas/rows checked against current manifest",
+        "rows_consumed": {
+          "strategy": 687772,
+          "fine": 2635458
+        },
+        "missing": [],
+        "issues": []
+      },
+      "bybit": {
+        "datasets": 36,
+        "sha_ok": 36,
+        "rows_ok": 36,
+        "strategy_covered": 33,
+        "strategy_expected": 33,
+        "fine_covered": 3,
+        "derived_entries": 3,
+        "derived_matched": 3,
+        "manifest_file_sha_ok": false,
+        "manifest_sha_note": "top-level manifest snapshot differs from current manifest (15m added after vbt run); per-dataset shas/rows checked against current manifest",
+        "rows_consumed": {
+          "strategy": 687834,
+          "fine": 2577647
+        },
+        "missing": [],
+        "issues": []
+      }
+    },
+    "trade_vs_summary": [
+      {
+        "exchange": "okx",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.5011104298755527e-12,
+        "gross_max_diff": 3.637978807091713e-12
+      },
+      {
+        "exchange": "bybit",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 3.637978807091713e-12,
+        "gross_max_diff": 3.069544618483633e-12
+      }
+    ],
+    "ledger_invariants": [
+      {
+        "exchange": "okx",
+        "n_trades": 567823,
+        "max_abs_fee_formula_diff": 3.552713678800501e-15,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 1.1368683772161603e-13,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 5.684341886080802e-14,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": {
+          "m1_existing": 0,
+          "m2_limit_close": 0,
+          "m3_limit_0.1atr": 0
+        },
+        "fine_touch_sample": {
+          "checked": 4000,
+          "touched": 4000,
+          "missing_fine_ts": 0
+        },
+        "cell_trade_stats": {
+          "1m_sl250": {
+            "trades_closed": 240835,
+            "mean_notional": 6457.184639642079,
+            "mean_fee_per_trade": 4.519496386202961,
+            "mean_gross_per_trade": 0.8599868760769773,
+            "mean_net_per_trade": -3.659509510125984,
+            "tp_rate": 0.34949654327651714
+          },
+          "5m_sl250": {
+            "trades_closed": 95791,
+            "mean_notional": 6000.655093767682,
+            "mean_fee_per_trade": 4.199257798311114,
+            "mean_gross_per_trade": 3.3688458780052395,
+            "mean_net_per_trade": -0.830411920305876,
+            "tp_rate": 0.36823918739756345
+          },
+          "10m_sl250": {
+            "trades_closed": 56270,
+            "mean_notional": 5096.276737597299,
+            "mean_fee_per_trade": 3.563589520510396,
+            "mean_gross_per_trade": 4.641531277767894,
+            "mean_net_per_trade": 1.0779417572574972,
+            "tp_rate": 0.3689888039808068
+          },
+          "15m_sl250": {
+            "trades_closed": 40306,
+            "mean_notional": 4527.584793040738,
+            "mean_fee_per_trade": 3.165997440882499,
+            "mean_gross_per_trade": 5.395258566962729,
+            "mean_net_per_trade": 2.22926112608023,
+            "tp_rate": 0.3705403661985809
+          },
+          "20m_sl250": {
+            "trades_closed": 31145,
+            "mean_notional": 4099.023588986996,
+            "mean_fee_per_trade": 2.865559290496067,
+            "mean_gross_per_trade": 3.7734329105795363,
+            "mean_net_per_trade": 0.9078736200834697,
+            "tp_rate": 0.3572001926472949
+          },
+          "30m_sl250": {
+            "trades_closed": 20674,
+            "mean_notional": 3490.296858087453,
+            "mean_fee_per_trade": 2.4367786714506146,
+            "mean_gross_per_trade": 8.090099448582757,
+            "mean_net_per_trade": 5.653320777132142,
+            "tp_rate": 0.3788333172100222
+          },
+          "45m_sl250": {
+            "trades_closed": 13994,
+            "mean_notional": 2819.957004580535,
+            "mean_fee_per_trade": 1.9682669032635418,
+            "mean_gross_per_trade": 7.071924410461646,
+            "mean_net_per_trade": 5.103657507198104,
+            "tp_rate": 0.3813062741174789
+          },
+          "60m_sl250": {
+            "trades_closed": 10763,
+            "mean_notional": 2405.1891985691723,
+            "mean_fee_per_trade": 1.6794105122865375,
+            "mean_gross_per_trade": 3.1993453869738926,
+            "mean_net_per_trade": 1.5199348746873556,
+            "tp_rate": 0.3527826814085292
+          },
+          "45m_base": {
+            "trades_closed": 23644,
+            "mean_notional": 4341.968971311961,
+            "mean_fee_per_trade": 3.0356785403798003,
+            "mean_gross_per_trade": 6.016362091862634,
+            "mean_net_per_trade": 2.9806835514828327,
+            "tp_rate": 0.37332938589071224
+          },
+          "60m_base": {
+            "trades_closed": 17926,
+            "mean_notional": 3927.592316199933,
+            "mean_fee_per_trade": 2.7439613954083457,
+            "mean_gross_per_trade": 9.580399603927278,
+            "mean_net_per_trade": 6.836438208518933,
+            "tp_rate": 0.3830748633270111
+          },
+          "2h_base": {
+            "trades_closed": 10385,
+            "mean_notional": 2923.12186066442,
+            "mean_fee_per_trade": 2.0380914427347134,
+            "mean_gross_per_trade": 7.63367058257101,
+            "mean_net_per_trade": 5.595579139836296,
+            "tp_rate": 0.3958594126143476
+          },
+          "4h_base": {
+            "trades_closed": 5449,
+            "mean_notional": 1936.2683587263716,
+            "mean_fee_per_trade": 1.3517155763516242,
+            "mean_gross_per_trade": -1.0439204808221567,
+            "mean_net_per_trade": -2.39563605717378,
+            "tp_rate": 0.33400623967700493
+          },
+          "1d_base": {
+            "trades_closed": 641,
+            "mean_notional": 661.3479127925118,
+            "mean_fee_per_trade": 0.4430362976911077,
+            "mean_gross_per_trade": 30.286449141965697,
+            "mean_net_per_trade": 29.84341284427459,
+            "tp_rate": 0.500780031201248
+          }
+        }
+      },
+      {
+        "exchange": "bybit",
+        "n_trades": 568736,
+        "max_abs_fee_formula_diff": 0.0,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 0.0,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 1.1368683772161603e-13,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": {
+          "m1_existing": 0,
+          "m2_limit_close": 0,
+          "m3_limit_0.1atr": 0
+        },
+        "fine_touch_sample": {
+          "checked": 4000,
+          "touched": 4000,
+          "missing_fine_ts": 0
+        },
+        "cell_trade_stats": {
+          "1m_sl250": {
+            "trades_closed": 242879,
+            "mean_notional": 6669.323921341491,
+            "mean_fee_per_trade": 4.667852378402209,
+            "mean_gross_per_trade": 0.7184890089303736,
+            "mean_net_per_trade": -3.949363369471835,
+            "tp_rate": 0.34539420863886955
+          },
+          "5m_sl250": {
+            "trades_closed": 95577,
+            "mean_notional": 6346.985229154505,
+            "mean_fee_per_trade": 4.441278216872051,
+            "mean_gross_per_trade": 3.4753641702501583,
+            "mean_net_per_trade": -0.965914046621893,
+            "tp_rate": 0.36422988794375216
+          },
+          "10m_sl250": {
+            "trades_closed": 55943,
+            "mean_notional": 5498.799581697442,
+            "mean_fee_per_trade": 3.845018238563002,
+            "mean_gross_per_trade": 6.256083084568221,
+            "mean_net_per_trade": 2.4110648460052198,
+            "tp_rate": 0.37500670325152385
+          },
+          "15m_sl250": {
+            "trades_closed": 40089,
+            "mean_notional": 4844.951317917634,
+            "mean_fee_per_trade": 3.3883308795904115,
+            "mean_gross_per_trade": 4.117421427324213,
+            "mean_net_per_trade": 0.7290905477337999,
+            "tp_rate": 0.3643393449574696
+          },
+          "20m_sl250": {
+            "trades_closed": 31008,
+            "mean_notional": 4363.432841202271,
+            "mean_fee_per_trade": 3.050785243130805,
+            "mean_gross_per_trade": 5.282724355005155,
+            "mean_net_per_trade": 2.2319391118743495,
+            "tp_rate": 0.36090686274509803
+          },
+          "30m_sl250": {
+            "trades_closed": 20197,
+            "mean_notional": 3682.06884354112,
+            "mean_fee_per_trade": 2.5711099069762837,
+            "mean_gross_per_trade": 8.529614338763164,
+            "mean_net_per_trade": 5.958504431786878,
+            "tp_rate": 0.3810466901024905
+          },
+          "45m_sl250": {
+            "trades_closed": 14484,
+            "mean_notional": 2982.779409803921,
+            "mean_fee_per_trade": 2.081864416999448,
+            "mean_gross_per_trade": 6.845483084783203,
+            "mean_net_per_trade": 4.7636186677837555,
+            "tp_rate": 0.3747583540458437
+          },
+          "60m_sl250": {
+            "trades_closed": 10611,
+            "mean_notional": 2586.705223277731,
+            "mean_fee_per_trade": 1.8053611229139572,
+            "mean_gross_per_trade": 5.792488775798702,
+            "mean_net_per_trade": 3.9871276528847464,
+            "tp_rate": 0.36188860616341534
+          },
+          "45m_base": {
+            "trades_closed": 23883,
+            "mean_notional": 4687.161151689486,
+            "mean_fee_per_trade": 3.27648498856132,
+            "mean_gross_per_trade": 6.804460314868316,
+            "mean_net_per_trade": 3.5279753263069966,
+            "tp_rate": 0.36971904702089353
+          },
+          "60m_base": {
+            "trades_closed": 17839,
+            "mean_notional": 4254.9514355288975,
+            "mean_fee_per_trade": 2.971521507062055,
+            "mean_gross_per_trade": 12.121904221088617,
+            "mean_net_per_trade": 9.15038271402656,
+            "tp_rate": 0.3945288413027636
+          },
+          "2h_base": {
+            "trades_closed": 10054,
+            "mean_notional": 3049.87495096479,
+            "mean_fee_per_trade": 2.128196196832107,
+            "mean_gross_per_trade": 4.135682504475826,
+            "mean_net_per_trade": 2.007486307643719,
+            "tp_rate": 0.37467674557390096
+          },
+          "4h_base": {
+            "trades_closed": 5552,
+            "mean_notional": 2086.6855881484153,
+            "mean_fee_per_trade": 1.4559781927377524,
+            "mean_gross_per_trade": 0.959590417867426,
+            "mean_net_per_trade": -0.49638777487032476,
+            "tp_rate": 0.34384005763688763
+          },
+          "1d_base": {
+            "trades_closed": 620,
+            "mean_notional": 793.6036354838709,
+            "mean_fee_per_trade": 0.5337717658870968,
+            "mean_gross_per_trade": 30.294505967741927,
+            "mean_net_per_trade": 29.76073420185482,
+            "tp_rate": 0.49838709677419357
+          }
+        }
+      }
+    ]
+  },
+  "parity": {
+    "compared": 34944,
+    "n_trades_closed": {
+      "max_abs_diff": 0.0,
+      "within_tol": 34944,
+      "mismatch": 0
+    },
+    "gross_pnl": {
+      "max_abs_diff": 1.8189894035458565e-12,
+      "within_tol": 34944,
+      "mismatch": 0
+    },
+    "fees": {
+      "max_abs_diff": 6.821210263296962e-13,
+      "within_tol": 34944,
+      "mismatch": 0
+    },
+    "net_pnl_realized": {
+      "max_abs_diff": 1.8189894035458565e-12,
+      "within_tol": 34944,
+      "mismatch": 0
+    },
+    "final_equity": {
+      "max_abs_diff": 3.637978807091713e-12,
+      "within_tol": 34944,
+      "mismatch": 0
+    },
+    "total_net_pnl": {
+      "max_abs_diff": 3.637978807091713e-12,
+      "within_tol": 34944,
+      "mismatch": 0
+    },
+    "mismatch_rows": 0
+  },
+  "ledger_sample": {
+    "sampled": 32,
+    "equal": 32,
+    "diff": 0,
+    "order_different": 30,
+    "details": []
+  }
+}

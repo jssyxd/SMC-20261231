@@ -136,6 +136,27 @@ v5 矩阵新增 `60m / 2h / 4h`（1,152 配置/交易所/切片；每交易所 8
 30m–4h 低频率区间净期望为正，但 2h/4h 交易数少（0.25–0.50 笔/天）、统计噪声大。
 完整报告：`matrix_v5/verify/FINAL_VERIFICATION_REPORT_V5.md`。
 
+## 2.4 v6：SL 放宽小周期 vs 原 SL 大周期 + rea-quant 归因
+
+v6 比较 Arm A（`sl250`: SL=2.5×ATR14/TP=2R，小周期 1m–60m）与 Arm B（`base`:
+SL=1.5×ATR14/TP=2R，大周期 45m–1d），13 个 (timeframe, sl_variant) 单元；
+全天流、无 session；每交易所 17,472 行、每引擎 **34,944 行**；双引擎
+34,944/34,944 完全一致（0 mismatch，最大差 3.64e-12）。
+
+关键结果：
+- **Arm A 总体 -1,079,363.17 USDT**，亏损全部来自 1m/5m（1m+5m 净 -1,966,596.21，
+  费用 3,054,890.72）；1m 单笔毛利仅 0.86/0.72 USDT，单笔费用 4.52/4.67 USDT。
+- **Arm B 总体 +603,560.40 USDT**（费用仅为 Arm A 的约 7.6%）；最强单元 60m base
+  +128,428.96/+168,693.08，45m base +81,412.10/+91,012.67。
+- **Arm A 剔除 1m/5m（10m–60m sl250）反而优于 Arm B**：OKX +408,615.01
+  （均值 50.67）、Bybit +478,618.03（均值 59.35） vs Arm B 43.18/46.64。
+- 同周期配对 45m/60m：sl250 降费但降毛利更多，60m 净 Δ -234,875.96。
+- rea-quant 归因：best A（10m sl250）entry alpha +0.211%/+0.312%（p=0.004），
+  best B entry alpha 不显著（+0.038%/+0.070%）；best 均 GREEN / passive limit 100%。
+
+详见 `docs/V6_SL_TF_EQUIVALENCE.md`、`matrix_v6/verify/FINAL_VERIFICATION_REPORT_V6.md`、
+`matrix_v6/attribution/ATTRIBUTION_V6.md`。
+
 ## 3. 仓库结构
 
 ```
@@ -151,6 +172,7 @@ docs/
   ARTIFACTS.md               # 所有产物清单、字段 schema、如何读取/复现
   VERIFICATION.md            # 验证门槛、双引擎一致性、独立审计结果
   V5_MATRIX_AND_ANALYSIS.md  # v5（60m/2h/4h）结果与跨周期交易频率—收益分析
+  V6_SL_TF_EQUIVALENCE.md    # v6 SL/TF 等价性矩阵与 rea-quant 归因
 matrix/
   SPEC_V4.md                 # v4 冻结规格
   results/                   # 汇总 parquet、1920 排名、边际统计、最佳配置台账、全量交易台账
@@ -165,6 +187,14 @@ matrix_v5/
   engines/                   # 双引擎源码 v5
   verify/                    # v5 独立审计报告与脚本
   data_provenance/           # v5 governed 清单/审计/暖机审计快照
+matrix_v6/
+  spec/SPEC_V6.md            # v6 冻结规格（13 单元 SL/TF 等价性）
+  results/                   # 双引擎 summary（34,944 行/引擎）、compare CSV、summary_combined
+  verify/                    # v6 独立审计报告与参考模拟器
+  attribution/               # rea-quant 归因报告与摘要
+  engines/                   # 双引擎源码 v6
+  lake/                      # v6 数据构建脚本
+  data_provenance/           # v6 governed 清单/审计/暖机审计快照（66 数据集）
 requirements.txt
 ```
 
