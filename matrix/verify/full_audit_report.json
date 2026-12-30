@@ -1,0 +1,228 @@
+{
+  "nautilus": {
+    "coverage": {
+      "rows": 26880,
+      "expected": 26880,
+      "missing": 0,
+      "extra": 0,
+      "dups": 0,
+      "null_cells": 0,
+      "missing_examples": []
+    },
+    "cap": [
+      {
+        "exchange": "okx",
+        "configs": 12686,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "bybit",
+        "configs": 12622,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      }
+    ],
+    "price_checks": [
+      {
+        "exchange": "okx",
+        "10m_exit_px_eq_governed_close": "200/200",
+        "20m_exit_px_eq_governed_close": "200/200",
+        "25m_exit_px_eq_governed_close": "200/200",
+        "40m_exit_px_eq_governed_close": "200/200",
+        "45m_exit_px_eq_governed_close": "200/200",
+        "m1_existing_nonbar_entry_ts_share": 0.0,
+        "m2_limit_close_nonbar_entry_ts_share": 0.1829,
+        "m3_limit_0.1atr_nonbar_entry_ts_share": 0.6862
+      },
+      {
+        "exchange": "bybit",
+        "10m_exit_px_eq_governed_close": "200/200",
+        "20m_exit_px_eq_governed_close": "200/200",
+        "25m_exit_px_eq_governed_close": "200/200",
+        "40m_exit_px_eq_governed_close": "200/200",
+        "45m_exit_px_eq_governed_close": "200/200",
+        "m1_existing_nonbar_entry_ts_share": 0.0,
+        "m2_limit_close_nonbar_entry_ts_share": 0.1689,
+        "m3_limit_0.1atr_nonbar_entry_ts_share": 0.6752
+      }
+    ],
+    "provenance": {
+      "okx": {
+        "datasets": 18,
+        "sha_ok": 18,
+        "rows_ok": 18,
+        "manifest_file_sha_ok": null,
+        "rows_consumed": {
+          "strategy": 16870560,
+          "fine": 2014317440
+        },
+        "issues": []
+      },
+      "bybit": {
+        "datasets": 18,
+        "sha_ok": 18,
+        "rows_ok": 18,
+        "manifest_file_sha_ok": null,
+        "rows_consumed": {
+          "strategy": 16870560,
+          "fine": 1993805120
+        },
+        "issues": []
+      }
+    },
+    "trade_vs_summary": [
+      {
+        "exchange": "okx",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 1.3642420526593924e-12,
+        "gross_max_diff": 1.3642420526593924e-12
+      },
+      {
+        "exchange": "bybit",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 1.3642420526593924e-12,
+        "gross_max_diff": 1.8189894035458565e-12
+      }
+    ]
+  },
+  "vectorbt": {
+    "coverage": {
+      "rows": 26880,
+      "expected": 26880,
+      "missing": 0,
+      "extra": 0,
+      "dups": 0,
+      "null_cells": 0,
+      "missing_examples": []
+    },
+    "cap": [
+      {
+        "exchange": "okx",
+        "configs": 12686,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "bybit",
+        "configs": 12622,
+        "cap_violations": 0,
+        "cap_violation_by_universe": {},
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      }
+    ],
+    "price_checks": [
+      {
+        "exchange": "okx",
+        "10m_exit_px_eq_governed_close": "200/200",
+        "20m_exit_px_eq_governed_close": "200/200",
+        "25m_exit_px_eq_governed_close": "200/200",
+        "40m_exit_px_eq_governed_close": "200/200",
+        "45m_exit_px_eq_governed_close": "200/200",
+        "m1_existing_nonbar_entry_ts_share": 0.0,
+        "m2_limit_close_nonbar_entry_ts_share": 0.1829,
+        "m3_limit_0.1atr_nonbar_entry_ts_share": 0.6862
+      },
+      {
+        "exchange": "bybit",
+        "10m_exit_px_eq_governed_close": "200/200",
+        "20m_exit_px_eq_governed_close": "200/200",
+        "25m_exit_px_eq_governed_close": "200/200",
+        "40m_exit_px_eq_governed_close": "200/200",
+        "45m_exit_px_eq_governed_close": "200/200",
+        "m1_existing_nonbar_entry_ts_share": 0.0,
+        "m2_limit_close_nonbar_entry_ts_share": 0.1689,
+        "m3_limit_0.1atr_nonbar_entry_ts_share": 0.6752
+      }
+    ],
+    "provenance": {
+      "okx": {
+        "datasets": 18,
+        "sha_ok": 18,
+        "rows_ok": 18,
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 108630,
+          "fine": 2635458
+        },
+        "issues": []
+      },
+      "bybit": {
+        "datasets": 18,
+        "sha_ok": 18,
+        "rows_ok": 18,
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 108630,
+          "fine": 2577647
+        },
+        "issues": []
+      }
+    },
+    "trade_vs_summary": [
+      {
+        "exchange": "okx",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 1.1368683772161603e-12,
+        "gross_max_diff": 1.3642420526593924e-12
+      },
+      {
+        "exchange": "bybit",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 1.5916157281026244e-12,
+        "gross_max_diff": 1.8189894035458565e-12
+      }
+    ]
+  },
+  "parity": {
+    "compared": 26880,
+    "n_trades_closed": {
+      "max_abs_diff": 0.0,
+      "within_tol": 26880,
+      "mismatch": 0
+    },
+    "gross_pnl": {
+      "max_abs_diff": 9.094947017729282e-13,
+      "within_tol": 26880,
+      "mismatch": 0
+    },
+    "fees": {
+      "max_abs_diff": 1.1368683772161603e-13,
+      "within_tol": 26880,
+      "mismatch": 0
+    },
+    "net_pnl_realized": {
+      "max_abs_diff": 1.1368683772161603e-12,
+      "within_tol": 26880,
+      "mismatch": 0
+    },
+    "final_equity": {
+      "max_abs_diff": 2.7284841053187847e-12,
+      "within_tol": 26880,
+      "mismatch": 0
+    },
+    "total_net_pnl": {
+      "max_abs_diff": 2.7284841053187847e-12,
+      "within_tol": 26880,
+      "mismatch": 0
+    },
+    "mismatch_rows": 0
+  },
+  "ledger_sample": {
+    "sampled": 32,
+    "equal": 32,
+    "diff": 0,
+    "details": []
+  }
+}

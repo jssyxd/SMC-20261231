@@ -1,0 +1,97 @@
+# 验证与审计结果（Verification）
+
+## 1. 最终裁决
+
+**v4 矩阵与改写策略：PASS。**
+
+独立审计在最终合并输出上执行，产物为 `matrix/verify/`：
+
+- `FINAL_VERIFICATION_REPORT_V4.md`
+- `full_audit_report.json`
+- `STATUS_REPORT_V4.md`
+- `ref_spot_nautilus.json` / `ref_spot_vectorbt.json`
+- `session_calendar_audit.json`
+
+## 2. 覆盖与一致性（26,880 配置对）
+
+| 检查 | 结果 |
+|---|---|
+| Nautilus 行数 | 26,880（每交易所 13,440） |
+| VectorBT 行数 | 26,880（每交易所 13,440） |
+| 每交易所每切片配置 | 1,920（2 session × 4 universe × 8 score × 5 tf × 2 direction × 3 mode） |
+| session 分布 | 每交易所 `us_open` 6,720 / `us_closed` 6,720 |
+| timeframe 分布 | 每交易所每周期 2,688 行 |
+| missing / extra / dups / nulls | 0 / 0 / 0 / 0 |
+| 逐键对比 | `compared=26,880`, `mismatch_rows=0` |
+| `n_trades_closed` 最大差 | 0 |
+| `gross_pnl` / `fees` / `net_pnl_realized` | 最大差 ≤ 2.73e-12 |
+| `final_equity` / `total_net_pnl` | 最大差 2.73e-12 |
+| 台账抽样对账 | 32 / 32 一致 |
+
+## 3. 策略/执行恒等式
+
+- 逐笔 `gross_pnl = (exit_px - entry_px) × qty × ct_val × side`：0 违规
+- `net_pnl = gross_pnl - fees`，maker 2 bps / taker 5 bps：0 违规
+- `final_equity = 5000 + total_net_pnl`：0 违规
+- `qty` 满足 qty_step、min_qty、max_qty 上限（OKX 500 张）：0 违规
+- `n_open_positions <= max_positions`：0 违规（最大 2）
+- 同一标的不重叠持仓：0 违规
+- 交易与 summary 对账：`n_mismatch=0`，gross/net/fees 最大差 ≤ 6e-12
+- `exit_px == governed 策略 bar 在 exit_ts 的收盘价`：每周期每交易所抽查 200/200
+  全部一致
+- `n_bars` 等于独立计算的 session 过滤后时间轴 union 点数：0 mismatch
+
+## 4. 数据治理与 provenance
+
+- 30 个 v4 策略数据集 `governance_status == PASS`（合成校验、哈希、行数）
+- 6 个 v3 10s fine 引用 PASS
+- 420 个 `session_warmup_audit` 条目：0 problems；最小暖机 468 根 ≥ 200；
+  最小切片 bar 68 > 0
+- 每引擎每交易所 18 个数据集的 path/rows/sha256/status 与 manifest 一致；
+  切片喂入/消费行数重算一致
+- 未通过 manifest 门禁时引擎拒绝运行
+
+## 5. 独立参考模拟器与日历
+
+- 独立参考模拟器 `ref_sim_v4.py` 抽查：
+  - Nautilus：8/8（seed 909）
+  - VectorBT：8/8（seed 555）
+  - 覆盖两个 session、5 个周期、3 个入场模式、两个交易所；8 项指标完全一致
+- session 日历审计：与 `pandas_market_calendars` NYSE 日历对照 0 mismatch
+  （假日、提前收盘、DST 切换 2026-11-01）
+- Nautilus `matching_test.py`：4 项撮合语义测试全部 PASS
+- 引擎自检：VectorBT 90/90 PASS（`matrix/engines/vectorbt_engine/VERIFY.md`）；
+  Nautilus 自检 PASS（`matrix/engines/nautilus_engine/VERIFY.md`）
+
+## 6. 改写策略复现验证
+
+- `strategy/run_best_backtest.py --exchange both --verify-matrix`：
+  - OKX 7 切片合计 **+2,024.45 USDT**，14/14 指标行与矩阵完全一致
+  - Bybit 7 切片合计 **+3,748.85 USDT**，14/14 指标行与矩阵完全一致
+- `python -m unittest discover -s tests -v`：**11/11 PASS**
+- 策略输出字段与 v4 summary/trades schema 对齐；单元测试覆盖：
+  session 日历（假日/提前收盘/DST）、45m 合成（必须 9 根 5m）、特征评分
+  （ATR 首根种子、doji 非阳线短分支）、m1/m2/m3 限价、floor_step、状态机冒烟
+
+## 7. 验证命令
+
+```bash
+# 1) 策略单元测试（不需要数据湖）
+python -m unittest discover -s tests -v
+
+# 2) 最佳配置复现 + 与仓库矩阵逐行对比（需要 governed 数据）
+python strategy/run_best_backtest.py --exchange both --verify-matrix
+
+# 3) 独立审计（需要原数据湖；脚本在 matrix/verify/）
+python matrix/verify/full_audit.py
+```
+
+## 8. 未验证/限制（必须如实披露）
+
+- 没有真实交易所下单/成交回报集成：策略核心只输出逻辑订单请求
+  `order_requests`，并内置与矩阵一致的成交仿真；真实资金上线前必须接入
+  broker adapter 并模拟盘验证。
+- 没有包含资金费率、滑点、部分成交与交易所手续费分档；回测结果可能偏乐观。
+- 最佳配置是样本内选择（7 切片、约 3.5 个月），且 7 切片中 2 个亏损；全矩阵
+  整体为负；不能保证样本外表现。
+- 原始 5m/10s 数据不在仓库中，重跑全矩阵需要本地数据湖。

@@ -1,0 +1,1685 @@
+{
+  "entries": {
+    "okx/BTC-USDT-SWAP/10m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 2028,
+      "slice_bars": 468
+    },
+    "okx/BTC-USDT-SWAP/10m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 2496,
+      "slice_bars": 429
+    },
+    "okx/BTC-USDT-SWAP/10m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 2925,
+      "slice_bars": 429
+    },
+    "okx/BTC-USDT-SWAP/10m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 3354,
+      "slice_bars": 390
+    },
+    "okx/BTC-USDT-SWAP/10m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 3744,
+      "slice_bars": 372
+    },
+    "okx/BTC-USDT-SWAP/10m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 4116,
+      "slice_bars": 429
+    },
+    "okx/BTC-USDT-SWAP/10m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 4545,
+      "slice_bars": 333
+    },
+    "okx/BTC-USDT-SWAP/10m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 8916,
+      "slice_bars": 1836
+    },
+    "okx/BTC-USDT-SWAP/10m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 10752,
+      "slice_bars": 1731
+    },
+    "okx/BTC-USDT-SWAP/10m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 12483,
+      "slice_bars": 1875
+    },
+    "okx/BTC-USDT-SWAP/10m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 14358,
+      "slice_bars": 1770
+    },
+    "okx/BTC-USDT-SWAP/10m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 16128,
+      "slice_bars": 1788
+    },
+    "okx/BTC-USDT-SWAP/10m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 17916,
+      "slice_bars": 1731
+    },
+    "okx/BTC-USDT-SWAP/10m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 19647,
+      "slice_bars": 1683
+    },
+    "okx/BTC-USDT-SWAP/20m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 988,
+      "slice_bars": 228
+    },
+    "okx/BTC-USDT-SWAP/20m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 1216,
+      "slice_bars": 209
+    },
+    "okx/BTC-USDT-SWAP/20m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1425,
+      "slice_bars": 209
+    },
+    "okx/BTC-USDT-SWAP/20m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1634,
+      "slice_bars": 190
+    },
+    "okx/BTC-USDT-SWAP/20m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1824,
+      "slice_bars": 181
+    },
+    "okx/BTC-USDT-SWAP/20m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 2005,
+      "slice_bars": 209
+    },
+    "okx/BTC-USDT-SWAP/20m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 2214,
+      "slice_bars": 162
+    },
+    "okx/BTC-USDT-SWAP/20m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 4484,
+      "slice_bars": 924
+    },
+    "okx/BTC-USDT-SWAP/20m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 5408,
+      "slice_bars": 871
+    },
+    "okx/BTC-USDT-SWAP/20m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 6279,
+      "slice_bars": 943
+    },
+    "okx/BTC-USDT-SWAP/20m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 7222,
+      "slice_bars": 890
+    },
+    "okx/BTC-USDT-SWAP/20m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 8112,
+      "slice_bars": 899
+    },
+    "okx/BTC-USDT-SWAP/20m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 9011,
+      "slice_bars": 871
+    },
+    "okx/BTC-USDT-SWAP/20m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 9882,
+      "slice_bars": 846
+    },
+    "okx/BTC-USDT-SWAP/25m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 811,
+      "slice_bars": 188
+    },
+    "okx/BTC-USDT-SWAP/25m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 999,
+      "slice_bars": 171
+    },
+    "okx/BTC-USDT-SWAP/25m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1170,
+      "slice_bars": 172
+    },
+    "okx/BTC-USDT-SWAP/25m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1342,
+      "slice_bars": 156
+    },
+    "okx/BTC-USDT-SWAP/25m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1498,
+      "slice_bars": 149
+    },
+    "okx/BTC-USDT-SWAP/25m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 1647,
+      "slice_bars": 171
+    },
+    "okx/BTC-USDT-SWAP/25m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1818,
+      "slice_bars": 133
+    },
+    "okx/BTC-USDT-SWAP/25m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 3566,
+      "slice_bars": 734
+    },
+    "okx/BTC-USDT-SWAP/25m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 4300,
+      "slice_bars": 693
+    },
+    "okx/BTC-USDT-SWAP/25m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 4993,
+      "slice_bars": 749
+    },
+    "okx/BTC-USDT-SWAP/25m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 5742,
+      "slice_bars": 708
+    },
+    "okx/BTC-USDT-SWAP/25m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 6450,
+      "slice_bars": 715
+    },
+    "okx/BTC-USDT-SWAP/25m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 7165,
+      "slice_bars": 693
+    },
+    "okx/BTC-USDT-SWAP/25m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 7858,
+      "slice_bars": 674
+    },
+    "okx/BTC-USDT-SWAP/40m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "okx/BTC-USDT-SWAP/40m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "okx/BTC-USDT-SWAP/40m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "okx/BTC-USDT-SWAP/40m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 100
+    },
+    "okx/BTC-USDT-SWAP/40m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 874,
+      "slice_bars": 95
+    },
+    "okx/BTC-USDT-SWAP/40m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 969,
+      "slice_bars": 110
+    },
+    "okx/BTC-USDT-SWAP/40m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1079,
+      "slice_bars": 85
+    },
+    "okx/BTC-USDT-SWAP/40m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 2268,
+      "slice_bars": 468
+    },
+    "okx/BTC-USDT-SWAP/40m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2736,
+      "slice_bars": 441
+    },
+    "okx/BTC-USDT-SWAP/40m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 3177,
+      "slice_bars": 477
+    },
+    "okx/BTC-USDT-SWAP/40m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3654,
+      "slice_bars": 440
+    },
+    "okx/BTC-USDT-SWAP/40m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 4094,
+      "slice_bars": 445
+    },
+    "okx/BTC-USDT-SWAP/40m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 4539,
+      "slice_bars": 430
+    },
+    "okx/BTC-USDT-SWAP/40m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4969,
+      "slice_bars": 419
+    },
+    "okx/BTC-USDT-SWAP/45m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "okx/BTC-USDT-SWAP/45m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "okx/BTC-USDT-SWAP/45m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "okx/BTC-USDT-SWAP/45m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 80
+    },
+    "okx/BTC-USDT-SWAP/45m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 854,
+      "slice_bars": 76
+    },
+    "okx/BTC-USDT-SWAP/45m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 930,
+      "slice_bars": 88
+    },
+    "okx/BTC-USDT-SWAP/45m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1018,
+      "slice_bars": 68
+    },
+    "okx/BTC-USDT-SWAP/45m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 1964,
+      "slice_bars": 404
+    },
+    "okx/BTC-USDT-SWAP/45m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2368,
+      "slice_bars": 381
+    },
+    "okx/BTC-USDT-SWAP/45m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 2749,
+      "slice_bars": 413
+    },
+    "okx/BTC-USDT-SWAP/45m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3162,
+      "slice_bars": 400
+    },
+    "okx/BTC-USDT-SWAP/45m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 3562,
+      "slice_bars": 404
+    },
+    "okx/BTC-USDT-SWAP/45m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 3966,
+      "slice_bars": 392
+    },
+    "okx/BTC-USDT-SWAP/45m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4358,
+      "slice_bars": 380
+    },
+    "okx/ETH-USDT-SWAP/10m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 2028,
+      "slice_bars": 468
+    },
+    "okx/ETH-USDT-SWAP/10m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 2496,
+      "slice_bars": 429
+    },
+    "okx/ETH-USDT-SWAP/10m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 2925,
+      "slice_bars": 429
+    },
+    "okx/ETH-USDT-SWAP/10m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 3354,
+      "slice_bars": 390
+    },
+    "okx/ETH-USDT-SWAP/10m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 3744,
+      "slice_bars": 372
+    },
+    "okx/ETH-USDT-SWAP/10m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 4116,
+      "slice_bars": 429
+    },
+    "okx/ETH-USDT-SWAP/10m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 4545,
+      "slice_bars": 333
+    },
+    "okx/ETH-USDT-SWAP/10m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 8916,
+      "slice_bars": 1836
+    },
+    "okx/ETH-USDT-SWAP/10m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 10752,
+      "slice_bars": 1731
+    },
+    "okx/ETH-USDT-SWAP/10m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 12483,
+      "slice_bars": 1875
+    },
+    "okx/ETH-USDT-SWAP/10m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 14358,
+      "slice_bars": 1770
+    },
+    "okx/ETH-USDT-SWAP/10m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 16128,
+      "slice_bars": 1788
+    },
+    "okx/ETH-USDT-SWAP/10m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 17916,
+      "slice_bars": 1731
+    },
+    "okx/ETH-USDT-SWAP/10m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 19647,
+      "slice_bars": 1683
+    },
+    "okx/ETH-USDT-SWAP/20m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 988,
+      "slice_bars": 228
+    },
+    "okx/ETH-USDT-SWAP/20m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 1216,
+      "slice_bars": 209
+    },
+    "okx/ETH-USDT-SWAP/20m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1425,
+      "slice_bars": 209
+    },
+    "okx/ETH-USDT-SWAP/20m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1634,
+      "slice_bars": 190
+    },
+    "okx/ETH-USDT-SWAP/20m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1824,
+      "slice_bars": 181
+    },
+    "okx/ETH-USDT-SWAP/20m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 2005,
+      "slice_bars": 209
+    },
+    "okx/ETH-USDT-SWAP/20m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 2214,
+      "slice_bars": 162
+    },
+    "okx/ETH-USDT-SWAP/20m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 4484,
+      "slice_bars": 924
+    },
+    "okx/ETH-USDT-SWAP/20m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 5408,
+      "slice_bars": 871
+    },
+    "okx/ETH-USDT-SWAP/20m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 6279,
+      "slice_bars": 943
+    },
+    "okx/ETH-USDT-SWAP/20m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 7222,
+      "slice_bars": 890
+    },
+    "okx/ETH-USDT-SWAP/20m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 8112,
+      "slice_bars": 899
+    },
+    "okx/ETH-USDT-SWAP/20m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 9011,
+      "slice_bars": 871
+    },
+    "okx/ETH-USDT-SWAP/20m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 9882,
+      "slice_bars": 846
+    },
+    "okx/ETH-USDT-SWAP/25m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 811,
+      "slice_bars": 188
+    },
+    "okx/ETH-USDT-SWAP/25m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 999,
+      "slice_bars": 171
+    },
+    "okx/ETH-USDT-SWAP/25m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1170,
+      "slice_bars": 172
+    },
+    "okx/ETH-USDT-SWAP/25m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1342,
+      "slice_bars": 156
+    },
+    "okx/ETH-USDT-SWAP/25m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1498,
+      "slice_bars": 149
+    },
+    "okx/ETH-USDT-SWAP/25m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 1647,
+      "slice_bars": 171
+    },
+    "okx/ETH-USDT-SWAP/25m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1818,
+      "slice_bars": 133
+    },
+    "okx/ETH-USDT-SWAP/25m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 3566,
+      "slice_bars": 734
+    },
+    "okx/ETH-USDT-SWAP/25m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 4300,
+      "slice_bars": 693
+    },
+    "okx/ETH-USDT-SWAP/25m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 4993,
+      "slice_bars": 749
+    },
+    "okx/ETH-USDT-SWAP/25m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 5742,
+      "slice_bars": 708
+    },
+    "okx/ETH-USDT-SWAP/25m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 6450,
+      "slice_bars": 715
+    },
+    "okx/ETH-USDT-SWAP/25m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 7165,
+      "slice_bars": 693
+    },
+    "okx/ETH-USDT-SWAP/25m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 7858,
+      "slice_bars": 674
+    },
+    "okx/ETH-USDT-SWAP/40m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "okx/ETH-USDT-SWAP/40m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "okx/ETH-USDT-SWAP/40m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "okx/ETH-USDT-SWAP/40m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 100
+    },
+    "okx/ETH-USDT-SWAP/40m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 874,
+      "slice_bars": 95
+    },
+    "okx/ETH-USDT-SWAP/40m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 969,
+      "slice_bars": 110
+    },
+    "okx/ETH-USDT-SWAP/40m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1079,
+      "slice_bars": 85
+    },
+    "okx/ETH-USDT-SWAP/40m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 2268,
+      "slice_bars": 468
+    },
+    "okx/ETH-USDT-SWAP/40m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2736,
+      "slice_bars": 441
+    },
+    "okx/ETH-USDT-SWAP/40m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 3177,
+      "slice_bars": 477
+    },
+    "okx/ETH-USDT-SWAP/40m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3654,
+      "slice_bars": 440
+    },
+    "okx/ETH-USDT-SWAP/40m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 4094,
+      "slice_bars": 445
+    },
+    "okx/ETH-USDT-SWAP/40m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 4539,
+      "slice_bars": 430
+    },
+    "okx/ETH-USDT-SWAP/40m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4969,
+      "slice_bars": 419
+    },
+    "okx/ETH-USDT-SWAP/45m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "okx/ETH-USDT-SWAP/45m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "okx/ETH-USDT-SWAP/45m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "okx/ETH-USDT-SWAP/45m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 80
+    },
+    "okx/ETH-USDT-SWAP/45m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 854,
+      "slice_bars": 76
+    },
+    "okx/ETH-USDT-SWAP/45m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 930,
+      "slice_bars": 88
+    },
+    "okx/ETH-USDT-SWAP/45m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1018,
+      "slice_bars": 68
+    },
+    "okx/ETH-USDT-SWAP/45m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 1964,
+      "slice_bars": 404
+    },
+    "okx/ETH-USDT-SWAP/45m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2368,
+      "slice_bars": 381
+    },
+    "okx/ETH-USDT-SWAP/45m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 2749,
+      "slice_bars": 413
+    },
+    "okx/ETH-USDT-SWAP/45m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3162,
+      "slice_bars": 400
+    },
+    "okx/ETH-USDT-SWAP/45m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 3562,
+      "slice_bars": 404
+    },
+    "okx/ETH-USDT-SWAP/45m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 3966,
+      "slice_bars": 392
+    },
+    "okx/ETH-USDT-SWAP/45m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4358,
+      "slice_bars": 380
+    },
+    "okx/BNB-USDT-SWAP/10m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 2028,
+      "slice_bars": 468
+    },
+    "okx/BNB-USDT-SWAP/10m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 2496,
+      "slice_bars": 429
+    },
+    "okx/BNB-USDT-SWAP/10m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 2925,
+      "slice_bars": 429
+    },
+    "okx/BNB-USDT-SWAP/10m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 3354,
+      "slice_bars": 390
+    },
+    "okx/BNB-USDT-SWAP/10m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 3744,
+      "slice_bars": 372
+    },
+    "okx/BNB-USDT-SWAP/10m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 4116,
+      "slice_bars": 429
+    },
+    "okx/BNB-USDT-SWAP/10m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 4545,
+      "slice_bars": 333
+    },
+    "okx/BNB-USDT-SWAP/10m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 8916,
+      "slice_bars": 1836
+    },
+    "okx/BNB-USDT-SWAP/10m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 10752,
+      "slice_bars": 1731
+    },
+    "okx/BNB-USDT-SWAP/10m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 12483,
+      "slice_bars": 1875
+    },
+    "okx/BNB-USDT-SWAP/10m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 14358,
+      "slice_bars": 1770
+    },
+    "okx/BNB-USDT-SWAP/10m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 16128,
+      "slice_bars": 1788
+    },
+    "okx/BNB-USDT-SWAP/10m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 17916,
+      "slice_bars": 1731
+    },
+    "okx/BNB-USDT-SWAP/10m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 19647,
+      "slice_bars": 1683
+    },
+    "okx/BNB-USDT-SWAP/20m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 988,
+      "slice_bars": 228
+    },
+    "okx/BNB-USDT-SWAP/20m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 1216,
+      "slice_bars": 209
+    },
+    "okx/BNB-USDT-SWAP/20m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1425,
+      "slice_bars": 209
+    },
+    "okx/BNB-USDT-SWAP/20m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1634,
+      "slice_bars": 190
+    },
+    "okx/BNB-USDT-SWAP/20m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1824,
+      "slice_bars": 181
+    },
+    "okx/BNB-USDT-SWAP/20m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 2005,
+      "slice_bars": 209
+    },
+    "okx/BNB-USDT-SWAP/20m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 2214,
+      "slice_bars": 162
+    },
+    "okx/BNB-USDT-SWAP/20m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 4484,
+      "slice_bars": 924
+    },
+    "okx/BNB-USDT-SWAP/20m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 5408,
+      "slice_bars": 871
+    },
+    "okx/BNB-USDT-SWAP/20m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 6279,
+      "slice_bars": 943
+    },
+    "okx/BNB-USDT-SWAP/20m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 7222,
+      "slice_bars": 890
+    },
+    "okx/BNB-USDT-SWAP/20m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 8112,
+      "slice_bars": 899
+    },
+    "okx/BNB-USDT-SWAP/20m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 9011,
+      "slice_bars": 871
+    },
+    "okx/BNB-USDT-SWAP/20m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 9882,
+      "slice_bars": 846
+    },
+    "okx/BNB-USDT-SWAP/25m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 811,
+      "slice_bars": 188
+    },
+    "okx/BNB-USDT-SWAP/25m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 999,
+      "slice_bars": 171
+    },
+    "okx/BNB-USDT-SWAP/25m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1170,
+      "slice_bars": 172
+    },
+    "okx/BNB-USDT-SWAP/25m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1342,
+      "slice_bars": 156
+    },
+    "okx/BNB-USDT-SWAP/25m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1498,
+      "slice_bars": 149
+    },
+    "okx/BNB-USDT-SWAP/25m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 1647,
+      "slice_bars": 171
+    },
+    "okx/BNB-USDT-SWAP/25m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1818,
+      "slice_bars": 133
+    },
+    "okx/BNB-USDT-SWAP/25m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 3566,
+      "slice_bars": 734
+    },
+    "okx/BNB-USDT-SWAP/25m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 4300,
+      "slice_bars": 693
+    },
+    "okx/BNB-USDT-SWAP/25m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 4993,
+      "slice_bars": 749
+    },
+    "okx/BNB-USDT-SWAP/25m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 5742,
+      "slice_bars": 708
+    },
+    "okx/BNB-USDT-SWAP/25m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 6450,
+      "slice_bars": 715
+    },
+    "okx/BNB-USDT-SWAP/25m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 7165,
+      "slice_bars": 693
+    },
+    "okx/BNB-USDT-SWAP/25m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 7858,
+      "slice_bars": 674
+    },
+    "okx/BNB-USDT-SWAP/40m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "okx/BNB-USDT-SWAP/40m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "okx/BNB-USDT-SWAP/40m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "okx/BNB-USDT-SWAP/40m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 100
+    },
+    "okx/BNB-USDT-SWAP/40m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 874,
+      "slice_bars": 95
+    },
+    "okx/BNB-USDT-SWAP/40m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 969,
+      "slice_bars": 110
+    },
+    "okx/BNB-USDT-SWAP/40m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1079,
+      "slice_bars": 85
+    },
+    "okx/BNB-USDT-SWAP/40m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 2268,
+      "slice_bars": 468
+    },
+    "okx/BNB-USDT-SWAP/40m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2736,
+      "slice_bars": 441
+    },
+    "okx/BNB-USDT-SWAP/40m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 3177,
+      "slice_bars": 477
+    },
+    "okx/BNB-USDT-SWAP/40m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3654,
+      "slice_bars": 440
+    },
+    "okx/BNB-USDT-SWAP/40m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 4094,
+      "slice_bars": 445
+    },
+    "okx/BNB-USDT-SWAP/40m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 4539,
+      "slice_bars": 430
+    },
+    "okx/BNB-USDT-SWAP/40m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4969,
+      "slice_bars": 419
+    },
+    "okx/BNB-USDT-SWAP/45m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "okx/BNB-USDT-SWAP/45m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "okx/BNB-USDT-SWAP/45m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "okx/BNB-USDT-SWAP/45m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 80
+    },
+    "okx/BNB-USDT-SWAP/45m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 854,
+      "slice_bars": 76
+    },
+    "okx/BNB-USDT-SWAP/45m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 930,
+      "slice_bars": 88
+    },
+    "okx/BNB-USDT-SWAP/45m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1018,
+      "slice_bars": 68
+    },
+    "okx/BNB-USDT-SWAP/45m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 1964,
+      "slice_bars": 404
+    },
+    "okx/BNB-USDT-SWAP/45m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2368,
+      "slice_bars": 381
+    },
+    "okx/BNB-USDT-SWAP/45m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 2749,
+      "slice_bars": 413
+    },
+    "okx/BNB-USDT-SWAP/45m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3162,
+      "slice_bars": 400
+    },
+    "okx/BNB-USDT-SWAP/45m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 3562,
+      "slice_bars": 404
+    },
+    "okx/BNB-USDT-SWAP/45m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 3966,
+      "slice_bars": 392
+    },
+    "okx/BNB-USDT-SWAP/45m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4358,
+      "slice_bars": 380
+    },
+    "bybit/BTCUSDT/10m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 2028,
+      "slice_bars": 468
+    },
+    "bybit/BTCUSDT/10m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 2496,
+      "slice_bars": 429
+    },
+    "bybit/BTCUSDT/10m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 2925,
+      "slice_bars": 429
+    },
+    "bybit/BTCUSDT/10m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 3354,
+      "slice_bars": 390
+    },
+    "bybit/BTCUSDT/10m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 3744,
+      "slice_bars": 372
+    },
+    "bybit/BTCUSDT/10m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 4116,
+      "slice_bars": 429
+    },
+    "bybit/BTCUSDT/10m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 4545,
+      "slice_bars": 333
+    },
+    "bybit/BTCUSDT/10m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 8916,
+      "slice_bars": 1836
+    },
+    "bybit/BTCUSDT/10m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 10752,
+      "slice_bars": 1731
+    },
+    "bybit/BTCUSDT/10m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 12483,
+      "slice_bars": 1875
+    },
+    "bybit/BTCUSDT/10m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 14358,
+      "slice_bars": 1770
+    },
+    "bybit/BTCUSDT/10m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 16128,
+      "slice_bars": 1788
+    },
+    "bybit/BTCUSDT/10m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 17916,
+      "slice_bars": 1731
+    },
+    "bybit/BTCUSDT/10m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 19647,
+      "slice_bars": 1683
+    },
+    "bybit/BTCUSDT/20m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 988,
+      "slice_bars": 228
+    },
+    "bybit/BTCUSDT/20m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 1216,
+      "slice_bars": 209
+    },
+    "bybit/BTCUSDT/20m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1425,
+      "slice_bars": 209
+    },
+    "bybit/BTCUSDT/20m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1634,
+      "slice_bars": 190
+    },
+    "bybit/BTCUSDT/20m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1824,
+      "slice_bars": 181
+    },
+    "bybit/BTCUSDT/20m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 2005,
+      "slice_bars": 209
+    },
+    "bybit/BTCUSDT/20m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 2214,
+      "slice_bars": 162
+    },
+    "bybit/BTCUSDT/20m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 4484,
+      "slice_bars": 924
+    },
+    "bybit/BTCUSDT/20m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 5408,
+      "slice_bars": 871
+    },
+    "bybit/BTCUSDT/20m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 6279,
+      "slice_bars": 943
+    },
+    "bybit/BTCUSDT/20m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 7222,
+      "slice_bars": 890
+    },
+    "bybit/BTCUSDT/20m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 8112,
+      "slice_bars": 899
+    },
+    "bybit/BTCUSDT/20m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 9011,
+      "slice_bars": 871
+    },
+    "bybit/BTCUSDT/20m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 9882,
+      "slice_bars": 846
+    },
+    "bybit/BTCUSDT/25m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 811,
+      "slice_bars": 188
+    },
+    "bybit/BTCUSDT/25m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 999,
+      "slice_bars": 171
+    },
+    "bybit/BTCUSDT/25m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1170,
+      "slice_bars": 172
+    },
+    "bybit/BTCUSDT/25m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1342,
+      "slice_bars": 156
+    },
+    "bybit/BTCUSDT/25m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1498,
+      "slice_bars": 149
+    },
+    "bybit/BTCUSDT/25m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 1647,
+      "slice_bars": 171
+    },
+    "bybit/BTCUSDT/25m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1818,
+      "slice_bars": 133
+    },
+    "bybit/BTCUSDT/25m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 3566,
+      "slice_bars": 734
+    },
+    "bybit/BTCUSDT/25m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 4300,
+      "slice_bars": 693
+    },
+    "bybit/BTCUSDT/25m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 4993,
+      "slice_bars": 749
+    },
+    "bybit/BTCUSDT/25m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 5742,
+      "slice_bars": 708
+    },
+    "bybit/BTCUSDT/25m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 6450,
+      "slice_bars": 715
+    },
+    "bybit/BTCUSDT/25m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 7165,
+      "slice_bars": 693
+    },
+    "bybit/BTCUSDT/25m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 7858,
+      "slice_bars": 674
+    },
+    "bybit/BTCUSDT/40m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "bybit/BTCUSDT/40m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "bybit/BTCUSDT/40m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "bybit/BTCUSDT/40m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 100
+    },
+    "bybit/BTCUSDT/40m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 874,
+      "slice_bars": 95
+    },
+    "bybit/BTCUSDT/40m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 969,
+      "slice_bars": 110
+    },
+    "bybit/BTCUSDT/40m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1079,
+      "slice_bars": 85
+    },
+    "bybit/BTCUSDT/40m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 2268,
+      "slice_bars": 468
+    },
+    "bybit/BTCUSDT/40m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2736,
+      "slice_bars": 441
+    },
+    "bybit/BTCUSDT/40m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 3177,
+      "slice_bars": 477
+    },
+    "bybit/BTCUSDT/40m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3654,
+      "slice_bars": 440
+    },
+    "bybit/BTCUSDT/40m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 4094,
+      "slice_bars": 445
+    },
+    "bybit/BTCUSDT/40m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 4539,
+      "slice_bars": 430
+    },
+    "bybit/BTCUSDT/40m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4969,
+      "slice_bars": 419
+    },
+    "bybit/BTCUSDT/45m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "bybit/BTCUSDT/45m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "bybit/BTCUSDT/45m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "bybit/BTCUSDT/45m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 80
+    },
+    "bybit/BTCUSDT/45m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 854,
+      "slice_bars": 76
+    },
+    "bybit/BTCUSDT/45m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 930,
+      "slice_bars": 88
+    },
+    "bybit/BTCUSDT/45m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1018,
+      "slice_bars": 68
+    },
+    "bybit/BTCUSDT/45m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 1964,
+      "slice_bars": 404
+    },
+    "bybit/BTCUSDT/45m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2368,
+      "slice_bars": 381
+    },
+    "bybit/BTCUSDT/45m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 2749,
+      "slice_bars": 413
+    },
+    "bybit/BTCUSDT/45m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3162,
+      "slice_bars": 400
+    },
+    "bybit/BTCUSDT/45m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 3562,
+      "slice_bars": 404
+    },
+    "bybit/BTCUSDT/45m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 3966,
+      "slice_bars": 392
+    },
+    "bybit/BTCUSDT/45m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4358,
+      "slice_bars": 380
+    },
+    "bybit/ETHUSDT/10m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 2028,
+      "slice_bars": 468
+    },
+    "bybit/ETHUSDT/10m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 2496,
+      "slice_bars": 429
+    },
+    "bybit/ETHUSDT/10m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 2925,
+      "slice_bars": 429
+    },
+    "bybit/ETHUSDT/10m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 3354,
+      "slice_bars": 390
+    },
+    "bybit/ETHUSDT/10m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 3744,
+      "slice_bars": 372
+    },
+    "bybit/ETHUSDT/10m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 4116,
+      "slice_bars": 429
+    },
+    "bybit/ETHUSDT/10m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 4545,
+      "slice_bars": 333
+    },
+    "bybit/ETHUSDT/10m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 8916,
+      "slice_bars": 1836
+    },
+    "bybit/ETHUSDT/10m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 10752,
+      "slice_bars": 1731
+    },
+    "bybit/ETHUSDT/10m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 12483,
+      "slice_bars": 1875
+    },
+    "bybit/ETHUSDT/10m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 14358,
+      "slice_bars": 1770
+    },
+    "bybit/ETHUSDT/10m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 16128,
+      "slice_bars": 1788
+    },
+    "bybit/ETHUSDT/10m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 17916,
+      "slice_bars": 1731
+    },
+    "bybit/ETHUSDT/10m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 19647,
+      "slice_bars": 1683
+    },
+    "bybit/ETHUSDT/20m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 988,
+      "slice_bars": 228
+    },
+    "bybit/ETHUSDT/20m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 1216,
+      "slice_bars": 209
+    },
+    "bybit/ETHUSDT/20m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1425,
+      "slice_bars": 209
+    },
+    "bybit/ETHUSDT/20m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1634,
+      "slice_bars": 190
+    },
+    "bybit/ETHUSDT/20m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1824,
+      "slice_bars": 181
+    },
+    "bybit/ETHUSDT/20m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 2005,
+      "slice_bars": 209
+    },
+    "bybit/ETHUSDT/20m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 2214,
+      "slice_bars": 162
+    },
+    "bybit/ETHUSDT/20m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 4484,
+      "slice_bars": 924
+    },
+    "bybit/ETHUSDT/20m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 5408,
+      "slice_bars": 871
+    },
+    "bybit/ETHUSDT/20m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 6279,
+      "slice_bars": 943
+    },
+    "bybit/ETHUSDT/20m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 7222,
+      "slice_bars": 890
+    },
+    "bybit/ETHUSDT/20m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 8112,
+      "slice_bars": 899
+    },
+    "bybit/ETHUSDT/20m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 9011,
+      "slice_bars": 871
+    },
+    "bybit/ETHUSDT/20m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 9882,
+      "slice_bars": 846
+    },
+    "bybit/ETHUSDT/25m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 811,
+      "slice_bars": 188
+    },
+    "bybit/ETHUSDT/25m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 999,
+      "slice_bars": 171
+    },
+    "bybit/ETHUSDT/25m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1170,
+      "slice_bars": 172
+    },
+    "bybit/ETHUSDT/25m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1342,
+      "slice_bars": 156
+    },
+    "bybit/ETHUSDT/25m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1498,
+      "slice_bars": 149
+    },
+    "bybit/ETHUSDT/25m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 1647,
+      "slice_bars": 171
+    },
+    "bybit/ETHUSDT/25m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1818,
+      "slice_bars": 133
+    },
+    "bybit/ETHUSDT/25m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 3566,
+      "slice_bars": 734
+    },
+    "bybit/ETHUSDT/25m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 4300,
+      "slice_bars": 693
+    },
+    "bybit/ETHUSDT/25m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 4993,
+      "slice_bars": 749
+    },
+    "bybit/ETHUSDT/25m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 5742,
+      "slice_bars": 708
+    },
+    "bybit/ETHUSDT/25m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 6450,
+      "slice_bars": 715
+    },
+    "bybit/ETHUSDT/25m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 7165,
+      "slice_bars": 693
+    },
+    "bybit/ETHUSDT/25m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 7858,
+      "slice_bars": 674
+    },
+    "bybit/ETHUSDT/40m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "bybit/ETHUSDT/40m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "bybit/ETHUSDT/40m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "bybit/ETHUSDT/40m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 100
+    },
+    "bybit/ETHUSDT/40m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 874,
+      "slice_bars": 95
+    },
+    "bybit/ETHUSDT/40m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 969,
+      "slice_bars": 110
+    },
+    "bybit/ETHUSDT/40m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1079,
+      "slice_bars": 85
+    },
+    "bybit/ETHUSDT/40m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 2268,
+      "slice_bars": 468
+    },
+    "bybit/ETHUSDT/40m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2736,
+      "slice_bars": 441
+    },
+    "bybit/ETHUSDT/40m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 3177,
+      "slice_bars": 477
+    },
+    "bybit/ETHUSDT/40m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3654,
+      "slice_bars": 440
+    },
+    "bybit/ETHUSDT/40m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 4094,
+      "slice_bars": 445
+    },
+    "bybit/ETHUSDT/40m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 4539,
+      "slice_bars": 430
+    },
+    "bybit/ETHUSDT/40m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4969,
+      "slice_bars": 419
+    },
+    "bybit/ETHUSDT/45m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "bybit/ETHUSDT/45m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "bybit/ETHUSDT/45m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "bybit/ETHUSDT/45m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 80
+    },
+    "bybit/ETHUSDT/45m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 854,
+      "slice_bars": 76
+    },
+    "bybit/ETHUSDT/45m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 930,
+      "slice_bars": 88
+    },
+    "bybit/ETHUSDT/45m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1018,
+      "slice_bars": 68
+    },
+    "bybit/ETHUSDT/45m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 1964,
+      "slice_bars": 404
+    },
+    "bybit/ETHUSDT/45m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2368,
+      "slice_bars": 381
+    },
+    "bybit/ETHUSDT/45m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 2749,
+      "slice_bars": 413
+    },
+    "bybit/ETHUSDT/45m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3162,
+      "slice_bars": 400
+    },
+    "bybit/ETHUSDT/45m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 3562,
+      "slice_bars": 404
+    },
+    "bybit/ETHUSDT/45m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 3966,
+      "slice_bars": 392
+    },
+    "bybit/ETHUSDT/45m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4358,
+      "slice_bars": 380
+    },
+    "bybit/BNBUSDT/10m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 2028,
+      "slice_bars": 468
+    },
+    "bybit/BNBUSDT/10m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 2496,
+      "slice_bars": 429
+    },
+    "bybit/BNBUSDT/10m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 2925,
+      "slice_bars": 429
+    },
+    "bybit/BNBUSDT/10m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 3354,
+      "slice_bars": 390
+    },
+    "bybit/BNBUSDT/10m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 3744,
+      "slice_bars": 372
+    },
+    "bybit/BNBUSDT/10m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 4116,
+      "slice_bars": 429
+    },
+    "bybit/BNBUSDT/10m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 4545,
+      "slice_bars": 333
+    },
+    "bybit/BNBUSDT/10m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 8916,
+      "slice_bars": 1836
+    },
+    "bybit/BNBUSDT/10m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 10752,
+      "slice_bars": 1731
+    },
+    "bybit/BNBUSDT/10m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 12483,
+      "slice_bars": 1875
+    },
+    "bybit/BNBUSDT/10m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 14358,
+      "slice_bars": 1770
+    },
+    "bybit/BNBUSDT/10m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 16128,
+      "slice_bars": 1788
+    },
+    "bybit/BNBUSDT/10m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 17916,
+      "slice_bars": 1731
+    },
+    "bybit/BNBUSDT/10m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 19647,
+      "slice_bars": 1683
+    },
+    "bybit/BNBUSDT/20m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 988,
+      "slice_bars": 228
+    },
+    "bybit/BNBUSDT/20m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 1216,
+      "slice_bars": 209
+    },
+    "bybit/BNBUSDT/20m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1425,
+      "slice_bars": 209
+    },
+    "bybit/BNBUSDT/20m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1634,
+      "slice_bars": 190
+    },
+    "bybit/BNBUSDT/20m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1824,
+      "slice_bars": 181
+    },
+    "bybit/BNBUSDT/20m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 2005,
+      "slice_bars": 209
+    },
+    "bybit/BNBUSDT/20m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 2214,
+      "slice_bars": 162
+    },
+    "bybit/BNBUSDT/20m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 4484,
+      "slice_bars": 924
+    },
+    "bybit/BNBUSDT/20m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 5408,
+      "slice_bars": 871
+    },
+    "bybit/BNBUSDT/20m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 6279,
+      "slice_bars": 943
+    },
+    "bybit/BNBUSDT/20m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 7222,
+      "slice_bars": 890
+    },
+    "bybit/BNBUSDT/20m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 8112,
+      "slice_bars": 899
+    },
+    "bybit/BNBUSDT/20m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 9011,
+      "slice_bars": 871
+    },
+    "bybit/BNBUSDT/20m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 9882,
+      "slice_bars": 846
+    },
+    "bybit/BNBUSDT/25m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 811,
+      "slice_bars": 188
+    },
+    "bybit/BNBUSDT/25m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 999,
+      "slice_bars": 171
+    },
+    "bybit/BNBUSDT/25m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 1170,
+      "slice_bars": 172
+    },
+    "bybit/BNBUSDT/25m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 1342,
+      "slice_bars": 156
+    },
+    "bybit/BNBUSDT/25m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 1498,
+      "slice_bars": 149
+    },
+    "bybit/BNBUSDT/25m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 1647,
+      "slice_bars": 171
+    },
+    "bybit/BNBUSDT/25m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1818,
+      "slice_bars": 133
+    },
+    "bybit/BNBUSDT/25m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 3566,
+      "slice_bars": 734
+    },
+    "bybit/BNBUSDT/25m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 4300,
+      "slice_bars": 693
+    },
+    "bybit/BNBUSDT/25m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 4993,
+      "slice_bars": 749
+    },
+    "bybit/BNBUSDT/25m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 5742,
+      "slice_bars": 708
+    },
+    "bybit/BNBUSDT/25m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 6450,
+      "slice_bars": 715
+    },
+    "bybit/BNBUSDT/25m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 7165,
+      "slice_bars": 693
+    },
+    "bybit/BNBUSDT/25m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 7858,
+      "slice_bars": 674
+    },
+    "bybit/BNBUSDT/40m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "bybit/BNBUSDT/40m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "bybit/BNBUSDT/40m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "bybit/BNBUSDT/40m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 100
+    },
+    "bybit/BNBUSDT/40m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 874,
+      "slice_bars": 95
+    },
+    "bybit/BNBUSDT/40m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 969,
+      "slice_bars": 110
+    },
+    "bybit/BNBUSDT/40m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1079,
+      "slice_bars": 85
+    },
+    "bybit/BNBUSDT/40m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 2268,
+      "slice_bars": 468
+    },
+    "bybit/BNBUSDT/40m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2736,
+      "slice_bars": 441
+    },
+    "bybit/BNBUSDT/40m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 3177,
+      "slice_bars": 477
+    },
+    "bybit/BNBUSDT/40m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3654,
+      "slice_bars": 440
+    },
+    "bybit/BNBUSDT/40m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 4094,
+      "slice_bars": 445
+    },
+    "bybit/BNBUSDT/40m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 4539,
+      "slice_bars": 430
+    },
+    "bybit/BNBUSDT/40m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4969,
+      "slice_bars": 419
+    },
+    "bybit/BNBUSDT/45m/us_open/2026-09-15_2026-09-30": {
+      "warmup_bars": 468,
+      "slice_bars": 108
+    },
+    "bybit/BNBUSDT/45m/us_open/2026-10-01_2026-10-15": {
+      "warmup_bars": 576,
+      "slice_bars": 99
+    },
+    "bybit/BNBUSDT/45m/us_open/2026-10-16_2026-10-31": {
+      "warmup_bars": 675,
+      "slice_bars": 99
+    },
+    "bybit/BNBUSDT/45m/us_open/2026-11-01_2026-11-15": {
+      "warmup_bars": 774,
+      "slice_bars": 80
+    },
+    "bybit/BNBUSDT/45m/us_open/2026-11-16_2026-11-30": {
+      "warmup_bars": 854,
+      "slice_bars": 76
+    },
+    "bybit/BNBUSDT/45m/us_open/2026-12-01_2026-12-15": {
+      "warmup_bars": 930,
+      "slice_bars": 88
+    },
+    "bybit/BNBUSDT/45m/us_open/2026-12-16_2026-12-30": {
+      "warmup_bars": 1018,
+      "slice_bars": 68
+    },
+    "bybit/BNBUSDT/45m/us_closed/2026-09-15_2026-09-30": {
+      "warmup_bars": 1964,
+      "slice_bars": 404
+    },
+    "bybit/BNBUSDT/45m/us_closed/2026-10-01_2026-10-15": {
+      "warmup_bars": 2368,
+      "slice_bars": 381
+    },
+    "bybit/BNBUSDT/45m/us_closed/2026-10-16_2026-10-31": {
+      "warmup_bars": 2749,
+      "slice_bars": 413
+    },
+    "bybit/BNBUSDT/45m/us_closed/2026-11-01_2026-11-15": {
+      "warmup_bars": 3162,
+      "slice_bars": 400
+    },
+    "bybit/BNBUSDT/45m/us_closed/2026-11-16_2026-11-30": {
+      "warmup_bars": 3562,
+      "slice_bars": 404
+    },
+    "bybit/BNBUSDT/45m/us_closed/2026-12-01_2026-12-15": {
+      "warmup_bars": 3966,
+      "slice_bars": 392
+    },
+    "bybit/BNBUSDT/45m/us_closed/2026-12-16_2026-12-30": {
+      "warmup_bars": 4358,
+      "slice_bars": 380
+    }
+  },
+  "problems": []
+}

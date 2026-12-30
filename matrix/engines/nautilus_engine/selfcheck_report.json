@@ -1,0 +1,19 @@
+{
+  "reconcile": {
+    "n": 6,
+    "pass": 6
+  },
+  "exchange": {
+    "okx": {
+      "summary_rows": 13440,
+      "trades": 212848,
+      "problems": []
+    },
+    "bybit": {
+      "summary_rows": 13440,
+      "trades": 214346,
+      "problems": []
+    }
+  },
+  "all_ok": true
+}

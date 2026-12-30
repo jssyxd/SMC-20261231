@@ -1,0 +1,16 @@
+okx   2026-09-15_2026-09-30: net=  -636.72 trades=  28 signals=  51 equity=  4363.28
+okx   2026-10-01_2026-10-15: net=   398.75 trades=  31 signals=  64 equity=  5398.75
+okx   2026-10-16_2026-10-31: net=   342.55 trades=  35 signals=  88 equity=  5342.55
+okx   2026-11-01_2026-11-15: net=  1305.65 trades=  36 signals= 134 equity=  6305.65
+okx   2026-11-16_2026-11-30: net=   186.02 trades=  37 signals= 116 equity=  5186.02
+okx   2026-12-01_2026-12-15: net=   866.60 trades=  36 signals=  67 equity=  5866.60
+okx   2026-12-16_2026-12-30: net=  -438.41 trades=  22 signals=  51 equity=  4561.59
+bybit 2026-09-15_2026-09-30: net=  -720.04 trades=  26 signals=  33 equity=  4279.96
+bybit 2026-10-01_2026-10-15: net=   615.30 trades=  30 signals=  44 equity=  5615.30
+bybit 2026-10-16_2026-10-31: net=   417.58 trades=  32 signals=  54 equity=  5417.58
+bybit 2026-11-01_2026-11-15: net=  1566.51 trades=  38 signals=  75 equity=  6566.51
+bybit 2026-11-16_2026-11-30: net=   358.39 trades=  31 signals=  67 equity=  5358.39
+bybit 2026-12-01_2026-12-15: net=  1702.30 trades=  31 signals=  51 equity=  6702.30
+bybit 2026-12-16_2026-12-30: net=  -191.19 trades=  22 signals=  44 equity=  4808.81
+== okx total_net_pnl over 7 slices: 2024.45
+== bybit total_net_pnl over 7 slices: 3748.85
