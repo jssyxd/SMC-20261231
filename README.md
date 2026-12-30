@@ -137,7 +137,7 @@ docs/
   VERIFICATION.md            # 验证门槛、双引擎一致性、独立审计结果
 matrix/
   SPEC_V4.md                 # 冻结规格
-  results/                   # 汇总 parquet、1920 排名、边际统计、最佳配置台账
+  results/                   # 汇总 parquet、1920 排名、边际统计、最佳配置台账、全量交易台账
   engines/                   # 双引擎源码（NautilusTrader / VectorBT v4）
   verify/                    # 独立审计脚本与最终报告
   data_provenance/           # governed 清单/审计/暖机审计快照
@@ -186,7 +186,8 @@ python strategy/run_best_backtest.py --exchange both --verify-matrix
 ## 6. 边界与声明
 
 - 仓库不包含原始行情数据（10s/5m/合成 parquet 数据量大，位于本机 `W:/database`）；
-  只包含可审计的摘要、排名、最佳配置台账、规格、引擎源码和验证脚本。
+  包含可审计的摘要、排名、全量双引擎交易台账（`matrix/results/trades/`）、最佳配置
+  台账、规格、引擎源码和验证脚本。
 - 回测假设：无滑点、无部分成交、不计资金费率、maker 2 bps / taker 5 bps；
   实际成交、资金费率与流动性会改变结果。
 - 最佳配置从 1,920 个组合中按 7 切片总净收益选出，属于样本内选择；

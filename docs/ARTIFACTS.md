@@ -37,6 +37,7 @@ python strategy/run_best_backtest.py --exchange both --verify-matrix
 | `best_config/best_slices_{vectorbt,nautilus}_{okx,bybit}.csv` | 各 7 行 | 最佳配置的 7 个切片完整 summary 行 |
 | `best_config/best_config_slices_all_engines.csv` | 28 行 | 两交易所 × 两引擎 × 7 切片汇总 |
 | `best_config/best_trades_{vectorbt,nautilus}_{okx,bybit}.parquet` | OKX 225 行 / Bybit 210 行（各引擎） | 最佳配置的已平仓交易台账（18 列，与 v4 trades schema 一致） |
+| `trades/{vectorbt,nautilus}/{okx,bybit}/{slice}.parquet` | 28 个文件 / 21 MB | 双引擎全量已平仓交易台账（每引擎 427,194 笔：OKX 212,848 + Bybit 214,346；18 列） |
 
 ### 2.1 列说明（summary）
 
@@ -111,7 +112,7 @@ side, qty, entry_ts, exit_ts, entry_px, exit_px, gross_pnl, fees, net_pnl, reaso
 | `.../matrix_v4_20260915/compare/summary_combined.parquet` | `matrix/results/summary_combined.parquet` |
 | `.../matrix_v4_20260915/verify/*` | `matrix/verify/*` |
 | `W:/database/.../smc_matrix_v4/{manifest,audit_report,session_warmup_audit}.json` | `matrix/data_provenance/*` |
-| 全量 427k 交易 parquet（每引擎） | 未全部纳入（体积原因）；最佳配置 210/225 笔台账已纳入，完整台账可由引擎在数据湖重跑生成 |
+| `.../matrix_v4_20260915/results/{nautilus,vectorbt}/{exchange}/trades/{slice}.parquet` | `matrix/results/trades/{nautilus,vectorbt}/{exchange}/{slice}.parquet`（28 个文件，21 MB） |
 
 ## 7. 如何重建/校验
 
@@ -134,7 +135,7 @@ side, qty, entry_ts, exit_ts, entry_px, exit_px, gross_pnl, fees, net_pnl, reaso
 
 - 原始 governed 5m/10s parquet 数据不在仓库中；重跑全矩阵需要数据湖
   `smc_matrix_v4` 与 `smc_matrix_v3/.../10s`。
-- 全量交易 parquet 未纳入（只纳入最佳配置台账）；汇总/排名/审计已足够复核
-  1920 组合结果与双引擎一致性。
+- 全量交易 parquet 已纳入 `matrix/results/trades/`（21 MB）；原始 5m/10s 数据本体
+  不在仓库中。
 - Nautilus 的 25m/40m/45m `BarSpecification` 使用 placeholder step（见
   `docs/WORK_PROCESS.md` 第 7 节），不影响成交/时间语义。
