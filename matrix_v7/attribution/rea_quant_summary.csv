@@ -1,0 +1,6 @@
+name,closed_positions,net_pnl_usd,win_rate,profit_factor,daily_sharpe_ann,max_drawdown_pct,median_hold_sec,bot_score,archetype,feasibility,barrier_codes,entry_alpha_delta_pct,entry_alpha_p,sizing_rho,sizing_cov_delta,exit_rule_winner,mae_median_pct,mfe_median_pct
+binance_um_2020_2022,1615,-7324.73,0.3282,0.862,0.683,-100.0,9600.0,60.0,trend_momentum_breakout,GREEN,,-0.0328,0.8367,0.1673,3.4457,H7_sl_tp_bracket,0.879,1.008
+binance_um_2023_2026,2148,-7998.0,0.3464,0.881,1.65,-100.0,9600.0,60.0,trend_momentum_breakout,GREEN,,0.0158,0.3187,0.0399,4.3131,H1_fixed_tp,0.557,0.697
+binance_um_score95,3763,-15322.72,0.3386,0.873,1.849,-100.0,9600.0,60.0,trend_momentum_breakout,GREEN,,-0.0044,0.5737,0.1725,8.8102,H7_sl_tp_bracket,0.643,0.81
+bybit_score95,580,2118.97,0.3828,1.123,1.174,-44.365,9600.0,60.0,trend_momentum_breakout,GREEN,,-0.0416,0.8327,0.0885,-0.3532,H4_time_decay_tp,0.572,0.744
+okx_score95,553,1870.85,0.3797,1.117,1.064,-46.25,9000.0,60.0,trend_momentum_breakout,GREEN,,0.018,0.2869,0.0549,-0.4585,H1_fixed_tp,0.559,0.727

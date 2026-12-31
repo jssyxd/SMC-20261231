@@ -1,0 +1,1898 @@
+{
+  "matrix": "smc_10m_longhist_v7",
+  "created_utc": "2026-12-31",
+  "description": "10m long-history governed lake for v6 10m best scheme: binance_um 2020-2026 from governed futures_um 5m; okx/bybit 2026 from smc_matrix_v5 5m; 10m composed from 5m full buckets; natural-month half slices; fine sub-bars = governed 5m source",
+  "timeframe": "10m",
+  "fine_tf": "5m",
+  "tf_ms": {
+    "5m": 300000,
+    "10m": 600000
+  },
+  "venues": [
+    "binance_um",
+    "okx",
+    "bybit"
+  ],
+  "symbols": {
+    "binance_um": {
+      "BTC": "BTCUSDT",
+      "ETH": "ETHUSDT"
+    },
+    "okx": {
+      "BTC": "BTC-USDT-SWAP",
+      "ETH": "ETH-USDT-SWAP"
+    },
+    "bybit": {
+      "BTC": "BTCUSDT",
+      "ETH": "ETHUSDT"
+    }
+  },
+  "datasets": [
+    {
+      "exchange": "binance_um",
+      "symbol": "BTCUSDT",
+      "tf": "10m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_10m_longhist_v7\\binance_um\\BTCUSDT\\10m\\BTCUSDT_10m.parquet",
+      "rows": 367452,
+      "sha256": "f25ea10604b2b124005e657e0083d3fc7a4f5118cff7319564bc326a4b97e50c",
+      "governance_status": "PASS",
+      "source_5m": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\futures_um\\BTCUSDT\\5m\\BTCUSDT_5m_consolidated.parquet",
+      "start_utc": "2020-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-26 17:50:00+00:00"
+    },
+    {
+      "exchange": "binance_um",
+      "symbol": "ETHUSDT",
+      "tf": "10m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_10m_longhist_v7\\binance_um\\ETHUSDT\\10m\\ETHUSDT_10m.parquet",
+      "rows": 367452,
+      "sha256": "d0d3762c77b046f95de4680030f71ff0913dd03065d931038198d21b90306ce9",
+      "governance_status": "PASS",
+      "source_5m": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\futures_um\\ETHUSDT\\5m\\ETHUSDT_5m_consolidated.parquet",
+      "start_utc": "2020-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-26 17:50:00+00:00"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "10m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_10m_longhist_v7\\okx\\BTC-USDT-SWAP\\10m\\BTC-USDT-SWAP_10m.parquet",
+      "rows": 52272,
+      "sha256": "ae61d027641f26414f51f008a08fceef73b62c91d6a30c537b10df7d34bc285c",
+      "governance_status": "PASS",
+      "source_5m": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v5\\okx\\BTC-USDT-SWAP\\5m\\BTC-USDT-SWAP_5m.parquet",
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:50:00+00:00"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "10m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_10m_longhist_v7\\okx\\ETH-USDT-SWAP\\10m\\ETH-USDT-SWAP_10m.parquet",
+      "rows": 52272,
+      "sha256": "ab8359b6ebf06c58ea7c0f704e1982060f1b214b259125fb97e33360e322fbbc",
+      "governance_status": "PASS",
+      "source_5m": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v5\\okx\\ETH-USDT-SWAP\\5m\\ETH-USDT-SWAP_5m.parquet",
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:50:00+00:00"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "10m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_10m_longhist_v7\\bybit\\BTCUSDT\\10m\\BTCUSDT_10m.parquet",
+      "rows": 52272,
+      "sha256": "605c083eff6e1a572e1ea750b1ea05cb2008311e93db1872fa37eb28f6d3d144",
+      "governance_status": "PASS",
+      "source_5m": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v5\\bybit\\BTCUSDT\\5m\\BTCUSDT_5m.parquet",
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:50:00+00:00"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "10m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_10m_longhist_v7\\bybit\\ETHUSDT\\10m\\ETHUSDT_10m.parquet",
+      "rows": 52272,
+      "sha256": "22e8141ec7c415dfba4bd4c8ebaf8b629665c2c22277886686d86e106220ed6d",
+      "governance_status": "PASS",
+      "source_5m": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v5\\bybit\\ETHUSDT\\5m\\ETHUSDT_5m.parquet",
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:50:00+00:00"
+    }
+  ],
+  "source_5m_refs": [
+    {
+      "exchange": "binance_um",
+      "symbol": "BTCUSDT",
+      "tf": "5m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\futures_um\\BTCUSDT\\5m\\BTCUSDT_5m_consolidated.parquet",
+      "rows": 734905,
+      "sha256": "84a06976ead916431a5e206c399e05d35d4ff7741701f6b687936dee6fb1f090",
+      "governance_status": "PASS",
+      "start_utc": "2020-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-26 18:00:00+00:00",
+      "source": "governed futures_um 5m consolidated (Binance USDT-M)"
+    },
+    {
+      "exchange": "binance_um",
+      "symbol": "ETHUSDT",
+      "tf": "5m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\futures_um\\ETHUSDT\\5m\\ETHUSDT_5m_consolidated.parquet",
+      "rows": 734905,
+      "sha256": "07cfc817b71a8fe6b75091c256554b32f8e4e968c8d592c0e3f15f157f5eb2d2",
+      "governance_status": "PASS",
+      "start_utc": "2020-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-26 18:00:00+00:00",
+      "source": "governed futures_um 5m consolidated (Binance USDT-M)"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "BTC-USDT-SWAP",
+      "tf": "5m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v5\\okx\\BTC-USDT-SWAP\\5m\\BTC-USDT-SWAP_5m.parquet",
+      "rows": 104544,
+      "sha256": "53296edc31a8e2b82abbae07523e202421191b5632ca95eb3daaf6f5f794a280",
+      "governance_status": "PASS",
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:55:00+00:00",
+      "source": "governed smc_matrix_v5 5m (OKX)"
+    },
+    {
+      "exchange": "okx",
+      "symbol": "ETH-USDT-SWAP",
+      "tf": "5m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v5\\okx\\ETH-USDT-SWAP\\5m\\ETH-USDT-SWAP_5m.parquet",
+      "rows": 104544,
+      "sha256": "6ab7b14bde4986eada5bfa36237863a306d19d67b25abb1e839b31b31104cf52",
+      "governance_status": "PASS",
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:55:00+00:00",
+      "source": "governed smc_matrix_v5 5m (OKX)"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT",
+      "tf": "5m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v5\\bybit\\BTCUSDT\\5m\\BTCUSDT_5m.parquet",
+      "rows": 104544,
+      "sha256": "c1a21c9ffc9135588b924dbc9c707da5b790d6ade72ec0d8e9008be891962137",
+      "governance_status": "PASS",
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:55:00+00:00",
+      "source": "governed smc_matrix_v5 5m (Bybit)"
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT",
+      "tf": "5m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_matrix_v5\\bybit\\ETHUSDT\\5m\\ETHUSDT_5m.parquet",
+      "rows": 104544,
+      "sha256": "824772cb47730d826a582ba956327902fc05b9342c48252e677c8e659e8cf1cf",
+      "governance_status": "PASS",
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:55:00+00:00",
+      "source": "governed smc_matrix_v5 5m (Bybit)"
+    }
+  ],
+  "slices_by_exchange": {
+    "binance_um": [
+      {
+        "name": "2020-01-16_2020-02-01",
+        "start": "2020-01-16 00:00:00+00:00",
+        "end_exclusive": "2020-02-01 00:00:00+00:00",
+        "start_ms": 1579132800000,
+        "end_ms": 1580515200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-02-01_2020-02-16",
+        "start": "2020-02-01 00:00:00+00:00",
+        "end_exclusive": "2020-02-16 00:00:00+00:00",
+        "start_ms": 1580515200000,
+        "end_ms": 1581811200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-02-16_2020-03-01",
+        "start": "2020-02-16 00:00:00+00:00",
+        "end_exclusive": "2020-03-01 00:00:00+00:00",
+        "start_ms": 1581811200000,
+        "end_ms": 1583020800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-03-01_2020-03-16",
+        "start": "2020-03-01 00:00:00+00:00",
+        "end_exclusive": "2020-03-16 00:00:00+00:00",
+        "start_ms": 1583020800000,
+        "end_ms": 1584316800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-03-16_2020-04-01",
+        "start": "2020-03-16 00:00:00+00:00",
+        "end_exclusive": "2020-04-01 00:00:00+00:00",
+        "start_ms": 1584316800000,
+        "end_ms": 1585699200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-04-01_2020-04-16",
+        "start": "2020-04-01 00:00:00+00:00",
+        "end_exclusive": "2020-04-16 00:00:00+00:00",
+        "start_ms": 1585699200000,
+        "end_ms": 1586995200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-04-16_2020-05-01",
+        "start": "2020-04-16 00:00:00+00:00",
+        "end_exclusive": "2020-05-01 00:00:00+00:00",
+        "start_ms": 1586995200000,
+        "end_ms": 1588291200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-05-01_2020-05-16",
+        "start": "2020-05-01 00:00:00+00:00",
+        "end_exclusive": "2020-05-16 00:00:00+00:00",
+        "start_ms": 1588291200000,
+        "end_ms": 1589587200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-05-16_2020-06-01",
+        "start": "2020-05-16 00:00:00+00:00",
+        "end_exclusive": "2020-06-01 00:00:00+00:00",
+        "start_ms": 1589587200000,
+        "end_ms": 1590969600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-06-01_2020-06-16",
+        "start": "2020-06-01 00:00:00+00:00",
+        "end_exclusive": "2020-06-16 00:00:00+00:00",
+        "start_ms": 1590969600000,
+        "end_ms": 1592265600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-06-16_2020-07-01",
+        "start": "2020-06-16 00:00:00+00:00",
+        "end_exclusive": "2020-07-01 00:00:00+00:00",
+        "start_ms": 1592265600000,
+        "end_ms": 1593561600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-07-01_2020-07-16",
+        "start": "2020-07-01 00:00:00+00:00",
+        "end_exclusive": "2020-07-16 00:00:00+00:00",
+        "start_ms": 1593561600000,
+        "end_ms": 1594857600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-07-16_2020-08-01",
+        "start": "2020-07-16 00:00:00+00:00",
+        "end_exclusive": "2020-08-01 00:00:00+00:00",
+        "start_ms": 1594857600000,
+        "end_ms": 1596240000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-08-01_2020-08-16",
+        "start": "2020-08-01 00:00:00+00:00",
+        "end_exclusive": "2020-08-16 00:00:00+00:00",
+        "start_ms": 1596240000000,
+        "end_ms": 1597536000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-08-16_2020-09-01",
+        "start": "2020-08-16 00:00:00+00:00",
+        "end_exclusive": "2020-09-01 00:00:00+00:00",
+        "start_ms": 1597536000000,
+        "end_ms": 1598918400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-09-01_2020-09-16",
+        "start": "2020-09-01 00:00:00+00:00",
+        "end_exclusive": "2020-09-16 00:00:00+00:00",
+        "start_ms": 1598918400000,
+        "end_ms": 1600214400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-09-16_2020-10-01",
+        "start": "2020-09-16 00:00:00+00:00",
+        "end_exclusive": "2020-10-01 00:00:00+00:00",
+        "start_ms": 1600214400000,
+        "end_ms": 1601510400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-10-01_2020-10-16",
+        "start": "2020-10-01 00:00:00+00:00",
+        "end_exclusive": "2020-10-16 00:00:00+00:00",
+        "start_ms": 1601510400000,
+        "end_ms": 1602806400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-10-16_2020-11-01",
+        "start": "2020-10-16 00:00:00+00:00",
+        "end_exclusive": "2020-11-01 00:00:00+00:00",
+        "start_ms": 1602806400000,
+        "end_ms": 1604188800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-11-01_2020-11-16",
+        "start": "2020-11-01 00:00:00+00:00",
+        "end_exclusive": "2020-11-16 00:00:00+00:00",
+        "start_ms": 1604188800000,
+        "end_ms": 1605484800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-11-16_2020-12-01",
+        "start": "2020-11-16 00:00:00+00:00",
+        "end_exclusive": "2020-12-01 00:00:00+00:00",
+        "start_ms": 1605484800000,
+        "end_ms": 1606780800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-12-01_2020-12-16",
+        "start": "2020-12-01 00:00:00+00:00",
+        "end_exclusive": "2020-12-16 00:00:00+00:00",
+        "start_ms": 1606780800000,
+        "end_ms": 1608076800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2020-12-16_2021-01-01",
+        "start": "2020-12-16 00:00:00+00:00",
+        "end_exclusive": "2021-01-01 00:00:00+00:00",
+        "start_ms": 1608076800000,
+        "end_ms": 1609459200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-01-01_2021-01-16",
+        "start": "2021-01-01 00:00:00+00:00",
+        "end_exclusive": "2021-01-16 00:00:00+00:00",
+        "start_ms": 1609459200000,
+        "end_ms": 1610755200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-01-16_2021-02-01",
+        "start": "2021-01-16 00:00:00+00:00",
+        "end_exclusive": "2021-02-01 00:00:00+00:00",
+        "start_ms": 1610755200000,
+        "end_ms": 1612137600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-02-01_2021-02-16",
+        "start": "2021-02-01 00:00:00+00:00",
+        "end_exclusive": "2021-02-16 00:00:00+00:00",
+        "start_ms": 1612137600000,
+        "end_ms": 1613433600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-02-16_2021-03-01",
+        "start": "2021-02-16 00:00:00+00:00",
+        "end_exclusive": "2021-03-01 00:00:00+00:00",
+        "start_ms": 1613433600000,
+        "end_ms": 1614556800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-03-01_2021-03-16",
+        "start": "2021-03-01 00:00:00+00:00",
+        "end_exclusive": "2021-03-16 00:00:00+00:00",
+        "start_ms": 1614556800000,
+        "end_ms": 1615852800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-03-16_2021-04-01",
+        "start": "2021-03-16 00:00:00+00:00",
+        "end_exclusive": "2021-04-01 00:00:00+00:00",
+        "start_ms": 1615852800000,
+        "end_ms": 1617235200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-04-01_2021-04-16",
+        "start": "2021-04-01 00:00:00+00:00",
+        "end_exclusive": "2021-04-16 00:00:00+00:00",
+        "start_ms": 1617235200000,
+        "end_ms": 1618531200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-04-16_2021-05-01",
+        "start": "2021-04-16 00:00:00+00:00",
+        "end_exclusive": "2021-05-01 00:00:00+00:00",
+        "start_ms": 1618531200000,
+        "end_ms": 1619827200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-05-01_2021-05-16",
+        "start": "2021-05-01 00:00:00+00:00",
+        "end_exclusive": "2021-05-16 00:00:00+00:00",
+        "start_ms": 1619827200000,
+        "end_ms": 1621123200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-05-16_2021-06-01",
+        "start": "2021-05-16 00:00:00+00:00",
+        "end_exclusive": "2021-06-01 00:00:00+00:00",
+        "start_ms": 1621123200000,
+        "end_ms": 1622505600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-06-01_2021-06-16",
+        "start": "2021-06-01 00:00:00+00:00",
+        "end_exclusive": "2021-06-16 00:00:00+00:00",
+        "start_ms": 1622505600000,
+        "end_ms": 1623801600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-06-16_2021-07-01",
+        "start": "2021-06-16 00:00:00+00:00",
+        "end_exclusive": "2021-07-01 00:00:00+00:00",
+        "start_ms": 1623801600000,
+        "end_ms": 1625097600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-07-01_2021-07-16",
+        "start": "2021-07-01 00:00:00+00:00",
+        "end_exclusive": "2021-07-16 00:00:00+00:00",
+        "start_ms": 1625097600000,
+        "end_ms": 1626393600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-07-16_2021-08-01",
+        "start": "2021-07-16 00:00:00+00:00",
+        "end_exclusive": "2021-08-01 00:00:00+00:00",
+        "start_ms": 1626393600000,
+        "end_ms": 1627776000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-08-01_2021-08-16",
+        "start": "2021-08-01 00:00:00+00:00",
+        "end_exclusive": "2021-08-16 00:00:00+00:00",
+        "start_ms": 1627776000000,
+        "end_ms": 1629072000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-08-16_2021-09-01",
+        "start": "2021-08-16 00:00:00+00:00",
+        "end_exclusive": "2021-09-01 00:00:00+00:00",
+        "start_ms": 1629072000000,
+        "end_ms": 1630454400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-09-01_2021-09-16",
+        "start": "2021-09-01 00:00:00+00:00",
+        "end_exclusive": "2021-09-16 00:00:00+00:00",
+        "start_ms": 1630454400000,
+        "end_ms": 1631750400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-09-16_2021-10-01",
+        "start": "2021-09-16 00:00:00+00:00",
+        "end_exclusive": "2021-10-01 00:00:00+00:00",
+        "start_ms": 1631750400000,
+        "end_ms": 1633046400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-10-01_2021-10-16",
+        "start": "2021-10-01 00:00:00+00:00",
+        "end_exclusive": "2021-10-16 00:00:00+00:00",
+        "start_ms": 1633046400000,
+        "end_ms": 1634342400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-10-16_2021-11-01",
+        "start": "2021-10-16 00:00:00+00:00",
+        "end_exclusive": "2021-11-01 00:00:00+00:00",
+        "start_ms": 1634342400000,
+        "end_ms": 1635724800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-11-01_2021-11-16",
+        "start": "2021-11-01 00:00:00+00:00",
+        "end_exclusive": "2021-11-16 00:00:00+00:00",
+        "start_ms": 1635724800000,
+        "end_ms": 1637020800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-11-16_2021-12-01",
+        "start": "2021-11-16 00:00:00+00:00",
+        "end_exclusive": "2021-12-01 00:00:00+00:00",
+        "start_ms": 1637020800000,
+        "end_ms": 1638316800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-12-01_2021-12-16",
+        "start": "2021-12-01 00:00:00+00:00",
+        "end_exclusive": "2021-12-16 00:00:00+00:00",
+        "start_ms": 1638316800000,
+        "end_ms": 1639612800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2021-12-16_2022-01-01",
+        "start": "2021-12-16 00:00:00+00:00",
+        "end_exclusive": "2022-01-01 00:00:00+00:00",
+        "start_ms": 1639612800000,
+        "end_ms": 1640995200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-01-01_2022-01-16",
+        "start": "2022-01-01 00:00:00+00:00",
+        "end_exclusive": "2022-01-16 00:00:00+00:00",
+        "start_ms": 1640995200000,
+        "end_ms": 1642291200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-01-16_2022-02-01",
+        "start": "2022-01-16 00:00:00+00:00",
+        "end_exclusive": "2022-02-01 00:00:00+00:00",
+        "start_ms": 1642291200000,
+        "end_ms": 1643673600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-02-01_2022-02-16",
+        "start": "2022-02-01 00:00:00+00:00",
+        "end_exclusive": "2022-02-16 00:00:00+00:00",
+        "start_ms": 1643673600000,
+        "end_ms": 1644969600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-02-16_2022-03-01",
+        "start": "2022-02-16 00:00:00+00:00",
+        "end_exclusive": "2022-03-01 00:00:00+00:00",
+        "start_ms": 1644969600000,
+        "end_ms": 1646092800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-03-01_2022-03-16",
+        "start": "2022-03-01 00:00:00+00:00",
+        "end_exclusive": "2022-03-16 00:00:00+00:00",
+        "start_ms": 1646092800000,
+        "end_ms": 1647388800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-03-16_2022-04-01",
+        "start": "2022-03-16 00:00:00+00:00",
+        "end_exclusive": "2022-04-01 00:00:00+00:00",
+        "start_ms": 1647388800000,
+        "end_ms": 1648771200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-04-01_2022-04-16",
+        "start": "2022-04-01 00:00:00+00:00",
+        "end_exclusive": "2022-04-16 00:00:00+00:00",
+        "start_ms": 1648771200000,
+        "end_ms": 1650067200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-04-16_2022-05-01",
+        "start": "2022-04-16 00:00:00+00:00",
+        "end_exclusive": "2022-05-01 00:00:00+00:00",
+        "start_ms": 1650067200000,
+        "end_ms": 1651363200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-05-01_2022-05-16",
+        "start": "2022-05-01 00:00:00+00:00",
+        "end_exclusive": "2022-05-16 00:00:00+00:00",
+        "start_ms": 1651363200000,
+        "end_ms": 1652659200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-05-16_2022-06-01",
+        "start": "2022-05-16 00:00:00+00:00",
+        "end_exclusive": "2022-06-01 00:00:00+00:00",
+        "start_ms": 1652659200000,
+        "end_ms": 1654041600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-06-01_2022-06-16",
+        "start": "2022-06-01 00:00:00+00:00",
+        "end_exclusive": "2022-06-16 00:00:00+00:00",
+        "start_ms": 1654041600000,
+        "end_ms": 1655337600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-06-16_2022-07-01",
+        "start": "2022-06-16 00:00:00+00:00",
+        "end_exclusive": "2022-07-01 00:00:00+00:00",
+        "start_ms": 1655337600000,
+        "end_ms": 1656633600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-07-01_2022-07-16",
+        "start": "2022-07-01 00:00:00+00:00",
+        "end_exclusive": "2022-07-16 00:00:00+00:00",
+        "start_ms": 1656633600000,
+        "end_ms": 1657929600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-07-16_2022-08-01",
+        "start": "2022-07-16 00:00:00+00:00",
+        "end_exclusive": "2022-08-01 00:00:00+00:00",
+        "start_ms": 1657929600000,
+        "end_ms": 1659312000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-08-01_2022-08-16",
+        "start": "2022-08-01 00:00:00+00:00",
+        "end_exclusive": "2022-08-16 00:00:00+00:00",
+        "start_ms": 1659312000000,
+        "end_ms": 1660608000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-08-16_2022-09-01",
+        "start": "2022-08-16 00:00:00+00:00",
+        "end_exclusive": "2022-09-01 00:00:00+00:00",
+        "start_ms": 1660608000000,
+        "end_ms": 1661990400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-09-01_2022-09-16",
+        "start": "2022-09-01 00:00:00+00:00",
+        "end_exclusive": "2022-09-16 00:00:00+00:00",
+        "start_ms": 1661990400000,
+        "end_ms": 1663286400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-09-16_2022-10-01",
+        "start": "2022-09-16 00:00:00+00:00",
+        "end_exclusive": "2022-10-01 00:00:00+00:00",
+        "start_ms": 1663286400000,
+        "end_ms": 1664582400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-10-01_2022-10-16",
+        "start": "2022-10-01 00:00:00+00:00",
+        "end_exclusive": "2022-10-16 00:00:00+00:00",
+        "start_ms": 1664582400000,
+        "end_ms": 1665878400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-10-16_2022-11-01",
+        "start": "2022-10-16 00:00:00+00:00",
+        "end_exclusive": "2022-11-01 00:00:00+00:00",
+        "start_ms": 1665878400000,
+        "end_ms": 1667260800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-11-01_2022-11-16",
+        "start": "2022-11-01 00:00:00+00:00",
+        "end_exclusive": "2022-11-16 00:00:00+00:00",
+        "start_ms": 1667260800000,
+        "end_ms": 1668556800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-11-16_2022-12-01",
+        "start": "2022-11-16 00:00:00+00:00",
+        "end_exclusive": "2022-12-01 00:00:00+00:00",
+        "start_ms": 1668556800000,
+        "end_ms": 1669852800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-12-01_2022-12-16",
+        "start": "2022-12-01 00:00:00+00:00",
+        "end_exclusive": "2022-12-16 00:00:00+00:00",
+        "start_ms": 1669852800000,
+        "end_ms": 1671148800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2022-12-16_2023-01-01",
+        "start": "2022-12-16 00:00:00+00:00",
+        "end_exclusive": "2023-01-01 00:00:00+00:00",
+        "start_ms": 1671148800000,
+        "end_ms": 1672531200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-01-01_2023-01-16",
+        "start": "2023-01-01 00:00:00+00:00",
+        "end_exclusive": "2023-01-16 00:00:00+00:00",
+        "start_ms": 1672531200000,
+        "end_ms": 1673827200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-01-16_2023-02-01",
+        "start": "2023-01-16 00:00:00+00:00",
+        "end_exclusive": "2023-02-01 00:00:00+00:00",
+        "start_ms": 1673827200000,
+        "end_ms": 1675209600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-02-01_2023-02-16",
+        "start": "2023-02-01 00:00:00+00:00",
+        "end_exclusive": "2023-02-16 00:00:00+00:00",
+        "start_ms": 1675209600000,
+        "end_ms": 1676505600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-02-16_2023-03-01",
+        "start": "2023-02-16 00:00:00+00:00",
+        "end_exclusive": "2023-03-01 00:00:00+00:00",
+        "start_ms": 1676505600000,
+        "end_ms": 1677628800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-03-01_2023-03-16",
+        "start": "2023-03-01 00:00:00+00:00",
+        "end_exclusive": "2023-03-16 00:00:00+00:00",
+        "start_ms": 1677628800000,
+        "end_ms": 1678924800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-03-16_2023-04-01",
+        "start": "2023-03-16 00:00:00+00:00",
+        "end_exclusive": "2023-04-01 00:00:00+00:00",
+        "start_ms": 1678924800000,
+        "end_ms": 1680307200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-04-01_2023-04-16",
+        "start": "2023-04-01 00:00:00+00:00",
+        "end_exclusive": "2023-04-16 00:00:00+00:00",
+        "start_ms": 1680307200000,
+        "end_ms": 1681603200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-04-16_2023-05-01",
+        "start": "2023-04-16 00:00:00+00:00",
+        "end_exclusive": "2023-05-01 00:00:00+00:00",
+        "start_ms": 1681603200000,
+        "end_ms": 1682899200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-05-01_2023-05-16",
+        "start": "2023-05-01 00:00:00+00:00",
+        "end_exclusive": "2023-05-16 00:00:00+00:00",
+        "start_ms": 1682899200000,
+        "end_ms": 1684195200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-05-16_2023-06-01",
+        "start": "2023-05-16 00:00:00+00:00",
+        "end_exclusive": "2023-06-01 00:00:00+00:00",
+        "start_ms": 1684195200000,
+        "end_ms": 1685577600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-06-01_2023-06-16",
+        "start": "2023-06-01 00:00:00+00:00",
+        "end_exclusive": "2023-06-16 00:00:00+00:00",
+        "start_ms": 1685577600000,
+        "end_ms": 1686873600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-06-16_2023-07-01",
+        "start": "2023-06-16 00:00:00+00:00",
+        "end_exclusive": "2023-07-01 00:00:00+00:00",
+        "start_ms": 1686873600000,
+        "end_ms": 1688169600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-07-01_2023-07-16",
+        "start": "2023-07-01 00:00:00+00:00",
+        "end_exclusive": "2023-07-16 00:00:00+00:00",
+        "start_ms": 1688169600000,
+        "end_ms": 1689465600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-07-16_2023-08-01",
+        "start": "2023-07-16 00:00:00+00:00",
+        "end_exclusive": "2023-08-01 00:00:00+00:00",
+        "start_ms": 1689465600000,
+        "end_ms": 1690848000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-08-01_2023-08-16",
+        "start": "2023-08-01 00:00:00+00:00",
+        "end_exclusive": "2023-08-16 00:00:00+00:00",
+        "start_ms": 1690848000000,
+        "end_ms": 1692144000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-08-16_2023-09-01",
+        "start": "2023-08-16 00:00:00+00:00",
+        "end_exclusive": "2023-09-01 00:00:00+00:00",
+        "start_ms": 1692144000000,
+        "end_ms": 1693526400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-09-01_2023-09-16",
+        "start": "2023-09-01 00:00:00+00:00",
+        "end_exclusive": "2023-09-16 00:00:00+00:00",
+        "start_ms": 1693526400000,
+        "end_ms": 1694822400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-09-16_2023-10-01",
+        "start": "2023-09-16 00:00:00+00:00",
+        "end_exclusive": "2023-10-01 00:00:00+00:00",
+        "start_ms": 1694822400000,
+        "end_ms": 1696118400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-10-01_2023-10-16",
+        "start": "2023-10-01 00:00:00+00:00",
+        "end_exclusive": "2023-10-16 00:00:00+00:00",
+        "start_ms": 1696118400000,
+        "end_ms": 1697414400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-10-16_2023-11-01",
+        "start": "2023-10-16 00:00:00+00:00",
+        "end_exclusive": "2023-11-01 00:00:00+00:00",
+        "start_ms": 1697414400000,
+        "end_ms": 1698796800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-11-01_2023-11-16",
+        "start": "2023-11-01 00:00:00+00:00",
+        "end_exclusive": "2023-11-16 00:00:00+00:00",
+        "start_ms": 1698796800000,
+        "end_ms": 1700092800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-11-16_2023-12-01",
+        "start": "2023-11-16 00:00:00+00:00",
+        "end_exclusive": "2023-12-01 00:00:00+00:00",
+        "start_ms": 1700092800000,
+        "end_ms": 1701388800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-12-01_2023-12-16",
+        "start": "2023-12-01 00:00:00+00:00",
+        "end_exclusive": "2023-12-16 00:00:00+00:00",
+        "start_ms": 1701388800000,
+        "end_ms": 1702684800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2023-12-16_2024-01-01",
+        "start": "2023-12-16 00:00:00+00:00",
+        "end_exclusive": "2024-01-01 00:00:00+00:00",
+        "start_ms": 1702684800000,
+        "end_ms": 1704067200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-01-01_2024-01-16",
+        "start": "2024-01-01 00:00:00+00:00",
+        "end_exclusive": "2024-01-16 00:00:00+00:00",
+        "start_ms": 1704067200000,
+        "end_ms": 1705363200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-01-16_2024-02-01",
+        "start": "2024-01-16 00:00:00+00:00",
+        "end_exclusive": "2024-02-01 00:00:00+00:00",
+        "start_ms": 1705363200000,
+        "end_ms": 1706745600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-02-01_2024-02-16",
+        "start": "2024-02-01 00:00:00+00:00",
+        "end_exclusive": "2024-02-16 00:00:00+00:00",
+        "start_ms": 1706745600000,
+        "end_ms": 1708041600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-02-16_2024-03-01",
+        "start": "2024-02-16 00:00:00+00:00",
+        "end_exclusive": "2024-03-01 00:00:00+00:00",
+        "start_ms": 1708041600000,
+        "end_ms": 1709251200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-03-01_2024-03-16",
+        "start": "2024-03-01 00:00:00+00:00",
+        "end_exclusive": "2024-03-16 00:00:00+00:00",
+        "start_ms": 1709251200000,
+        "end_ms": 1710547200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-03-16_2024-04-01",
+        "start": "2024-03-16 00:00:00+00:00",
+        "end_exclusive": "2024-04-01 00:00:00+00:00",
+        "start_ms": 1710547200000,
+        "end_ms": 1711929600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-04-01_2024-04-16",
+        "start": "2024-04-01 00:00:00+00:00",
+        "end_exclusive": "2024-04-16 00:00:00+00:00",
+        "start_ms": 1711929600000,
+        "end_ms": 1713225600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-04-16_2024-05-01",
+        "start": "2024-04-16 00:00:00+00:00",
+        "end_exclusive": "2024-05-01 00:00:00+00:00",
+        "start_ms": 1713225600000,
+        "end_ms": 1714521600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-05-01_2024-05-16",
+        "start": "2024-05-01 00:00:00+00:00",
+        "end_exclusive": "2024-05-16 00:00:00+00:00",
+        "start_ms": 1714521600000,
+        "end_ms": 1715817600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-05-16_2024-06-01",
+        "start": "2024-05-16 00:00:00+00:00",
+        "end_exclusive": "2024-06-01 00:00:00+00:00",
+        "start_ms": 1715817600000,
+        "end_ms": 1717200000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-06-01_2024-06-16",
+        "start": "2024-06-01 00:00:00+00:00",
+        "end_exclusive": "2024-06-16 00:00:00+00:00",
+        "start_ms": 1717200000000,
+        "end_ms": 1718496000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-06-16_2024-07-01",
+        "start": "2024-06-16 00:00:00+00:00",
+        "end_exclusive": "2024-07-01 00:00:00+00:00",
+        "start_ms": 1718496000000,
+        "end_ms": 1719792000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-07-01_2024-07-16",
+        "start": "2024-07-01 00:00:00+00:00",
+        "end_exclusive": "2024-07-16 00:00:00+00:00",
+        "start_ms": 1719792000000,
+        "end_ms": 1721088000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-07-16_2024-08-01",
+        "start": "2024-07-16 00:00:00+00:00",
+        "end_exclusive": "2024-08-01 00:00:00+00:00",
+        "start_ms": 1721088000000,
+        "end_ms": 1722470400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-08-01_2024-08-16",
+        "start": "2024-08-01 00:00:00+00:00",
+        "end_exclusive": "2024-08-16 00:00:00+00:00",
+        "start_ms": 1722470400000,
+        "end_ms": 1723766400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-08-16_2024-09-01",
+        "start": "2024-08-16 00:00:00+00:00",
+        "end_exclusive": "2024-09-01 00:00:00+00:00",
+        "start_ms": 1723766400000,
+        "end_ms": 1725148800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-09-01_2024-09-16",
+        "start": "2024-09-01 00:00:00+00:00",
+        "end_exclusive": "2024-09-16 00:00:00+00:00",
+        "start_ms": 1725148800000,
+        "end_ms": 1726444800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-09-16_2024-10-01",
+        "start": "2024-09-16 00:00:00+00:00",
+        "end_exclusive": "2024-10-01 00:00:00+00:00",
+        "start_ms": 1726444800000,
+        "end_ms": 1727740800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-10-01_2024-10-16",
+        "start": "2024-10-01 00:00:00+00:00",
+        "end_exclusive": "2024-10-16 00:00:00+00:00",
+        "start_ms": 1727740800000,
+        "end_ms": 1729036800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-10-16_2024-11-01",
+        "start": "2024-10-16 00:00:00+00:00",
+        "end_exclusive": "2024-11-01 00:00:00+00:00",
+        "start_ms": 1729036800000,
+        "end_ms": 1730419200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-11-01_2024-11-16",
+        "start": "2024-11-01 00:00:00+00:00",
+        "end_exclusive": "2024-11-16 00:00:00+00:00",
+        "start_ms": 1730419200000,
+        "end_ms": 1731715200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-11-16_2024-12-01",
+        "start": "2024-11-16 00:00:00+00:00",
+        "end_exclusive": "2024-12-01 00:00:00+00:00",
+        "start_ms": 1731715200000,
+        "end_ms": 1733011200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-12-01_2024-12-16",
+        "start": "2024-12-01 00:00:00+00:00",
+        "end_exclusive": "2024-12-16 00:00:00+00:00",
+        "start_ms": 1733011200000,
+        "end_ms": 1734307200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2024-12-16_2025-01-01",
+        "start": "2024-12-16 00:00:00+00:00",
+        "end_exclusive": "2025-01-01 00:00:00+00:00",
+        "start_ms": 1734307200000,
+        "end_ms": 1735689600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-01-01_2025-01-16",
+        "start": "2025-01-01 00:00:00+00:00",
+        "end_exclusive": "2025-01-16 00:00:00+00:00",
+        "start_ms": 1735689600000,
+        "end_ms": 1736985600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-01-16_2025-02-01",
+        "start": "2025-01-16 00:00:00+00:00",
+        "end_exclusive": "2025-02-01 00:00:00+00:00",
+        "start_ms": 1736985600000,
+        "end_ms": 1738368000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-02-01_2025-02-16",
+        "start": "2025-02-01 00:00:00+00:00",
+        "end_exclusive": "2025-02-16 00:00:00+00:00",
+        "start_ms": 1738368000000,
+        "end_ms": 1739664000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-02-16_2025-03-01",
+        "start": "2025-02-16 00:00:00+00:00",
+        "end_exclusive": "2025-03-01 00:00:00+00:00",
+        "start_ms": 1739664000000,
+        "end_ms": 1740787200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-03-01_2025-03-16",
+        "start": "2025-03-01 00:00:00+00:00",
+        "end_exclusive": "2025-03-16 00:00:00+00:00",
+        "start_ms": 1740787200000,
+        "end_ms": 1742083200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-03-16_2025-04-01",
+        "start": "2025-03-16 00:00:00+00:00",
+        "end_exclusive": "2025-04-01 00:00:00+00:00",
+        "start_ms": 1742083200000,
+        "end_ms": 1743465600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-04-01_2025-04-16",
+        "start": "2025-04-01 00:00:00+00:00",
+        "end_exclusive": "2025-04-16 00:00:00+00:00",
+        "start_ms": 1743465600000,
+        "end_ms": 1744761600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-04-16_2025-05-01",
+        "start": "2025-04-16 00:00:00+00:00",
+        "end_exclusive": "2025-05-01 00:00:00+00:00",
+        "start_ms": 1744761600000,
+        "end_ms": 1746057600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-05-01_2025-05-16",
+        "start": "2025-05-01 00:00:00+00:00",
+        "end_exclusive": "2025-05-16 00:00:00+00:00",
+        "start_ms": 1746057600000,
+        "end_ms": 1747353600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-05-16_2025-06-01",
+        "start": "2025-05-16 00:00:00+00:00",
+        "end_exclusive": "2025-06-01 00:00:00+00:00",
+        "start_ms": 1747353600000,
+        "end_ms": 1748736000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-06-01_2025-06-16",
+        "start": "2025-06-01 00:00:00+00:00",
+        "end_exclusive": "2025-06-16 00:00:00+00:00",
+        "start_ms": 1748736000000,
+        "end_ms": 1750032000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-06-16_2025-07-01",
+        "start": "2025-06-16 00:00:00+00:00",
+        "end_exclusive": "2025-07-01 00:00:00+00:00",
+        "start_ms": 1750032000000,
+        "end_ms": 1751328000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-07-01_2025-07-16",
+        "start": "2025-07-01 00:00:00+00:00",
+        "end_exclusive": "2025-07-16 00:00:00+00:00",
+        "start_ms": 1751328000000,
+        "end_ms": 1752624000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-07-16_2025-08-01",
+        "start": "2025-07-16 00:00:00+00:00",
+        "end_exclusive": "2025-08-01 00:00:00+00:00",
+        "start_ms": 1752624000000,
+        "end_ms": 1754006400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-08-01_2025-08-16",
+        "start": "2025-08-01 00:00:00+00:00",
+        "end_exclusive": "2025-08-16 00:00:00+00:00",
+        "start_ms": 1754006400000,
+        "end_ms": 1755302400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-08-16_2025-09-01",
+        "start": "2025-08-16 00:00:00+00:00",
+        "end_exclusive": "2025-09-01 00:00:00+00:00",
+        "start_ms": 1755302400000,
+        "end_ms": 1756684800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-09-01_2025-09-16",
+        "start": "2025-09-01 00:00:00+00:00",
+        "end_exclusive": "2025-09-16 00:00:00+00:00",
+        "start_ms": 1756684800000,
+        "end_ms": 1757980800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-09-16_2025-10-01",
+        "start": "2025-09-16 00:00:00+00:00",
+        "end_exclusive": "2025-10-01 00:00:00+00:00",
+        "start_ms": 1757980800000,
+        "end_ms": 1759276800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-10-01_2025-10-16",
+        "start": "2025-10-01 00:00:00+00:00",
+        "end_exclusive": "2025-10-16 00:00:00+00:00",
+        "start_ms": 1759276800000,
+        "end_ms": 1760572800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-10-16_2025-11-01",
+        "start": "2025-10-16 00:00:00+00:00",
+        "end_exclusive": "2025-11-01 00:00:00+00:00",
+        "start_ms": 1760572800000,
+        "end_ms": 1761955200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-11-01_2025-11-16",
+        "start": "2025-11-01 00:00:00+00:00",
+        "end_exclusive": "2025-11-16 00:00:00+00:00",
+        "start_ms": 1761955200000,
+        "end_ms": 1763251200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-11-16_2025-12-01",
+        "start": "2025-11-16 00:00:00+00:00",
+        "end_exclusive": "2025-12-01 00:00:00+00:00",
+        "start_ms": 1763251200000,
+        "end_ms": 1764547200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-12-01_2025-12-16",
+        "start": "2025-12-01 00:00:00+00:00",
+        "end_exclusive": "2025-12-16 00:00:00+00:00",
+        "start_ms": 1764547200000,
+        "end_ms": 1765843200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2025-12-16_2026-01-01",
+        "start": "2025-12-16 00:00:00+00:00",
+        "end_exclusive": "2026-01-01 00:00:00+00:00",
+        "start_ms": 1765843200000,
+        "end_ms": 1767225600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-01-01_2026-01-16",
+        "start": "2026-01-01 00:00:00+00:00",
+        "end_exclusive": "2026-01-16 00:00:00+00:00",
+        "start_ms": 1767225600000,
+        "end_ms": 1768521600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-01-16_2026-02-01",
+        "start": "2026-01-16 00:00:00+00:00",
+        "end_exclusive": "2026-02-01 00:00:00+00:00",
+        "start_ms": 1768521600000,
+        "end_ms": 1769904000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-02-01_2026-02-16",
+        "start": "2026-02-01 00:00:00+00:00",
+        "end_exclusive": "2026-02-16 00:00:00+00:00",
+        "start_ms": 1769904000000,
+        "end_ms": 1771200000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-02-16_2026-03-01",
+        "start": "2026-02-16 00:00:00+00:00",
+        "end_exclusive": "2026-03-01 00:00:00+00:00",
+        "start_ms": 1771200000000,
+        "end_ms": 1772323200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-03-01_2026-03-16",
+        "start": "2026-03-01 00:00:00+00:00",
+        "end_exclusive": "2026-03-16 00:00:00+00:00",
+        "start_ms": 1772323200000,
+        "end_ms": 1773619200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-03-16_2026-04-01",
+        "start": "2026-03-16 00:00:00+00:00",
+        "end_exclusive": "2026-04-01 00:00:00+00:00",
+        "start_ms": 1773619200000,
+        "end_ms": 1775001600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-04-01_2026-04-16",
+        "start": "2026-04-01 00:00:00+00:00",
+        "end_exclusive": "2026-04-16 00:00:00+00:00",
+        "start_ms": 1775001600000,
+        "end_ms": 1776297600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-04-16_2026-05-01",
+        "start": "2026-04-16 00:00:00+00:00",
+        "end_exclusive": "2026-05-01 00:00:00+00:00",
+        "start_ms": 1776297600000,
+        "end_ms": 1777593600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-05-01_2026-05-16",
+        "start": "2026-05-01 00:00:00+00:00",
+        "end_exclusive": "2026-05-16 00:00:00+00:00",
+        "start_ms": 1777593600000,
+        "end_ms": 1778889600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-05-16_2026-06-01",
+        "start": "2026-05-16 00:00:00+00:00",
+        "end_exclusive": "2026-06-01 00:00:00+00:00",
+        "start_ms": 1778889600000,
+        "end_ms": 1780272000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-06-01_2026-06-16",
+        "start": "2026-06-01 00:00:00+00:00",
+        "end_exclusive": "2026-06-16 00:00:00+00:00",
+        "start_ms": 1780272000000,
+        "end_ms": 1781568000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-06-16_2026-07-01",
+        "start": "2026-06-16 00:00:00+00:00",
+        "end_exclusive": "2026-07-01 00:00:00+00:00",
+        "start_ms": 1781568000000,
+        "end_ms": 1782864000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-07-01_2026-07-16",
+        "start": "2026-07-01 00:00:00+00:00",
+        "end_exclusive": "2026-07-16 00:00:00+00:00",
+        "start_ms": 1782864000000,
+        "end_ms": 1784160000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-07-16_2026-08-01",
+        "start": "2026-07-16 00:00:00+00:00",
+        "end_exclusive": "2026-08-01 00:00:00+00:00",
+        "start_ms": 1784160000000,
+        "end_ms": 1785542400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-08-01_2026-08-16",
+        "start": "2026-08-01 00:00:00+00:00",
+        "end_exclusive": "2026-08-16 00:00:00+00:00",
+        "start_ms": 1785542400000,
+        "end_ms": 1786838400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-08-16_2026-09-01",
+        "start": "2026-08-16 00:00:00+00:00",
+        "end_exclusive": "2026-09-01 00:00:00+00:00",
+        "start_ms": 1786838400000,
+        "end_ms": 1788220800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-09-01_2026-09-16",
+        "start": "2026-09-01 00:00:00+00:00",
+        "end_exclusive": "2026-09-16 00:00:00+00:00",
+        "start_ms": 1788220800000,
+        "end_ms": 1789516800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-09-16_2026-10-01",
+        "start": "2026-09-16 00:00:00+00:00",
+        "end_exclusive": "2026-10-01 00:00:00+00:00",
+        "start_ms": 1789516800000,
+        "end_ms": 1790812800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-10-01_2026-10-16",
+        "start": "2026-10-01 00:00:00+00:00",
+        "end_exclusive": "2026-10-16 00:00:00+00:00",
+        "start_ms": 1790812800000,
+        "end_ms": 1792108800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-10-16_2026-11-01",
+        "start": "2026-10-16 00:00:00+00:00",
+        "end_exclusive": "2026-11-01 00:00:00+00:00",
+        "start_ms": 1792108800000,
+        "end_ms": 1793491200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-11-01_2026-11-16",
+        "start": "2026-11-01 00:00:00+00:00",
+        "end_exclusive": "2026-11-16 00:00:00+00:00",
+        "start_ms": 1793491200000,
+        "end_ms": 1794787200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-11-16_2026-12-01",
+        "start": "2026-11-16 00:00:00+00:00",
+        "end_exclusive": "2026-12-01 00:00:00+00:00",
+        "start_ms": 1794787200000,
+        "end_ms": 1796083200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-12-01_2026-12-16",
+        "start": "2026-12-01 00:00:00+00:00",
+        "end_exclusive": "2026-12-16 00:00:00+00:00",
+        "start_ms": 1796083200000,
+        "end_ms": 1797379200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-12-16_2027-01-01",
+        "start": "2026-12-16 00:00:00+00:00",
+        "end_exclusive": "2027-01-01 00:00:00+00:00",
+        "start_ms": 1797379200000,
+        "end_ms": 1798761600000,
+        "bounds": "(start_ms, end_ms]"
+      }
+    ],
+    "okx": [
+      {
+        "name": "2026-01-16_2026-02-01",
+        "start": "2026-01-16 00:00:00+00:00",
+        "end_exclusive": "2026-02-01 00:00:00+00:00",
+        "start_ms": 1768521600000,
+        "end_ms": 1769904000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-02-01_2026-02-16",
+        "start": "2026-02-01 00:00:00+00:00",
+        "end_exclusive": "2026-02-16 00:00:00+00:00",
+        "start_ms": 1769904000000,
+        "end_ms": 1771200000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-02-16_2026-03-01",
+        "start": "2026-02-16 00:00:00+00:00",
+        "end_exclusive": "2026-03-01 00:00:00+00:00",
+        "start_ms": 1771200000000,
+        "end_ms": 1772323200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-03-01_2026-03-16",
+        "start": "2026-03-01 00:00:00+00:00",
+        "end_exclusive": "2026-03-16 00:00:00+00:00",
+        "start_ms": 1772323200000,
+        "end_ms": 1773619200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-03-16_2026-04-01",
+        "start": "2026-03-16 00:00:00+00:00",
+        "end_exclusive": "2026-04-01 00:00:00+00:00",
+        "start_ms": 1773619200000,
+        "end_ms": 1775001600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-04-01_2026-04-16",
+        "start": "2026-04-01 00:00:00+00:00",
+        "end_exclusive": "2026-04-16 00:00:00+00:00",
+        "start_ms": 1775001600000,
+        "end_ms": 1776297600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-04-16_2026-05-01",
+        "start": "2026-04-16 00:00:00+00:00",
+        "end_exclusive": "2026-05-01 00:00:00+00:00",
+        "start_ms": 1776297600000,
+        "end_ms": 1777593600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-05-01_2026-05-16",
+        "start": "2026-05-01 00:00:00+00:00",
+        "end_exclusive": "2026-05-16 00:00:00+00:00",
+        "start_ms": 1777593600000,
+        "end_ms": 1778889600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-05-16_2026-06-01",
+        "start": "2026-05-16 00:00:00+00:00",
+        "end_exclusive": "2026-06-01 00:00:00+00:00",
+        "start_ms": 1778889600000,
+        "end_ms": 1780272000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-06-01_2026-06-16",
+        "start": "2026-06-01 00:00:00+00:00",
+        "end_exclusive": "2026-06-16 00:00:00+00:00",
+        "start_ms": 1780272000000,
+        "end_ms": 1781568000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-06-16_2026-07-01",
+        "start": "2026-06-16 00:00:00+00:00",
+        "end_exclusive": "2026-07-01 00:00:00+00:00",
+        "start_ms": 1781568000000,
+        "end_ms": 1782864000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-07-01_2026-07-16",
+        "start": "2026-07-01 00:00:00+00:00",
+        "end_exclusive": "2026-07-16 00:00:00+00:00",
+        "start_ms": 1782864000000,
+        "end_ms": 1784160000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-07-16_2026-08-01",
+        "start": "2026-07-16 00:00:00+00:00",
+        "end_exclusive": "2026-08-01 00:00:00+00:00",
+        "start_ms": 1784160000000,
+        "end_ms": 1785542400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-08-01_2026-08-16",
+        "start": "2026-08-01 00:00:00+00:00",
+        "end_exclusive": "2026-08-16 00:00:00+00:00",
+        "start_ms": 1785542400000,
+        "end_ms": 1786838400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-08-16_2026-09-01",
+        "start": "2026-08-16 00:00:00+00:00",
+        "end_exclusive": "2026-09-01 00:00:00+00:00",
+        "start_ms": 1786838400000,
+        "end_ms": 1788220800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-09-01_2026-09-16",
+        "start": "2026-09-01 00:00:00+00:00",
+        "end_exclusive": "2026-09-16 00:00:00+00:00",
+        "start_ms": 1788220800000,
+        "end_ms": 1789516800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-09-16_2026-10-01",
+        "start": "2026-09-16 00:00:00+00:00",
+        "end_exclusive": "2026-10-01 00:00:00+00:00",
+        "start_ms": 1789516800000,
+        "end_ms": 1790812800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-10-01_2026-10-16",
+        "start": "2026-10-01 00:00:00+00:00",
+        "end_exclusive": "2026-10-16 00:00:00+00:00",
+        "start_ms": 1790812800000,
+        "end_ms": 1792108800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-10-16_2026-11-01",
+        "start": "2026-10-16 00:00:00+00:00",
+        "end_exclusive": "2026-11-01 00:00:00+00:00",
+        "start_ms": 1792108800000,
+        "end_ms": 1793491200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-11-01_2026-11-16",
+        "start": "2026-11-01 00:00:00+00:00",
+        "end_exclusive": "2026-11-16 00:00:00+00:00",
+        "start_ms": 1793491200000,
+        "end_ms": 1794787200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-11-16_2026-12-01",
+        "start": "2026-11-16 00:00:00+00:00",
+        "end_exclusive": "2026-12-01 00:00:00+00:00",
+        "start_ms": 1794787200000,
+        "end_ms": 1796083200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-12-01_2026-12-16",
+        "start": "2026-12-01 00:00:00+00:00",
+        "end_exclusive": "2026-12-16 00:00:00+00:00",
+        "start_ms": 1796083200000,
+        "end_ms": 1797379200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-12-16_2027-01-01",
+        "start": "2026-12-16 00:00:00+00:00",
+        "end_exclusive": "2027-01-01 00:00:00+00:00",
+        "start_ms": 1797379200000,
+        "end_ms": 1798761600000,
+        "bounds": "(start_ms, end_ms]"
+      }
+    ],
+    "bybit": [
+      {
+        "name": "2026-01-16_2026-02-01",
+        "start": "2026-01-16 00:00:00+00:00",
+        "end_exclusive": "2026-02-01 00:00:00+00:00",
+        "start_ms": 1768521600000,
+        "end_ms": 1769904000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-02-01_2026-02-16",
+        "start": "2026-02-01 00:00:00+00:00",
+        "end_exclusive": "2026-02-16 00:00:00+00:00",
+        "start_ms": 1769904000000,
+        "end_ms": 1771200000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-02-16_2026-03-01",
+        "start": "2026-02-16 00:00:00+00:00",
+        "end_exclusive": "2026-03-01 00:00:00+00:00",
+        "start_ms": 1771200000000,
+        "end_ms": 1772323200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-03-01_2026-03-16",
+        "start": "2026-03-01 00:00:00+00:00",
+        "end_exclusive": "2026-03-16 00:00:00+00:00",
+        "start_ms": 1772323200000,
+        "end_ms": 1773619200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-03-16_2026-04-01",
+        "start": "2026-03-16 00:00:00+00:00",
+        "end_exclusive": "2026-04-01 00:00:00+00:00",
+        "start_ms": 1773619200000,
+        "end_ms": 1775001600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-04-01_2026-04-16",
+        "start": "2026-04-01 00:00:00+00:00",
+        "end_exclusive": "2026-04-16 00:00:00+00:00",
+        "start_ms": 1775001600000,
+        "end_ms": 1776297600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-04-16_2026-05-01",
+        "start": "2026-04-16 00:00:00+00:00",
+        "end_exclusive": "2026-05-01 00:00:00+00:00",
+        "start_ms": 1776297600000,
+        "end_ms": 1777593600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-05-01_2026-05-16",
+        "start": "2026-05-01 00:00:00+00:00",
+        "end_exclusive": "2026-05-16 00:00:00+00:00",
+        "start_ms": 1777593600000,
+        "end_ms": 1778889600000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-05-16_2026-06-01",
+        "start": "2026-05-16 00:00:00+00:00",
+        "end_exclusive": "2026-06-01 00:00:00+00:00",
+        "start_ms": 1778889600000,
+        "end_ms": 1780272000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-06-01_2026-06-16",
+        "start": "2026-06-01 00:00:00+00:00",
+        "end_exclusive": "2026-06-16 00:00:00+00:00",
+        "start_ms": 1780272000000,
+        "end_ms": 1781568000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-06-16_2026-07-01",
+        "start": "2026-06-16 00:00:00+00:00",
+        "end_exclusive": "2026-07-01 00:00:00+00:00",
+        "start_ms": 1781568000000,
+        "end_ms": 1782864000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-07-01_2026-07-16",
+        "start": "2026-07-01 00:00:00+00:00",
+        "end_exclusive": "2026-07-16 00:00:00+00:00",
+        "start_ms": 1782864000000,
+        "end_ms": 1784160000000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-07-16_2026-08-01",
+        "start": "2026-07-16 00:00:00+00:00",
+        "end_exclusive": "2026-08-01 00:00:00+00:00",
+        "start_ms": 1784160000000,
+        "end_ms": 1785542400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-08-01_2026-08-16",
+        "start": "2026-08-01 00:00:00+00:00",
+        "end_exclusive": "2026-08-16 00:00:00+00:00",
+        "start_ms": 1785542400000,
+        "end_ms": 1786838400000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-08-16_2026-09-01",
+        "start": "2026-08-16 00:00:00+00:00",
+        "end_exclusive": "2026-09-01 00:00:00+00:00",
+        "start_ms": 1786838400000,
+        "end_ms": 1788220800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-09-01_2026-09-16",
+        "start": "2026-09-01 00:00:00+00:00",
+        "end_exclusive": "2026-09-16 00:00:00+00:00",
+        "start_ms": 1788220800000,
+        "end_ms": 1789516800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-09-16_2026-10-01",
+        "start": "2026-09-16 00:00:00+00:00",
+        "end_exclusive": "2026-10-01 00:00:00+00:00",
+        "start_ms": 1789516800000,
+        "end_ms": 1790812800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-10-01_2026-10-16",
+        "start": "2026-10-01 00:00:00+00:00",
+        "end_exclusive": "2026-10-16 00:00:00+00:00",
+        "start_ms": 1790812800000,
+        "end_ms": 1792108800000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-10-16_2026-11-01",
+        "start": "2026-10-16 00:00:00+00:00",
+        "end_exclusive": "2026-11-01 00:00:00+00:00",
+        "start_ms": 1792108800000,
+        "end_ms": 1793491200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-11-01_2026-11-16",
+        "start": "2026-11-01 00:00:00+00:00",
+        "end_exclusive": "2026-11-16 00:00:00+00:00",
+        "start_ms": 1793491200000,
+        "end_ms": 1794787200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-11-16_2026-12-01",
+        "start": "2026-11-16 00:00:00+00:00",
+        "end_exclusive": "2026-12-01 00:00:00+00:00",
+        "start_ms": 1794787200000,
+        "end_ms": 1796083200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-12-01_2026-12-16",
+        "start": "2026-12-01 00:00:00+00:00",
+        "end_exclusive": "2026-12-16 00:00:00+00:00",
+        "start_ms": 1796083200000,
+        "end_ms": 1797379200000,
+        "bounds": "(start_ms, end_ms]"
+      },
+      {
+        "name": "2026-12-16_2027-01-01",
+        "start": "2026-12-16 00:00:00+00:00",
+        "end_exclusive": "2027-01-01 00:00:00+00:00",
+        "start_ms": 1797379200000,
+        "end_ms": 1798761600000,
+        "bounds": "(start_ms, end_ms]"
+      }
+    ]
+  },
+  "slice_counts": {
+    "binance_um": 167,
+    "okx": 23,
+    "bybit": 23
+  },
+  "warmup_audit_count": 426,
+  "warmup_failures": 0,
+  "overall_status": "PASS"
+}

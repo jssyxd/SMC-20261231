@@ -156,6 +156,18 @@ v4 由数据/审计侧与引擎侧分工完成：
   +603,560.40；Arm A 剔除 1m/5m 后（10m–60m sl250）反优于 Arm B；
   同周期 60m 放宽 SL 净差 -234,875.96。
 
+## 6-quater. 阶段 8：v7（10m 长历史半月切片）
+
+- 3 venues：binance_um（167 个半月切片，2020–2026）、okx/bybit（各 23 个，2026）；
+  策略冻结为 v6 10m 最佳方案（sl250、BTC+ETH、short_only、m2_limit_close、
+  min_score 90/95/100）；每引擎 639 行（501/69/69）；m2 细粒度成交改为 governed
+  5m 子 bar（entry_ts 5m 分辨率，PnL/交易数与 10s 一致）。
+- binance_um BTCUSDT 历史精度修正为 2 位小数/tick 0.01 后重跑；okx/bybit 不变。
+- 双引擎 639/639 逐键一致（0 mismatch，final_equity 最大差 0）；独立审计 PASS；
+  ref_sim_v7 14/14 × 2；rea-quant 5 个 ledger 归因。
+- 结果：binance_um -14,805.30（167 切片，仅 2026 年为正）；okx +1,808.75；
+  bybit +2,064.60；min_score 90/95/100 交易集合与结果完全相同。
+
 ## 7. 已披露的限制与风险
 
 - 数据窗口只有 2026-09-15..2026-12-30 的 7 个切片（约 3.5 个月），且最佳配置

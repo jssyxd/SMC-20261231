@@ -1,0 +1,112 @@
+{
+  "overall_status": "PASS",
+  "datasets": {
+    "binance_um/BTCUSDT/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "ts_gap_ne_ms": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 367452,
+      "start_utc": "2020-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-26 17:50:00+00:00",
+      "sha256": "f25ea10604b2b124005e657e0083d3fc7a4f5118cff7319564bc326a4b97e50c"
+    },
+    "binance_um/ETHUSDT/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "ts_gap_ne_ms": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 367452,
+      "start_utc": "2020-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-26 17:50:00+00:00",
+      "sha256": "d0d3762c77b046f95de4680030f71ff0913dd03065d931038198d21b90306ce9"
+    },
+    "okx/BTC-USDT-SWAP/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "ts_gap_ne_ms": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:50:00+00:00",
+      "sha256": "ae61d027641f26414f51f008a08fceef73b62c91d6a30c537b10df7d34bc285c",
+      "equals_v6_10m": true
+    },
+    "okx/ETH-USDT-SWAP/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "ts_gap_ne_ms": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:50:00+00:00",
+      "sha256": "ab8359b6ebf06c58ea7c0f704e1982060f1b214b259125fb97e33360e322fbbc",
+      "equals_v6_10m": true
+    },
+    "bybit/BTCUSDT/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "ts_gap_ne_ms": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:50:00+00:00",
+      "sha256": "605c083eff6e1a572e1ea750b1ea05cb2008311e93db1872fa37eb28f6d3d144",
+      "equals_v6_10m": true
+    },
+    "bybit/ETHUSDT/10m": {
+      "checks": {
+        "nan_rows": 0,
+        "ts_not_sorted_unique": 0,
+        "ts_not_aligned": 0,
+        "ts_gap_ne_ms": 0,
+        "high_lt_max_oc": 0,
+        "low_gt_min_oc": 0,
+        "low_gt_high": 0,
+        "neg_volume": 0
+      },
+      "status": "PASS",
+      "rows": 52272,
+      "start_utc": "2026-01-01 00:00:00+00:00",
+      "end_utc": "2026-12-29 23:50:00+00:00",
+      "sha256": "22e8141ec7c415dfba4bd4c8ebaf8b629665c2c22277886686d86e106220ed6d",
+      "equals_v6_10m": true
+    }
+  },
+  "warmup_failures": {}
+}

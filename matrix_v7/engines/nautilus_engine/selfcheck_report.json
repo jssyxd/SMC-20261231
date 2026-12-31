@@ -1,0 +1,28 @@
+{
+  "reconcile": {
+    "n": 6,
+    "pass": 6
+  },
+  "exchange": {
+    "binance_um": {
+      "summary_rows": 501,
+      "trades": 11289,
+      "problems": []
+    },
+    "okx": {
+      "summary_rows": 69,
+      "trades": 1659,
+      "problems": []
+    },
+    "bybit": {
+      "summary_rows": 69,
+      "trades": 1740,
+      "problems": []
+    }
+  },
+  "ref_sim": {
+    "n": 11,
+    "pass": 11
+  },
+  "all_ok": true
+}

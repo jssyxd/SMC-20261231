@@ -1,0 +1,42 @@
+[
+  {
+    "name": "binance_um_score95",
+    "trades": 3763,
+    "fills": 7526,
+    "net_pnl_sum": -15322.720782002978,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v7_20260915\\attribution\\ledgers\\binance_um_score95.csv",
+    "exchange": "binance_um"
+  },
+  {
+    "name": "binance_um_2020_2022",
+    "trades": 1615,
+    "fills": 3230,
+    "net_pnl_sum": -7324.725635429009,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v7_20260915\\attribution\\ledgers\\binance_um_2020_2022.csv",
+    "exchange": "binance_um"
+  },
+  {
+    "name": "binance_um_2023_2026",
+    "trades": 2148,
+    "fills": 4296,
+    "net_pnl_sum": -7997.995146573969,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v7_20260915\\attribution\\ledgers\\binance_um_2023_2026.csv",
+    "exchange": "binance_um"
+  },
+  {
+    "name": "okx_score95",
+    "trades": 553,
+    "fills": 1106,
+    "net_pnl_sum": 1870.8459921000012,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v7_20260915\\attribution\\ledgers\\okx_score95.csv",
+    "exchange": "okx"
+  },
+  {
+    "name": "bybit_score95",
+    "trades": 580,
+    "fills": 1160,
+    "net_pnl_sum": 2118.9652429699936,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v7_20260915\\attribution\\ledgers\\bybit_score95.csv",
+    "exchange": "bybit"
+  }
+]

@@ -1,0 +1,11 @@
+binance_um_2020_2022 rc= 0 sec= 6.0
+binance_um_2023_2026 rc= 0 sec= 3.9
+binance_um_score95 rc= 0 sec= 8.9
+bybit_score95 rc= 0 sec= 3.5
+okx_score95 rc= 0 sec= 10.1
+                name  closed_positions  net_pnl_usd  win_rate  profit_factor  daily_sharpe_ann  max_drawdown_pct  median_hold_sec  bot_score               archetype feasibility         barrier_codes entry_alpha_delta_pct entry_alpha_p  sizing_rho  sizing_cov_delta exit_rule_winner mae_median_pct mfe_median_pct
+binance_um_2020_2022              1615     -7324.73     0.328          0.862             0.683          -100.000           9600.0       45.0 trend_momentum_breakout      YELLOW MISSING_REQUIRED_DATA                  None          None       0.167             3.446             None           None           None
+binance_um_2023_2026              2148     -7998.00     0.346          0.881             1.650          -100.000           9600.0       45.0 trend_momentum_breakout      YELLOW MISSING_REQUIRED_DATA                  None          None       0.040             4.313             None           None           None
+  binance_um_score95              3763    -15322.72     0.339          0.873             1.849          -100.000           9600.0       45.0 trend_momentum_breakout      YELLOW MISSING_REQUIRED_DATA                  None          None       0.172             8.810             None           None           None
+       bybit_score95               580      2118.97     0.383          1.123             1.174           -44.365           9600.0       45.0 trend_momentum_breakout      YELLOW MISSING_REQUIRED_DATA                  None          None       0.088            -0.353             None           None           None
+         okx_score95               553      1870.85     0.380          1.117             1.064           -46.250           9000.0       45.0 trend_momentum_breakout      YELLOW MISSING_REQUIRED_DATA                  None          None       0.055            -0.458             None           None           None

@@ -115,6 +115,20 @@ python matrix/verify/full_audit.py
 - 报告：`matrix_v6/verify/FINAL_VERIFICATION_REPORT_V6.md`、
   `matrix_v6/attribution/ATTRIBUTION_V6.md`。
 
+## 7-quater. v7 验证结果（10m 长历史半月切片）
+
+**v7：PASS。**
+
+- 每引擎 639 行（binance_um 501 / okx 69 / bybit 69 = 3 scores × 213 切片）；
+  missing/extra/dups/nulls 0；双引擎逐键 compared=639, mismatch_rows=0；
+  `n_trades_closed` 最大差 0；`final_equity` 最大差 0.0。
+- 逐笔恒等式/手续费/entry_ts 5m 网格/5m 触价/exit_px==governed 10m close 全部 0 违规；
+  provenance 每 venue 4/4（2×10m + 2×5m）；ref_sim_v7 Nautilus 14/14、VectorBT 14/14。
+- 修正 binance_um BTCUSDT 历史精度（prec=2/tick=0.01）后重跑；audit exit_px 200/200。
+- rea-quant 5 个 ledger 归因（binance 2020-2022/2023-2026/全期、bybit、okx）。
+- 报告：`matrix_v7/verify/FINAL_VERIFICATION_REPORT_V7.md`、
+  `matrix_v7/attribution/`。
+
 ## 8. 未验证/限制（必须如实披露）
 
 - 没有真实交易所下单/成交回报集成：策略核心只输出逻辑订单请求

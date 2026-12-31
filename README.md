@@ -185,6 +185,30 @@ SL=1.5×ATR14/TP=2R，大周期 45m–1d），13 个 (timeframe, sl_variant) 单
 `matrix_v6/attribution/ATTRIBUTION_V6.md`。
 - **全局最佳配置：10m / sl250 / BTC+ETH / min_score 90 / short_only / m2_limit_close → 两所合计 +5,742.47 USDT，2,496 配置中第 1**（详见 §0 与 `docs/V6_BEST_RECOMMENDED.md`）。
 
+## 2.5 v7：V6 10m 最佳方案 × 长历史 × 自然月上下半月切片
+
+v7 把 v6 的 10m 最佳方案（`sl250`、BTC+ETH、short_only、m2_limit_close、
+min_score 90/95/100）放到长历史：`binance_um` 167 个半月切片（2020–2026）、
+`okx`/`bybit` 各 23 个（2026），共 213 切片；每引擎 **639 行**（501/69/69）。
+m2 细粒度成交改用 governed **5m 子 bar**（`entry_ts` 为 5m 时间戳；PnL/交易数
+与 10s 细粒度一致）。双引擎 639/639 逐键一致（0 mismatch，final_equity 最大差 0）。
+
+主口径 min_score=95 结果（两引擎一致）：
+
+| venue | slices | total_net | mean/slice | 正收益切片 | trades | fees |
+|---|---:|---:|---:|---:|---:|---:|
+| binance_um | 167 | **-14,805.30** | -88.65 | 55/167 (32.9%) | 3,763 | 14,731.49 |
+| okx | 23 | **+1,808.75** | +78.64 | 13/23 (56.5%) | 553 | 2,332.32 |
+| bybit | 23 | **+2,064.60** | +89.77 | 12/23 (52.2%) | 580 | 2,489.34 |
+
+- min_score 90/95/100 产生完全相同的交易集合与结果。
+- binance_um 2020–2025 年均为负，仅 2026 年为正（+2,060.32）；okx/bybit 2026 为正。
+- 修正 `binance_um` BTCUSDT 历史精度为 2 位小数/tick 0.01 后重跑；审计 exit_px
+  100% 匹配 governed 10m close。
+- rea-quant 5 个 ledger 归因：`matrix_v7/attribution/`。
+
+详见 `docs/V7_LONGHIST_10M.md`、`matrix_v7/verify/FINAL_VERIFICATION_REPORT_V7.md`。
+
 ## 3. 仓库结构
 
 ```
@@ -201,6 +225,7 @@ docs/
   VERIFICATION.md            # 验证门槛、双引擎一致性、独立审计结果
   V5_MATRIX_AND_ANALYSIS.md  # v5（60m/2h/4h）结果与跨周期交易频率—收益分析
   V6_SL_TF_EQUIVALENCE.md    # v6 SL/TF 等价性矩阵与 rea-quant 归因
+  V7_LONGHIST_10M.md         # v7 10m 长历史半月切片与归因
 matrix/
   SPEC_V4.md                 # v4 冻结规格
   results/                   # 汇总 parquet、1920 排名、边际统计、最佳配置台账、全量交易台账
@@ -223,6 +248,14 @@ matrix_v6/
   engines/                   # 双引擎源码 v6
   lake/                      # v6 数据构建脚本
   data_provenance/           # v6 governed 清单/审计/暖机审计快照（66 数据集）
+matrix_v7/
+  spec/SPEC_V7.md            # v7 冻结规格（10m sl250 长历史半月切片）
+  results/                   # 双引擎 summary（639 行/引擎）、compare CSV、全量交易台账
+  verify/                    # v7 独立审计报告与参考模拟器
+  attribution/               # rea-quant 归因（5 ledgers + dissect runs + 5m market）
+  engines/                   # 双引擎源码 v7
+  lake/                      # v7 数据构建脚本
+  data_provenance/           # v7 governed manifest/audit/warmup 快照
 requirements.txt
 ```
 

@@ -1,0 +1,3599 @@
+{
+  "engine": "vectorbt",
+  "exchange": "binance_um",
+  "spec": "matrix_v7_20260915/SPEC_V7.md",
+  "manifest_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_10m_longhist_v7/manifest.json",
+  "manifest_sha256": "1b073151fcc76958580202b58d4db2197aa8f99e74c646c768e6b367ed601e89",
+  "n_strategy_datasets": 2,
+  "n_fine_refs": 2,
+  "n_entries": 4,
+  "strategy_datasets": [
+    {
+      "key": "binance_um/BTCUSDT/10m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_10m_longhist_v7\\binance_um\\BTCUSDT\\10m\\BTCUSDT_10m.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_10m_longhist_v7\\binance_um\\BTCUSDT\\10m\\BTCUSDT_10m.parquet",
+      "exchange": "binance_um",
+      "symbol": "BTCUSDT",
+      "timeframe": "10m",
+      "rows": 367452,
+      "manifest_rows": 367452,
+      "verified_rows": 367452,
+      "sha256": "f25ea10604b2b124005e657e0083d3fc7a4f5118cff7319564bc326a4b97e50c",
+      "manifest_sha256": "f25ea10604b2b124005e657e0083d3fc7a4f5118cff7319564bc326a4b97e50c",
+      "verified_sha256": "f25ea10604b2b124005e657e0083d3fc7a4f5118cff7319564bc326a4b97e50c",
+      "governance_status": "PASS",
+      "by_slice": {
+        "2020-01-16_2020-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-02-01_2020-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-02-16_2020-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2016,
+          "rows_fed": 2216,
+          "rows_consumed": 2016
+        },
+        "2020-03-01_2020-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-03-16_2020-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-04-01_2020-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-04-16_2020-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-05-01_2020-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-05-16_2020-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-06-01_2020-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-06-16_2020-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-07-01_2020-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-07-16_2020-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-08-01_2020-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-08-16_2020-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-09-01_2020-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-09-16_2020-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-10-01_2020-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-10-16_2020-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-11-01_2020-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-11-16_2020-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-12-01_2020-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-12-16_2021-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-01-01_2021-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-01-16_2021-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-02-01_2021-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-02-16_2021-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2021-03-01_2021-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-03-16_2021-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-04-01_2021-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-04-16_2021-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-05-01_2021-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-05-16_2021-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-06-01_2021-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-06-16_2021-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-07-01_2021-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-07-16_2021-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-08-01_2021-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-08-16_2021-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-09-01_2021-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-09-16_2021-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-10-01_2021-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-10-16_2021-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-11-01_2021-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-11-16_2021-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-12-01_2021-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-12-16_2022-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-01-01_2022-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-01-16_2022-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-02-01_2022-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-02-16_2022-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2022-03-01_2022-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-03-16_2022-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-04-01_2022-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-04-16_2022-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-05-01_2022-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-05-16_2022-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-06-01_2022-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-06-16_2022-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-07-01_2022-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-07-16_2022-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-08-01_2022-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-08-16_2022-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-09-01_2022-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-09-16_2022-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-10-01_2022-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-10-16_2022-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-11-01_2022-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-11-16_2022-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-12-01_2022-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-12-16_2023-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-01-01_2023-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-01-16_2023-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-02-01_2023-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-02-16_2023-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2023-03-01_2023-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-03-16_2023-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-04-01_2023-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-04-16_2023-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-05-01_2023-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-05-16_2023-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-06-01_2023-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-06-16_2023-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-07-01_2023-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-07-16_2023-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-08-01_2023-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-08-16_2023-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-09-01_2023-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-09-16_2023-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-10-01_2023-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-10-16_2023-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-11-01_2023-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-11-16_2023-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-12-01_2023-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-12-16_2024-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-01-01_2024-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-01-16_2024-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-02-01_2024-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-02-16_2024-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2016,
+          "rows_fed": 2216,
+          "rows_consumed": 2016
+        },
+        "2024-03-01_2024-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-03-16_2024-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-04-01_2024-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-04-16_2024-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-05-01_2024-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-05-16_2024-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-06-01_2024-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-06-16_2024-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-07-01_2024-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-07-16_2024-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-08-01_2024-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-08-16_2024-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-09-01_2024-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-09-16_2024-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-10-01_2024-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-10-16_2024-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-11-01_2024-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-11-16_2024-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-12-01_2024-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-12-16_2025-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-01-01_2025-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-01-16_2025-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-02-01_2025-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-02-16_2025-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2025-03-01_2025-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-03-16_2025-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-04-01_2025-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-04-16_2025-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-05-01_2025-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-05-16_2025-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-06-01_2025-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-06-16_2025-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-07-01_2025-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-07-16_2025-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-08-01_2025-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-08-16_2025-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-09-01_2025-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-09-16_2025-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-10-01_2025-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-10-16_2025-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-11-01_2025-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-11-16_2025-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-12-01_2025-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-12-16_2026-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-01-01_2026-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-01-16_2026-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-02-01_2026-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-02-16_2026-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2026-03-01_2026-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-03-16_2026-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-04-01_2026-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-04-16_2026-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-05-01_2026-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-05-16_2026-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-06-01_2026-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-06-16_2026-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-07-01_2026-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-07-16_2026-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-08-01_2026-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-08-16_2026-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-09-01_2026-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-09-16_2026-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-10-01_2026-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-10-16_2026-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-11-01_2026-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-11-16_2026-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-12-01_2026-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-12-16_2027-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1548,
+          "rows_fed": 1748,
+          "rows_consumed": 1548
+        }
+      },
+      "rows_fed_total": 398692,
+      "rows_consumed_total": 365292
+    },
+    {
+      "key": "binance_um/ETHUSDT/10m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\smc_10m_longhist_v7\\binance_um\\ETHUSDT\\10m\\ETHUSDT_10m.parquet",
+      "local_path": "W:/database/03_governed_lake/v2_parquet_lake/crypto/smc_10m_longhist_v7\\binance_um\\ETHUSDT\\10m\\ETHUSDT_10m.parquet",
+      "exchange": "binance_um",
+      "symbol": "ETHUSDT",
+      "timeframe": "10m",
+      "rows": 367452,
+      "manifest_rows": 367452,
+      "verified_rows": 367452,
+      "sha256": "d0d3762c77b046f95de4680030f71ff0913dd03065d931038198d21b90306ce9",
+      "manifest_sha256": "d0d3762c77b046f95de4680030f71ff0913dd03065d931038198d21b90306ce9",
+      "verified_sha256": "d0d3762c77b046f95de4680030f71ff0913dd03065d931038198d21b90306ce9",
+      "governance_status": "PASS",
+      "by_slice": {
+        "2020-01-16_2020-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-02-01_2020-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-02-16_2020-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2016,
+          "rows_fed": 2216,
+          "rows_consumed": 2016
+        },
+        "2020-03-01_2020-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-03-16_2020-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-04-01_2020-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-04-16_2020-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-05-01_2020-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-05-16_2020-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-06-01_2020-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-06-16_2020-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-07-01_2020-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-07-16_2020-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-08-01_2020-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-08-16_2020-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-09-01_2020-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-09-16_2020-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-10-01_2020-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-10-16_2020-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2020-11-01_2020-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-11-16_2020-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-12-01_2020-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2020-12-16_2021-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-01-01_2021-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-01-16_2021-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-02-01_2021-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-02-16_2021-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2021-03-01_2021-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-03-16_2021-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-04-01_2021-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-04-16_2021-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-05-01_2021-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-05-16_2021-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-06-01_2021-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-06-16_2021-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-07-01_2021-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-07-16_2021-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-08-01_2021-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-08-16_2021-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-09-01_2021-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-09-16_2021-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-10-01_2021-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-10-16_2021-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2021-11-01_2021-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-11-16_2021-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-12-01_2021-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2021-12-16_2022-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-01-01_2022-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-01-16_2022-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-02-01_2022-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-02-16_2022-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2022-03-01_2022-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-03-16_2022-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-04-01_2022-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-04-16_2022-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-05-01_2022-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-05-16_2022-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-06-01_2022-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-06-16_2022-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-07-01_2022-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-07-16_2022-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-08-01_2022-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-08-16_2022-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-09-01_2022-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-09-16_2022-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-10-01_2022-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-10-16_2022-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2022-11-01_2022-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-11-16_2022-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-12-01_2022-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2022-12-16_2023-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-01-01_2023-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-01-16_2023-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-02-01_2023-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-02-16_2023-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2023-03-01_2023-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-03-16_2023-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-04-01_2023-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-04-16_2023-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-05-01_2023-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-05-16_2023-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-06-01_2023-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-06-16_2023-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-07-01_2023-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-07-16_2023-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-08-01_2023-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-08-16_2023-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-09-01_2023-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-09-16_2023-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-10-01_2023-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-10-16_2023-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2023-11-01_2023-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-11-16_2023-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-12-01_2023-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2023-12-16_2024-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-01-01_2024-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-01-16_2024-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-02-01_2024-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-02-16_2024-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2016,
+          "rows_fed": 2216,
+          "rows_consumed": 2016
+        },
+        "2024-03-01_2024-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-03-16_2024-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-04-01_2024-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-04-16_2024-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-05-01_2024-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-05-16_2024-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-06-01_2024-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-06-16_2024-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-07-01_2024-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-07-16_2024-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-08-01_2024-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-08-16_2024-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-09-01_2024-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-09-16_2024-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-10-01_2024-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-10-16_2024-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2024-11-01_2024-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-11-16_2024-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-12-01_2024-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2024-12-16_2025-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-01-01_2025-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-01-16_2025-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-02-01_2025-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-02-16_2025-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2025-03-01_2025-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-03-16_2025-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-04-01_2025-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-04-16_2025-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-05-01_2025-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-05-16_2025-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-06-01_2025-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-06-16_2025-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-07-01_2025-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-07-16_2025-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-08-01_2025-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-08-16_2025-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-09-01_2025-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-09-16_2025-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-10-01_2025-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-10-16_2025-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2025-11-01_2025-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-11-16_2025-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-12-01_2025-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2025-12-16_2026-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-01-01_2026-01-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-01-16_2026-02-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-02-01_2026-02-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-02-16_2026-03-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1872,
+          "rows_fed": 2072,
+          "rows_consumed": 1872
+        },
+        "2026-03-01_2026-03-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-03-16_2026-04-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-04-01_2026-04-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-04-16_2026-05-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-05-01_2026-05-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-05-16_2026-06-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-06-01_2026-06-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-06-16_2026-07-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-07-01_2026-07-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-07-16_2026-08-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-08-01_2026-08-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-08-16_2026-09-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-09-01_2026-09-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-09-16_2026-10-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-10-01_2026-10-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-10-16_2026-11-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2304,
+          "rows_fed": 2504,
+          "rows_consumed": 2304
+        },
+        "2026-11-01_2026-11-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-11-16_2026-12-01": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-12-01_2026-12-16": {
+          "warmup_bars": 200,
+          "slice_bars": 2160,
+          "rows_fed": 2360,
+          "rows_consumed": 2160
+        },
+        "2026-12-16_2027-01-01": {
+          "warmup_bars": 200,
+          "slice_bars": 1548,
+          "rows_fed": 1748,
+          "rows_consumed": 1548
+        }
+      },
+      "rows_fed_total": 398692,
+      "rows_consumed_total": 365292
+    }
+  ],
+  "fine_refs": [
+    {
+      "key": "binance_um/BTCUSDT/5m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\futures_um\\BTCUSDT\\5m\\BTCUSDT_5m_consolidated.parquet",
+      "local_path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\futures_um\\BTCUSDT\\5m\\BTCUSDT_5m_consolidated.parquet",
+      "exchange": "binance_um",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "rows": 734905,
+      "manifest_rows": 734905,
+      "verified_rows": 734905,
+      "sha256": "84a06976ead916431a5e206c399e05d35d4ff7741701f6b687936dee6fb1f090",
+      "manifest_sha256": "84a06976ead916431a5e206c399e05d35d4ff7741701f6b687936dee6fb1f090",
+      "verified_sha256": "84a06976ead916431a5e206c399e05d35d4ff7741701f6b687936dee6fb1f090",
+      "governance_status": "PASS",
+      "by_slice": {
+        "2020-01-16_2020-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-02-01_2020-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-02-16_2020-03-01": {
+          "rows_fed": 4032,
+          "rows_consumed": 4032
+        },
+        "2020-03-01_2020-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-03-16_2020-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-04-01_2020-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-04-16_2020-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-05-01_2020-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-05-16_2020-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-06-01_2020-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-06-16_2020-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-07-01_2020-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-07-16_2020-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-08-01_2020-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-08-16_2020-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-09-01_2020-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-09-16_2020-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-10-01_2020-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-10-16_2020-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-11-01_2020-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-11-16_2020-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-12-01_2020-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-12-16_2021-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-01-01_2021-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-01-16_2021-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-02-01_2021-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-02-16_2021-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2021-03-01_2021-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-03-16_2021-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-04-01_2021-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-04-16_2021-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-05-01_2021-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-05-16_2021-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-06-01_2021-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-06-16_2021-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-07-01_2021-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-07-16_2021-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-08-01_2021-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-08-16_2021-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-09-01_2021-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-09-16_2021-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-10-01_2021-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-10-16_2021-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-11-01_2021-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-11-16_2021-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-12-01_2021-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-12-16_2022-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-01-01_2022-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-01-16_2022-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-02-01_2022-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-02-16_2022-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2022-03-01_2022-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-03-16_2022-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-04-01_2022-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-04-16_2022-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-05-01_2022-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-05-16_2022-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-06-01_2022-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-06-16_2022-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-07-01_2022-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-07-16_2022-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-08-01_2022-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-08-16_2022-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-09-01_2022-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-09-16_2022-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-10-01_2022-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-10-16_2022-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-11-01_2022-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-11-16_2022-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-12-01_2022-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-12-16_2023-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-01-01_2023-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-01-16_2023-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-02-01_2023-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-02-16_2023-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2023-03-01_2023-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-03-16_2023-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-04-01_2023-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-04-16_2023-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-05-01_2023-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-05-16_2023-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-06-01_2023-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-06-16_2023-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-07-01_2023-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-07-16_2023-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-08-01_2023-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-08-16_2023-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-09-01_2023-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-09-16_2023-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-10-01_2023-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-10-16_2023-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-11-01_2023-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-11-16_2023-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-12-01_2023-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-12-16_2024-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-01-01_2024-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-01-16_2024-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-02-01_2024-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-02-16_2024-03-01": {
+          "rows_fed": 4032,
+          "rows_consumed": 4032
+        },
+        "2024-03-01_2024-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-03-16_2024-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-04-01_2024-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-04-16_2024-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-05-01_2024-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-05-16_2024-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-06-01_2024-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-06-16_2024-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-07-01_2024-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-07-16_2024-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-08-01_2024-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-08-16_2024-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-09-01_2024-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-09-16_2024-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-10-01_2024-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-10-16_2024-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-11-01_2024-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-11-16_2024-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-12-01_2024-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-12-16_2025-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-01-01_2025-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-01-16_2025-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-02-01_2025-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-02-16_2025-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2025-03-01_2025-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-03-16_2025-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-04-01_2025-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-04-16_2025-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-05-01_2025-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-05-16_2025-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-06-01_2025-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-06-16_2025-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-07-01_2025-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-07-16_2025-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-08-01_2025-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-08-16_2025-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-09-01_2025-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-09-16_2025-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-10-01_2025-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-10-16_2025-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-11-01_2025-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-11-16_2025-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-12-01_2025-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-12-16_2026-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-01-01_2026-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-01-16_2026-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-02-01_2026-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-02-16_2026-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2026-03-01_2026-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-03-16_2026-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-04-01_2026-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-04-16_2026-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-05-01_2026-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-05-16_2026-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-06-01_2026-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-06-16_2026-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-07-01_2026-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-07-16_2026-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-08-01_2026-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-08-16_2026-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-09-01_2026-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-09-16_2026-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-10-01_2026-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-10-16_2026-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-11-01_2026-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-11-16_2026-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-12-01_2026-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-12-16_2027-01-01": {
+          "rows_fed": 3097,
+          "rows_consumed": 3097
+        }
+      },
+      "rows_fed_total": 730585,
+      "rows_consumed_total": 730585
+    },
+    {
+      "key": "binance_um/ETHUSDT/5m",
+      "path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\futures_um\\ETHUSDT\\5m\\ETHUSDT_5m_consolidated.parquet",
+      "local_path": "W:\\database\\03_governed_lake\\v2_parquet_lake\\crypto\\futures_um\\ETHUSDT\\5m\\ETHUSDT_5m_consolidated.parquet",
+      "exchange": "binance_um",
+      "symbol": "ETHUSDT",
+      "timeframe": "5m",
+      "rows": 734905,
+      "manifest_rows": 734905,
+      "verified_rows": 734905,
+      "sha256": "07cfc817b71a8fe6b75091c256554b32f8e4e968c8d592c0e3f15f157f5eb2d2",
+      "manifest_sha256": "07cfc817b71a8fe6b75091c256554b32f8e4e968c8d592c0e3f15f157f5eb2d2",
+      "verified_sha256": "07cfc817b71a8fe6b75091c256554b32f8e4e968c8d592c0e3f15f157f5eb2d2",
+      "governance_status": "PASS",
+      "by_slice": {
+        "2020-01-16_2020-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-02-01_2020-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-02-16_2020-03-01": {
+          "rows_fed": 4032,
+          "rows_consumed": 4032
+        },
+        "2020-03-01_2020-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-03-16_2020-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-04-01_2020-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-04-16_2020-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-05-01_2020-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-05-16_2020-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-06-01_2020-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-06-16_2020-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-07-01_2020-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-07-16_2020-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-08-01_2020-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-08-16_2020-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-09-01_2020-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-09-16_2020-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-10-01_2020-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-10-16_2020-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2020-11-01_2020-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-11-16_2020-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-12-01_2020-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2020-12-16_2021-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-01-01_2021-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-01-16_2021-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-02-01_2021-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-02-16_2021-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2021-03-01_2021-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-03-16_2021-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-04-01_2021-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-04-16_2021-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-05-01_2021-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-05-16_2021-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-06-01_2021-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-06-16_2021-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-07-01_2021-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-07-16_2021-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-08-01_2021-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-08-16_2021-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-09-01_2021-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-09-16_2021-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-10-01_2021-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-10-16_2021-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2021-11-01_2021-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-11-16_2021-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-12-01_2021-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2021-12-16_2022-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-01-01_2022-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-01-16_2022-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-02-01_2022-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-02-16_2022-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2022-03-01_2022-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-03-16_2022-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-04-01_2022-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-04-16_2022-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-05-01_2022-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-05-16_2022-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-06-01_2022-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-06-16_2022-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-07-01_2022-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-07-16_2022-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-08-01_2022-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-08-16_2022-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-09-01_2022-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-09-16_2022-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-10-01_2022-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-10-16_2022-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2022-11-01_2022-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-11-16_2022-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-12-01_2022-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2022-12-16_2023-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-01-01_2023-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-01-16_2023-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-02-01_2023-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-02-16_2023-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2023-03-01_2023-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-03-16_2023-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-04-01_2023-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-04-16_2023-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-05-01_2023-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-05-16_2023-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-06-01_2023-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-06-16_2023-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-07-01_2023-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-07-16_2023-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-08-01_2023-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-08-16_2023-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-09-01_2023-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-09-16_2023-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-10-01_2023-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-10-16_2023-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2023-11-01_2023-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-11-16_2023-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-12-01_2023-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2023-12-16_2024-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-01-01_2024-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-01-16_2024-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-02-01_2024-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-02-16_2024-03-01": {
+          "rows_fed": 4032,
+          "rows_consumed": 4032
+        },
+        "2024-03-01_2024-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-03-16_2024-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-04-01_2024-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-04-16_2024-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-05-01_2024-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-05-16_2024-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-06-01_2024-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-06-16_2024-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-07-01_2024-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-07-16_2024-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-08-01_2024-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-08-16_2024-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-09-01_2024-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-09-16_2024-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-10-01_2024-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-10-16_2024-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2024-11-01_2024-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-11-16_2024-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-12-01_2024-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2024-12-16_2025-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-01-01_2025-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-01-16_2025-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-02-01_2025-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-02-16_2025-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2025-03-01_2025-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-03-16_2025-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-04-01_2025-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-04-16_2025-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-05-01_2025-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-05-16_2025-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-06-01_2025-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-06-16_2025-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-07-01_2025-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-07-16_2025-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-08-01_2025-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-08-16_2025-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-09-01_2025-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-09-16_2025-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-10-01_2025-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-10-16_2025-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2025-11-01_2025-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-11-16_2025-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-12-01_2025-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2025-12-16_2026-01-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-01-01_2026-01-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-01-16_2026-02-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-02-01_2026-02-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-02-16_2026-03-01": {
+          "rows_fed": 3744,
+          "rows_consumed": 3744
+        },
+        "2026-03-01_2026-03-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-03-16_2026-04-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-04-01_2026-04-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-04-16_2026-05-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-05-01_2026-05-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-05-16_2026-06-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-06-01_2026-06-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-06-16_2026-07-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-07-01_2026-07-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-07-16_2026-08-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-08-01_2026-08-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-08-16_2026-09-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-09-01_2026-09-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-09-16_2026-10-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-10-01_2026-10-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-10-16_2026-11-01": {
+          "rows_fed": 4608,
+          "rows_consumed": 4608
+        },
+        "2026-11-01_2026-11-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-11-16_2026-12-01": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-12-01_2026-12-16": {
+          "rows_fed": 4320,
+          "rows_consumed": 4320
+        },
+        "2026-12-16_2027-01-01": {
+          "rows_fed": 3097,
+          "rows_consumed": 3097
+        }
+      },
+      "rows_fed_total": 730585,
+      "rows_consumed_total": 730585
+    }
+  ],
+  "fine_rows_examined_by_configs_by_slice": {
+    "2020-01-16_2020-02-01": 48,
+    "2020-02-01_2020-02-16": 66,
+    "2020-02-16_2020-03-01": 81,
+    "2020-03-01_2020-03-16": 75,
+    "2020-03-16_2020-04-01": 66,
+    "2020-04-01_2020-04-16": 93,
+    "2020-04-16_2020-05-01": 45,
+    "2020-05-01_2020-05-16": 48,
+    "2020-05-16_2020-06-01": 78,
+    "2020-06-01_2020-06-16": 60,
+    "2020-06-16_2020-07-01": 75,
+    "2020-07-01_2020-07-16": 63,
+    "2020-07-16_2020-08-01": 63,
+    "2020-08-01_2020-08-16": 45,
+    "2020-08-16_2020-09-01": 90,
+    "2020-09-01_2020-09-16": 78,
+    "2020-09-16_2020-10-01": 72,
+    "2020-10-01_2020-10-16": 57,
+    "2020-10-16_2020-11-01": 72,
+    "2020-11-01_2020-11-16": 60,
+    "2020-11-16_2020-12-01": 54,
+    "2020-12-01_2020-12-16": 75,
+    "2020-12-16_2021-01-01": 60,
+    "2021-01-01_2021-01-16": 72,
+    "2021-01-16_2021-02-01": 69,
+    "2021-02-01_2021-02-16": 51,
+    "2021-02-16_2021-03-01": 75,
+    "2021-03-01_2021-03-16": 60,
+    "2021-03-16_2021-04-01": 69,
+    "2021-04-01_2021-04-16": 57,
+    "2021-04-16_2021-05-01": 81,
+    "2021-05-01_2021-05-16": 87,
+    "2021-05-16_2021-06-01": 81,
+    "2021-06-01_2021-06-16": 72,
+    "2021-06-16_2021-07-01": 72,
+    "2021-07-01_2021-07-16": 78,
+    "2021-07-16_2021-08-01": 54,
+    "2021-08-01_2021-08-16": 72,
+    "2021-08-16_2021-09-01": 81,
+    "2021-09-01_2021-09-16": 57,
+    "2021-09-16_2021-10-01": 93,
+    "2021-10-01_2021-10-16": 51,
+    "2021-10-16_2021-11-01": 63,
+    "2021-11-01_2021-11-16": 81,
+    "2021-11-16_2021-12-01": 81,
+    "2021-12-01_2021-12-16": 90,
+    "2021-12-16_2022-01-01": 90,
+    "2022-01-01_2022-01-16": 66,
+    "2022-01-16_2022-02-01": 105,
+    "2022-02-01_2022-02-16": 81,
+    "2022-02-16_2022-03-01": 69,
+    "2022-03-01_2022-03-16": 81,
+    "2022-03-16_2022-04-01": 63,
+    "2022-04-01_2022-04-16": 87,
+    "2022-04-16_2022-05-01": 51,
+    "2022-05-01_2022-05-16": 78,
+    "2022-05-16_2022-06-01": 75,
+    "2022-06-01_2022-06-16": 96,
+    "2022-06-16_2022-07-01": 81,
+    "2022-07-01_2022-07-16": 54,
+    "2022-07-16_2022-08-01": 60,
+    "2022-08-01_2022-08-16": 81,
+    "2022-08-16_2022-09-01": 87,
+    "2022-09-01_2022-09-16": 66,
+    "2022-09-16_2022-10-01": 99,
+    "2022-10-01_2022-10-16": 90,
+    "2022-10-16_2022-11-01": 69,
+    "2022-11-01_2022-11-16": 69,
+    "2022-11-16_2022-12-01": 81,
+    "2022-12-01_2022-12-16": 60,
+    "2022-12-16_2023-01-01": 90,
+    "2023-01-01_2023-01-16": 57,
+    "2023-01-16_2023-02-01": 69,
+    "2023-02-01_2023-02-16": 72,
+    "2023-02-16_2023-03-01": 45,
+    "2023-03-01_2023-03-16": 72,
+    "2023-03-16_2023-04-01": 72,
+    "2023-04-01_2023-04-16": 60,
+    "2023-04-16_2023-05-01": 66,
+    "2023-05-01_2023-05-16": 66,
+    "2023-05-16_2023-06-01": 81,
+    "2023-06-01_2023-06-16": 78,
+    "2023-06-16_2023-07-01": 60,
+    "2023-07-01_2023-07-16": 66,
+    "2023-07-16_2023-08-01": 78,
+    "2023-08-01_2023-08-16": 66,
+    "2023-08-16_2023-09-01": 87,
+    "2023-09-01_2023-09-16": 60,
+    "2023-09-16_2023-10-01": 57,
+    "2023-10-01_2023-10-16": 69,
+    "2023-10-16_2023-11-01": 63,
+    "2023-11-01_2023-11-16": 69,
+    "2023-11-16_2023-12-01": 54,
+    "2023-12-01_2023-12-16": 60,
+    "2023-12-16_2024-01-01": 96,
+    "2024-01-01_2024-01-16": 57,
+    "2024-01-16_2024-02-01": 99,
+    "2024-02-01_2024-02-16": 51,
+    "2024-02-16_2024-03-01": 57,
+    "2024-03-01_2024-03-16": 48,
+    "2024-03-16_2024-04-01": 78,
+    "2024-04-01_2024-04-16": 66,
+    "2024-04-16_2024-05-01": 78,
+    "2024-05-01_2024-05-16": 72,
+    "2024-05-16_2024-06-01": 78,
+    "2024-06-01_2024-06-16": 96,
+    "2024-06-16_2024-07-01": 96,
+    "2024-07-01_2024-07-16": 66,
+    "2024-07-16_2024-08-01": 84,
+    "2024-08-01_2024-08-16": 90,
+    "2024-08-16_2024-09-01": 75,
+    "2024-09-01_2024-09-16": 93,
+    "2024-09-16_2024-10-01": 75,
+    "2024-10-01_2024-10-16": 78,
+    "2024-10-16_2024-11-01": 96,
+    "2024-11-01_2024-11-16": 75,
+    "2024-11-16_2024-12-01": 57,
+    "2024-12-01_2024-12-16": 72,
+    "2024-12-16_2025-01-01": 99,
+    "2025-01-01_2025-01-16": 78,
+    "2025-01-16_2025-02-01": 60,
+    "2025-02-01_2025-02-16": 60,
+    "2025-02-16_2025-03-01": 60,
+    "2025-03-01_2025-03-16": 81,
+    "2025-03-16_2025-04-01": 87,
+    "2025-04-01_2025-04-16": 78,
+    "2025-04-16_2025-05-01": 66,
+    "2025-05-01_2025-05-16": 72,
+    "2025-05-16_2025-06-01": 75,
+    "2025-06-01_2025-06-16": 60,
+    "2025-06-16_2025-07-01": 57,
+    "2025-07-01_2025-07-16": 69,
+    "2025-07-16_2025-08-01": 90,
+    "2025-08-01_2025-08-16": 66,
+    "2025-08-16_2025-09-01": 75,
+    "2025-09-01_2025-09-16": 54,
+    "2025-09-16_2025-10-01": 114,
+    "2025-10-01_2025-10-16": 63,
+    "2025-10-16_2025-11-01": 69,
+    "2025-11-01_2025-11-16": 90,
+    "2025-11-16_2025-12-01": 99,
+    "2025-12-01_2025-12-16": 75,
+    "2025-12-16_2026-01-01": 45,
+    "2026-01-01_2026-01-16": 69,
+    "2026-01-16_2026-02-01": 99,
+    "2026-02-01_2026-02-16": 105,
+    "2026-02-16_2026-03-01": 72,
+    "2026-03-01_2026-03-16": 75,
+    "2026-03-16_2026-04-01": 93,
+    "2026-04-01_2026-04-16": 45,
+    "2026-04-16_2026-05-01": 66,
+    "2026-05-01_2026-05-16": 66,
+    "2026-05-16_2026-06-01": 90,
+    "2026-06-01_2026-06-16": 90,
+    "2026-06-16_2026-07-01": 90,
+    "2026-07-01_2026-07-16": 51,
+    "2026-07-16_2026-08-01": 90,
+    "2026-08-01_2026-08-16": 72,
+    "2026-08-16_2026-09-01": 48,
+    "2026-09-01_2026-09-16": 78,
+    "2026-09-16_2026-10-01": 57,
+    "2026-10-01_2026-10-16": 81,
+    "2026-10-16_2026-11-01": 66,
+    "2026-11-01_2026-11-16": 63,
+    "2026-11-16_2026-12-01": 90,
+    "2026-12-01_2026-12-16": 93,
+    "2026-12-16_2027-01-01": 30
+  }
+}

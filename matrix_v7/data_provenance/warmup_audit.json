@@ -1,0 +1,1706 @@
+{
+  "binance_um/BTCUSDT/2020-01-16_2020-02-01": {
+    "warmup_bars": 2160,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2020-01-16_2020-02-01": {
+    "warmup_bars": 2160,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2020-02-01_2020-02-16": {
+    "warmup_bars": 4464,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-02-01_2020-02-16": {
+    "warmup_bars": 4464,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-02-16_2020-03-01": {
+    "warmup_bars": 6624,
+    "slice_bars": 2016
+  },
+  "binance_um/ETHUSDT/2020-02-16_2020-03-01": {
+    "warmup_bars": 6624,
+    "slice_bars": 2016
+  },
+  "binance_um/BTCUSDT/2020-03-01_2020-03-16": {
+    "warmup_bars": 8640,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-03-01_2020-03-16": {
+    "warmup_bars": 8640,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-03-16_2020-04-01": {
+    "warmup_bars": 10800,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2020-03-16_2020-04-01": {
+    "warmup_bars": 10800,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2020-04-01_2020-04-16": {
+    "warmup_bars": 13104,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-04-01_2020-04-16": {
+    "warmup_bars": 13104,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-04-16_2020-05-01": {
+    "warmup_bars": 15264,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-04-16_2020-05-01": {
+    "warmup_bars": 15264,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-05-01_2020-05-16": {
+    "warmup_bars": 17424,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-05-01_2020-05-16": {
+    "warmup_bars": 17424,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-05-16_2020-06-01": {
+    "warmup_bars": 19584,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2020-05-16_2020-06-01": {
+    "warmup_bars": 19584,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2020-06-01_2020-06-16": {
+    "warmup_bars": 21888,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-06-01_2020-06-16": {
+    "warmup_bars": 21888,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-06-16_2020-07-01": {
+    "warmup_bars": 24048,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-06-16_2020-07-01": {
+    "warmup_bars": 24048,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-07-01_2020-07-16": {
+    "warmup_bars": 26208,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-07-01_2020-07-16": {
+    "warmup_bars": 26208,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-07-16_2020-08-01": {
+    "warmup_bars": 28368,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2020-07-16_2020-08-01": {
+    "warmup_bars": 28368,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2020-08-01_2020-08-16": {
+    "warmup_bars": 30672,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-08-01_2020-08-16": {
+    "warmup_bars": 30672,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-08-16_2020-09-01": {
+    "warmup_bars": 32832,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2020-08-16_2020-09-01": {
+    "warmup_bars": 32832,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2020-09-01_2020-09-16": {
+    "warmup_bars": 35136,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-09-01_2020-09-16": {
+    "warmup_bars": 35136,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-09-16_2020-10-01": {
+    "warmup_bars": 37296,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-09-16_2020-10-01": {
+    "warmup_bars": 37296,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-10-01_2020-10-16": {
+    "warmup_bars": 39456,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-10-01_2020-10-16": {
+    "warmup_bars": 39456,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-10-16_2020-11-01": {
+    "warmup_bars": 41616,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2020-10-16_2020-11-01": {
+    "warmup_bars": 41616,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2020-11-01_2020-11-16": {
+    "warmup_bars": 43920,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-11-01_2020-11-16": {
+    "warmup_bars": 43920,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-11-16_2020-12-01": {
+    "warmup_bars": 46080,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-11-16_2020-12-01": {
+    "warmup_bars": 46080,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-12-01_2020-12-16": {
+    "warmup_bars": 48240,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2020-12-01_2020-12-16": {
+    "warmup_bars": 48240,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2020-12-16_2021-01-01": {
+    "warmup_bars": 50400,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2020-12-16_2021-01-01": {
+    "warmup_bars": 50400,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2021-01-01_2021-01-16": {
+    "warmup_bars": 52704,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-01-01_2021-01-16": {
+    "warmup_bars": 52704,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-01-16_2021-02-01": {
+    "warmup_bars": 54864,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2021-01-16_2021-02-01": {
+    "warmup_bars": 54864,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2021-02-01_2021-02-16": {
+    "warmup_bars": 57168,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-02-01_2021-02-16": {
+    "warmup_bars": 57168,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-02-16_2021-03-01": {
+    "warmup_bars": 59328,
+    "slice_bars": 1872
+  },
+  "binance_um/ETHUSDT/2021-02-16_2021-03-01": {
+    "warmup_bars": 59328,
+    "slice_bars": 1872
+  },
+  "binance_um/BTCUSDT/2021-03-01_2021-03-16": {
+    "warmup_bars": 61200,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-03-01_2021-03-16": {
+    "warmup_bars": 61200,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-03-16_2021-04-01": {
+    "warmup_bars": 63360,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2021-03-16_2021-04-01": {
+    "warmup_bars": 63360,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2021-04-01_2021-04-16": {
+    "warmup_bars": 65664,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-04-01_2021-04-16": {
+    "warmup_bars": 65664,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-04-16_2021-05-01": {
+    "warmup_bars": 67824,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-04-16_2021-05-01": {
+    "warmup_bars": 67824,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-05-01_2021-05-16": {
+    "warmup_bars": 69984,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-05-01_2021-05-16": {
+    "warmup_bars": 69984,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-05-16_2021-06-01": {
+    "warmup_bars": 72144,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2021-05-16_2021-06-01": {
+    "warmup_bars": 72144,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2021-06-01_2021-06-16": {
+    "warmup_bars": 74448,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-06-01_2021-06-16": {
+    "warmup_bars": 74448,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-06-16_2021-07-01": {
+    "warmup_bars": 76608,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-06-16_2021-07-01": {
+    "warmup_bars": 76608,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-07-01_2021-07-16": {
+    "warmup_bars": 78768,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-07-01_2021-07-16": {
+    "warmup_bars": 78768,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-07-16_2021-08-01": {
+    "warmup_bars": 80928,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2021-07-16_2021-08-01": {
+    "warmup_bars": 80928,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2021-08-01_2021-08-16": {
+    "warmup_bars": 83232,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-08-01_2021-08-16": {
+    "warmup_bars": 83232,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-08-16_2021-09-01": {
+    "warmup_bars": 85392,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2021-08-16_2021-09-01": {
+    "warmup_bars": 85392,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2021-09-01_2021-09-16": {
+    "warmup_bars": 87696,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-09-01_2021-09-16": {
+    "warmup_bars": 87696,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-09-16_2021-10-01": {
+    "warmup_bars": 89856,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-09-16_2021-10-01": {
+    "warmup_bars": 89856,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-10-01_2021-10-16": {
+    "warmup_bars": 92016,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-10-01_2021-10-16": {
+    "warmup_bars": 92016,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-10-16_2021-11-01": {
+    "warmup_bars": 94176,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2021-10-16_2021-11-01": {
+    "warmup_bars": 94176,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2021-11-01_2021-11-16": {
+    "warmup_bars": 96480,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-11-01_2021-11-16": {
+    "warmup_bars": 96480,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-11-16_2021-12-01": {
+    "warmup_bars": 98640,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-11-16_2021-12-01": {
+    "warmup_bars": 98640,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-12-01_2021-12-16": {
+    "warmup_bars": 100800,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2021-12-01_2021-12-16": {
+    "warmup_bars": 100800,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2021-12-16_2022-01-01": {
+    "warmup_bars": 102960,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2021-12-16_2022-01-01": {
+    "warmup_bars": 102960,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2022-01-01_2022-01-16": {
+    "warmup_bars": 105264,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-01-01_2022-01-16": {
+    "warmup_bars": 105264,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-01-16_2022-02-01": {
+    "warmup_bars": 107424,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2022-01-16_2022-02-01": {
+    "warmup_bars": 107424,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2022-02-01_2022-02-16": {
+    "warmup_bars": 109728,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-02-01_2022-02-16": {
+    "warmup_bars": 109728,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-02-16_2022-03-01": {
+    "warmup_bars": 111888,
+    "slice_bars": 1872
+  },
+  "binance_um/ETHUSDT/2022-02-16_2022-03-01": {
+    "warmup_bars": 111888,
+    "slice_bars": 1872
+  },
+  "binance_um/BTCUSDT/2022-03-01_2022-03-16": {
+    "warmup_bars": 113760,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-03-01_2022-03-16": {
+    "warmup_bars": 113760,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-03-16_2022-04-01": {
+    "warmup_bars": 115920,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2022-03-16_2022-04-01": {
+    "warmup_bars": 115920,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2022-04-01_2022-04-16": {
+    "warmup_bars": 118224,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-04-01_2022-04-16": {
+    "warmup_bars": 118224,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-04-16_2022-05-01": {
+    "warmup_bars": 120384,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-04-16_2022-05-01": {
+    "warmup_bars": 120384,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-05-01_2022-05-16": {
+    "warmup_bars": 122544,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-05-01_2022-05-16": {
+    "warmup_bars": 122544,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-05-16_2022-06-01": {
+    "warmup_bars": 124704,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2022-05-16_2022-06-01": {
+    "warmup_bars": 124704,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2022-06-01_2022-06-16": {
+    "warmup_bars": 127008,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-06-01_2022-06-16": {
+    "warmup_bars": 127008,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-06-16_2022-07-01": {
+    "warmup_bars": 129168,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-06-16_2022-07-01": {
+    "warmup_bars": 129168,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-07-01_2022-07-16": {
+    "warmup_bars": 131328,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-07-01_2022-07-16": {
+    "warmup_bars": 131328,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-07-16_2022-08-01": {
+    "warmup_bars": 133488,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2022-07-16_2022-08-01": {
+    "warmup_bars": 133488,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2022-08-01_2022-08-16": {
+    "warmup_bars": 135792,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-08-01_2022-08-16": {
+    "warmup_bars": 135792,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-08-16_2022-09-01": {
+    "warmup_bars": 137952,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2022-08-16_2022-09-01": {
+    "warmup_bars": 137952,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2022-09-01_2022-09-16": {
+    "warmup_bars": 140256,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-09-01_2022-09-16": {
+    "warmup_bars": 140256,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-09-16_2022-10-01": {
+    "warmup_bars": 142416,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-09-16_2022-10-01": {
+    "warmup_bars": 142416,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-10-01_2022-10-16": {
+    "warmup_bars": 144576,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-10-01_2022-10-16": {
+    "warmup_bars": 144576,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-10-16_2022-11-01": {
+    "warmup_bars": 146736,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2022-10-16_2022-11-01": {
+    "warmup_bars": 146736,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2022-11-01_2022-11-16": {
+    "warmup_bars": 149040,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-11-01_2022-11-16": {
+    "warmup_bars": 149040,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-11-16_2022-12-01": {
+    "warmup_bars": 151200,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-11-16_2022-12-01": {
+    "warmup_bars": 151200,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-12-01_2022-12-16": {
+    "warmup_bars": 153360,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2022-12-01_2022-12-16": {
+    "warmup_bars": 153360,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2022-12-16_2023-01-01": {
+    "warmup_bars": 155520,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2022-12-16_2023-01-01": {
+    "warmup_bars": 155520,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2023-01-01_2023-01-16": {
+    "warmup_bars": 157824,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-01-01_2023-01-16": {
+    "warmup_bars": 157824,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-01-16_2023-02-01": {
+    "warmup_bars": 159984,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2023-01-16_2023-02-01": {
+    "warmup_bars": 159984,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2023-02-01_2023-02-16": {
+    "warmup_bars": 162288,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-02-01_2023-02-16": {
+    "warmup_bars": 162288,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-02-16_2023-03-01": {
+    "warmup_bars": 164448,
+    "slice_bars": 1872
+  },
+  "binance_um/ETHUSDT/2023-02-16_2023-03-01": {
+    "warmup_bars": 164448,
+    "slice_bars": 1872
+  },
+  "binance_um/BTCUSDT/2023-03-01_2023-03-16": {
+    "warmup_bars": 166320,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-03-01_2023-03-16": {
+    "warmup_bars": 166320,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-03-16_2023-04-01": {
+    "warmup_bars": 168480,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2023-03-16_2023-04-01": {
+    "warmup_bars": 168480,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2023-04-01_2023-04-16": {
+    "warmup_bars": 170784,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-04-01_2023-04-16": {
+    "warmup_bars": 170784,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-04-16_2023-05-01": {
+    "warmup_bars": 172944,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-04-16_2023-05-01": {
+    "warmup_bars": 172944,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-05-01_2023-05-16": {
+    "warmup_bars": 175104,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-05-01_2023-05-16": {
+    "warmup_bars": 175104,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-05-16_2023-06-01": {
+    "warmup_bars": 177264,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2023-05-16_2023-06-01": {
+    "warmup_bars": 177264,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2023-06-01_2023-06-16": {
+    "warmup_bars": 179568,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-06-01_2023-06-16": {
+    "warmup_bars": 179568,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-06-16_2023-07-01": {
+    "warmup_bars": 181728,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-06-16_2023-07-01": {
+    "warmup_bars": 181728,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-07-01_2023-07-16": {
+    "warmup_bars": 183888,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-07-01_2023-07-16": {
+    "warmup_bars": 183888,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-07-16_2023-08-01": {
+    "warmup_bars": 186048,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2023-07-16_2023-08-01": {
+    "warmup_bars": 186048,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2023-08-01_2023-08-16": {
+    "warmup_bars": 188352,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-08-01_2023-08-16": {
+    "warmup_bars": 188352,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-08-16_2023-09-01": {
+    "warmup_bars": 190512,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2023-08-16_2023-09-01": {
+    "warmup_bars": 190512,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2023-09-01_2023-09-16": {
+    "warmup_bars": 192816,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-09-01_2023-09-16": {
+    "warmup_bars": 192816,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-09-16_2023-10-01": {
+    "warmup_bars": 194976,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-09-16_2023-10-01": {
+    "warmup_bars": 194976,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-10-01_2023-10-16": {
+    "warmup_bars": 197136,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-10-01_2023-10-16": {
+    "warmup_bars": 197136,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-10-16_2023-11-01": {
+    "warmup_bars": 199296,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2023-10-16_2023-11-01": {
+    "warmup_bars": 199296,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2023-11-01_2023-11-16": {
+    "warmup_bars": 201600,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-11-01_2023-11-16": {
+    "warmup_bars": 201600,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-11-16_2023-12-01": {
+    "warmup_bars": 203760,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-11-16_2023-12-01": {
+    "warmup_bars": 203760,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-12-01_2023-12-16": {
+    "warmup_bars": 205920,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2023-12-01_2023-12-16": {
+    "warmup_bars": 205920,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2023-12-16_2024-01-01": {
+    "warmup_bars": 208080,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2023-12-16_2024-01-01": {
+    "warmup_bars": 208080,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2024-01-01_2024-01-16": {
+    "warmup_bars": 210384,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-01-01_2024-01-16": {
+    "warmup_bars": 210384,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-01-16_2024-02-01": {
+    "warmup_bars": 212544,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2024-01-16_2024-02-01": {
+    "warmup_bars": 212544,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2024-02-01_2024-02-16": {
+    "warmup_bars": 214848,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-02-01_2024-02-16": {
+    "warmup_bars": 214848,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-02-16_2024-03-01": {
+    "warmup_bars": 217008,
+    "slice_bars": 2016
+  },
+  "binance_um/ETHUSDT/2024-02-16_2024-03-01": {
+    "warmup_bars": 217008,
+    "slice_bars": 2016
+  },
+  "binance_um/BTCUSDT/2024-03-01_2024-03-16": {
+    "warmup_bars": 219024,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-03-01_2024-03-16": {
+    "warmup_bars": 219024,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-03-16_2024-04-01": {
+    "warmup_bars": 221184,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2024-03-16_2024-04-01": {
+    "warmup_bars": 221184,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2024-04-01_2024-04-16": {
+    "warmup_bars": 223488,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-04-01_2024-04-16": {
+    "warmup_bars": 223488,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-04-16_2024-05-01": {
+    "warmup_bars": 225648,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-04-16_2024-05-01": {
+    "warmup_bars": 225648,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-05-01_2024-05-16": {
+    "warmup_bars": 227808,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-05-01_2024-05-16": {
+    "warmup_bars": 227808,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-05-16_2024-06-01": {
+    "warmup_bars": 229968,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2024-05-16_2024-06-01": {
+    "warmup_bars": 229968,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2024-06-01_2024-06-16": {
+    "warmup_bars": 232272,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-06-01_2024-06-16": {
+    "warmup_bars": 232272,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-06-16_2024-07-01": {
+    "warmup_bars": 234432,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-06-16_2024-07-01": {
+    "warmup_bars": 234432,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-07-01_2024-07-16": {
+    "warmup_bars": 236592,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-07-01_2024-07-16": {
+    "warmup_bars": 236592,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-07-16_2024-08-01": {
+    "warmup_bars": 238752,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2024-07-16_2024-08-01": {
+    "warmup_bars": 238752,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2024-08-01_2024-08-16": {
+    "warmup_bars": 241056,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-08-01_2024-08-16": {
+    "warmup_bars": 241056,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-08-16_2024-09-01": {
+    "warmup_bars": 243216,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2024-08-16_2024-09-01": {
+    "warmup_bars": 243216,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2024-09-01_2024-09-16": {
+    "warmup_bars": 245520,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-09-01_2024-09-16": {
+    "warmup_bars": 245520,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-09-16_2024-10-01": {
+    "warmup_bars": 247680,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-09-16_2024-10-01": {
+    "warmup_bars": 247680,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-10-01_2024-10-16": {
+    "warmup_bars": 249840,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-10-01_2024-10-16": {
+    "warmup_bars": 249840,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-10-16_2024-11-01": {
+    "warmup_bars": 252000,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2024-10-16_2024-11-01": {
+    "warmup_bars": 252000,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2024-11-01_2024-11-16": {
+    "warmup_bars": 254304,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-11-01_2024-11-16": {
+    "warmup_bars": 254304,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-11-16_2024-12-01": {
+    "warmup_bars": 256464,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-11-16_2024-12-01": {
+    "warmup_bars": 256464,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-12-01_2024-12-16": {
+    "warmup_bars": 258624,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2024-12-01_2024-12-16": {
+    "warmup_bars": 258624,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2024-12-16_2025-01-01": {
+    "warmup_bars": 260784,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2024-12-16_2025-01-01": {
+    "warmup_bars": 260784,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2025-01-01_2025-01-16": {
+    "warmup_bars": 263088,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-01-01_2025-01-16": {
+    "warmup_bars": 263088,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-01-16_2025-02-01": {
+    "warmup_bars": 265248,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2025-01-16_2025-02-01": {
+    "warmup_bars": 265248,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2025-02-01_2025-02-16": {
+    "warmup_bars": 267552,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-02-01_2025-02-16": {
+    "warmup_bars": 267552,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-02-16_2025-03-01": {
+    "warmup_bars": 269712,
+    "slice_bars": 1872
+  },
+  "binance_um/ETHUSDT/2025-02-16_2025-03-01": {
+    "warmup_bars": 269712,
+    "slice_bars": 1872
+  },
+  "binance_um/BTCUSDT/2025-03-01_2025-03-16": {
+    "warmup_bars": 271584,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-03-01_2025-03-16": {
+    "warmup_bars": 271584,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-03-16_2025-04-01": {
+    "warmup_bars": 273744,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2025-03-16_2025-04-01": {
+    "warmup_bars": 273744,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2025-04-01_2025-04-16": {
+    "warmup_bars": 276048,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-04-01_2025-04-16": {
+    "warmup_bars": 276048,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-04-16_2025-05-01": {
+    "warmup_bars": 278208,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-04-16_2025-05-01": {
+    "warmup_bars": 278208,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-05-01_2025-05-16": {
+    "warmup_bars": 280368,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-05-01_2025-05-16": {
+    "warmup_bars": 280368,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-05-16_2025-06-01": {
+    "warmup_bars": 282528,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2025-05-16_2025-06-01": {
+    "warmup_bars": 282528,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2025-06-01_2025-06-16": {
+    "warmup_bars": 284832,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-06-01_2025-06-16": {
+    "warmup_bars": 284832,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-06-16_2025-07-01": {
+    "warmup_bars": 286992,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-06-16_2025-07-01": {
+    "warmup_bars": 286992,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-07-01_2025-07-16": {
+    "warmup_bars": 289152,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-07-01_2025-07-16": {
+    "warmup_bars": 289152,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-07-16_2025-08-01": {
+    "warmup_bars": 291312,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2025-07-16_2025-08-01": {
+    "warmup_bars": 291312,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2025-08-01_2025-08-16": {
+    "warmup_bars": 293616,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-08-01_2025-08-16": {
+    "warmup_bars": 293616,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-08-16_2025-09-01": {
+    "warmup_bars": 295776,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2025-08-16_2025-09-01": {
+    "warmup_bars": 295776,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2025-09-01_2025-09-16": {
+    "warmup_bars": 298080,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-09-01_2025-09-16": {
+    "warmup_bars": 298080,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-09-16_2025-10-01": {
+    "warmup_bars": 300240,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-09-16_2025-10-01": {
+    "warmup_bars": 300240,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-10-01_2025-10-16": {
+    "warmup_bars": 302400,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-10-01_2025-10-16": {
+    "warmup_bars": 302400,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-10-16_2025-11-01": {
+    "warmup_bars": 304560,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2025-10-16_2025-11-01": {
+    "warmup_bars": 304560,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2025-11-01_2025-11-16": {
+    "warmup_bars": 306864,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-11-01_2025-11-16": {
+    "warmup_bars": 306864,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-11-16_2025-12-01": {
+    "warmup_bars": 309024,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-11-16_2025-12-01": {
+    "warmup_bars": 309024,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-12-01_2025-12-16": {
+    "warmup_bars": 311184,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2025-12-01_2025-12-16": {
+    "warmup_bars": 311184,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2025-12-16_2026-01-01": {
+    "warmup_bars": 313344,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2025-12-16_2026-01-01": {
+    "warmup_bars": 313344,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2026-01-01_2026-01-16": {
+    "warmup_bars": 315648,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-01-01_2026-01-16": {
+    "warmup_bars": 315648,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-01-16_2026-02-01": {
+    "warmup_bars": 317808,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2026-01-16_2026-02-01": {
+    "warmup_bars": 317808,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2026-02-01_2026-02-16": {
+    "warmup_bars": 320112,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-02-01_2026-02-16": {
+    "warmup_bars": 320112,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-02-16_2026-03-01": {
+    "warmup_bars": 322272,
+    "slice_bars": 1872
+  },
+  "binance_um/ETHUSDT/2026-02-16_2026-03-01": {
+    "warmup_bars": 322272,
+    "slice_bars": 1872
+  },
+  "binance_um/BTCUSDT/2026-03-01_2026-03-16": {
+    "warmup_bars": 324144,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-03-01_2026-03-16": {
+    "warmup_bars": 324144,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-03-16_2026-04-01": {
+    "warmup_bars": 326304,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2026-03-16_2026-04-01": {
+    "warmup_bars": 326304,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2026-04-01_2026-04-16": {
+    "warmup_bars": 328608,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-04-01_2026-04-16": {
+    "warmup_bars": 328608,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-04-16_2026-05-01": {
+    "warmup_bars": 330768,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-04-16_2026-05-01": {
+    "warmup_bars": 330768,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-05-01_2026-05-16": {
+    "warmup_bars": 332928,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-05-01_2026-05-16": {
+    "warmup_bars": 332928,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-05-16_2026-06-01": {
+    "warmup_bars": 335088,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2026-05-16_2026-06-01": {
+    "warmup_bars": 335088,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2026-06-01_2026-06-16": {
+    "warmup_bars": 337392,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-06-01_2026-06-16": {
+    "warmup_bars": 337392,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-06-16_2026-07-01": {
+    "warmup_bars": 339552,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-06-16_2026-07-01": {
+    "warmup_bars": 339552,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-07-01_2026-07-16": {
+    "warmup_bars": 341712,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-07-01_2026-07-16": {
+    "warmup_bars": 341712,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-07-16_2026-08-01": {
+    "warmup_bars": 343872,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2026-07-16_2026-08-01": {
+    "warmup_bars": 343872,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2026-08-01_2026-08-16": {
+    "warmup_bars": 346176,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-08-01_2026-08-16": {
+    "warmup_bars": 346176,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-08-16_2026-09-01": {
+    "warmup_bars": 348336,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2026-08-16_2026-09-01": {
+    "warmup_bars": 348336,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2026-09-01_2026-09-16": {
+    "warmup_bars": 350640,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-09-01_2026-09-16": {
+    "warmup_bars": 350640,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-09-16_2026-10-01": {
+    "warmup_bars": 352800,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-09-16_2026-10-01": {
+    "warmup_bars": 352800,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-10-01_2026-10-16": {
+    "warmup_bars": 354960,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-10-01_2026-10-16": {
+    "warmup_bars": 354960,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-10-16_2026-11-01": {
+    "warmup_bars": 357120,
+    "slice_bars": 2304
+  },
+  "binance_um/ETHUSDT/2026-10-16_2026-11-01": {
+    "warmup_bars": 357120,
+    "slice_bars": 2304
+  },
+  "binance_um/BTCUSDT/2026-11-01_2026-11-16": {
+    "warmup_bars": 359424,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-11-01_2026-11-16": {
+    "warmup_bars": 359424,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-11-16_2026-12-01": {
+    "warmup_bars": 361584,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-11-16_2026-12-01": {
+    "warmup_bars": 361584,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-12-01_2026-12-16": {
+    "warmup_bars": 363744,
+    "slice_bars": 2160
+  },
+  "binance_um/ETHUSDT/2026-12-01_2026-12-16": {
+    "warmup_bars": 363744,
+    "slice_bars": 2160
+  },
+  "binance_um/BTCUSDT/2026-12-16_2027-01-01": {
+    "warmup_bars": 365904,
+    "slice_bars": 1548
+  },
+  "binance_um/ETHUSDT/2026-12-16_2027-01-01": {
+    "warmup_bars": 365904,
+    "slice_bars": 1548
+  },
+  "okx/BTC-USDT-SWAP/2026-01-16_2026-02-01": {
+    "warmup_bars": 2160,
+    "slice_bars": 2304
+  },
+  "okx/ETH-USDT-SWAP/2026-01-16_2026-02-01": {
+    "warmup_bars": 2160,
+    "slice_bars": 2304
+  },
+  "okx/BTC-USDT-SWAP/2026-02-01_2026-02-16": {
+    "warmup_bars": 4464,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-02-01_2026-02-16": {
+    "warmup_bars": 4464,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-02-16_2026-03-01": {
+    "warmup_bars": 6624,
+    "slice_bars": 1872
+  },
+  "okx/ETH-USDT-SWAP/2026-02-16_2026-03-01": {
+    "warmup_bars": 6624,
+    "slice_bars": 1872
+  },
+  "okx/BTC-USDT-SWAP/2026-03-01_2026-03-16": {
+    "warmup_bars": 8496,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-03-01_2026-03-16": {
+    "warmup_bars": 8496,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-03-16_2026-04-01": {
+    "warmup_bars": 10656,
+    "slice_bars": 2304
+  },
+  "okx/ETH-USDT-SWAP/2026-03-16_2026-04-01": {
+    "warmup_bars": 10656,
+    "slice_bars": 2304
+  },
+  "okx/BTC-USDT-SWAP/2026-04-01_2026-04-16": {
+    "warmup_bars": 12960,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-04-01_2026-04-16": {
+    "warmup_bars": 12960,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-04-16_2026-05-01": {
+    "warmup_bars": 15120,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-04-16_2026-05-01": {
+    "warmup_bars": 15120,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-05-01_2026-05-16": {
+    "warmup_bars": 17280,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-05-01_2026-05-16": {
+    "warmup_bars": 17280,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-05-16_2026-06-01": {
+    "warmup_bars": 19440,
+    "slice_bars": 2304
+  },
+  "okx/ETH-USDT-SWAP/2026-05-16_2026-06-01": {
+    "warmup_bars": 19440,
+    "slice_bars": 2304
+  },
+  "okx/BTC-USDT-SWAP/2026-06-01_2026-06-16": {
+    "warmup_bars": 21744,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-06-01_2026-06-16": {
+    "warmup_bars": 21744,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-06-16_2026-07-01": {
+    "warmup_bars": 23904,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-06-16_2026-07-01": {
+    "warmup_bars": 23904,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-07-01_2026-07-16": {
+    "warmup_bars": 26064,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-07-01_2026-07-16": {
+    "warmup_bars": 26064,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-07-16_2026-08-01": {
+    "warmup_bars": 28224,
+    "slice_bars": 2304
+  },
+  "okx/ETH-USDT-SWAP/2026-07-16_2026-08-01": {
+    "warmup_bars": 28224,
+    "slice_bars": 2304
+  },
+  "okx/BTC-USDT-SWAP/2026-08-01_2026-08-16": {
+    "warmup_bars": 30528,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-08-01_2026-08-16": {
+    "warmup_bars": 30528,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-08-16_2026-09-01": {
+    "warmup_bars": 32688,
+    "slice_bars": 2304
+  },
+  "okx/ETH-USDT-SWAP/2026-08-16_2026-09-01": {
+    "warmup_bars": 32688,
+    "slice_bars": 2304
+  },
+  "okx/BTC-USDT-SWAP/2026-09-01_2026-09-16": {
+    "warmup_bars": 34992,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-09-01_2026-09-16": {
+    "warmup_bars": 34992,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-09-16_2026-10-01": {
+    "warmup_bars": 37152,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-09-16_2026-10-01": {
+    "warmup_bars": 37152,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-10-01_2026-10-16": {
+    "warmup_bars": 39312,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-10-01_2026-10-16": {
+    "warmup_bars": 39312,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-10-16_2026-11-01": {
+    "warmup_bars": 41472,
+    "slice_bars": 2304
+  },
+  "okx/ETH-USDT-SWAP/2026-10-16_2026-11-01": {
+    "warmup_bars": 41472,
+    "slice_bars": 2304
+  },
+  "okx/BTC-USDT-SWAP/2026-11-01_2026-11-16": {
+    "warmup_bars": 43776,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-11-01_2026-11-16": {
+    "warmup_bars": 43776,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-11-16_2026-12-01": {
+    "warmup_bars": 45936,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-11-16_2026-12-01": {
+    "warmup_bars": 45936,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-12-01_2026-12-16": {
+    "warmup_bars": 48096,
+    "slice_bars": 2160
+  },
+  "okx/ETH-USDT-SWAP/2026-12-01_2026-12-16": {
+    "warmup_bars": 48096,
+    "slice_bars": 2160
+  },
+  "okx/BTC-USDT-SWAP/2026-12-16_2027-01-01": {
+    "warmup_bars": 50256,
+    "slice_bars": 2016
+  },
+  "okx/ETH-USDT-SWAP/2026-12-16_2027-01-01": {
+    "warmup_bars": 50256,
+    "slice_bars": 2016
+  },
+  "bybit/BTCUSDT/2026-01-16_2026-02-01": {
+    "warmup_bars": 2160,
+    "slice_bars": 2304
+  },
+  "bybit/ETHUSDT/2026-01-16_2026-02-01": {
+    "warmup_bars": 2160,
+    "slice_bars": 2304
+  },
+  "bybit/BTCUSDT/2026-02-01_2026-02-16": {
+    "warmup_bars": 4464,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-02-01_2026-02-16": {
+    "warmup_bars": 4464,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-02-16_2026-03-01": {
+    "warmup_bars": 6624,
+    "slice_bars": 1872
+  },
+  "bybit/ETHUSDT/2026-02-16_2026-03-01": {
+    "warmup_bars": 6624,
+    "slice_bars": 1872
+  },
+  "bybit/BTCUSDT/2026-03-01_2026-03-16": {
+    "warmup_bars": 8496,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-03-01_2026-03-16": {
+    "warmup_bars": 8496,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-03-16_2026-04-01": {
+    "warmup_bars": 10656,
+    "slice_bars": 2304
+  },
+  "bybit/ETHUSDT/2026-03-16_2026-04-01": {
+    "warmup_bars": 10656,
+    "slice_bars": 2304
+  },
+  "bybit/BTCUSDT/2026-04-01_2026-04-16": {
+    "warmup_bars": 12960,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-04-01_2026-04-16": {
+    "warmup_bars": 12960,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-04-16_2026-05-01": {
+    "warmup_bars": 15120,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-04-16_2026-05-01": {
+    "warmup_bars": 15120,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-05-01_2026-05-16": {
+    "warmup_bars": 17280,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-05-01_2026-05-16": {
+    "warmup_bars": 17280,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-05-16_2026-06-01": {
+    "warmup_bars": 19440,
+    "slice_bars": 2304
+  },
+  "bybit/ETHUSDT/2026-05-16_2026-06-01": {
+    "warmup_bars": 19440,
+    "slice_bars": 2304
+  },
+  "bybit/BTCUSDT/2026-06-01_2026-06-16": {
+    "warmup_bars": 21744,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-06-01_2026-06-16": {
+    "warmup_bars": 21744,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-06-16_2026-07-01": {
+    "warmup_bars": 23904,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-06-16_2026-07-01": {
+    "warmup_bars": 23904,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-07-01_2026-07-16": {
+    "warmup_bars": 26064,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-07-01_2026-07-16": {
+    "warmup_bars": 26064,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-07-16_2026-08-01": {
+    "warmup_bars": 28224,
+    "slice_bars": 2304
+  },
+  "bybit/ETHUSDT/2026-07-16_2026-08-01": {
+    "warmup_bars": 28224,
+    "slice_bars": 2304
+  },
+  "bybit/BTCUSDT/2026-08-01_2026-08-16": {
+    "warmup_bars": 30528,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-08-01_2026-08-16": {
+    "warmup_bars": 30528,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-08-16_2026-09-01": {
+    "warmup_bars": 32688,
+    "slice_bars": 2304
+  },
+  "bybit/ETHUSDT/2026-08-16_2026-09-01": {
+    "warmup_bars": 32688,
+    "slice_bars": 2304
+  },
+  "bybit/BTCUSDT/2026-09-01_2026-09-16": {
+    "warmup_bars": 34992,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-09-01_2026-09-16": {
+    "warmup_bars": 34992,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-09-16_2026-10-01": {
+    "warmup_bars": 37152,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-09-16_2026-10-01": {
+    "warmup_bars": 37152,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-10-01_2026-10-16": {
+    "warmup_bars": 39312,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-10-01_2026-10-16": {
+    "warmup_bars": 39312,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-10-16_2026-11-01": {
+    "warmup_bars": 41472,
+    "slice_bars": 2304
+  },
+  "bybit/ETHUSDT/2026-10-16_2026-11-01": {
+    "warmup_bars": 41472,
+    "slice_bars": 2304
+  },
+  "bybit/BTCUSDT/2026-11-01_2026-11-16": {
+    "warmup_bars": 43776,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-11-01_2026-11-16": {
+    "warmup_bars": 43776,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-11-16_2026-12-01": {
+    "warmup_bars": 45936,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-11-16_2026-12-01": {
+    "warmup_bars": 45936,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-12-01_2026-12-16": {
+    "warmup_bars": 48096,
+    "slice_bars": 2160
+  },
+  "bybit/ETHUSDT/2026-12-01_2026-12-16": {
+    "warmup_bars": 48096,
+    "slice_bars": 2160
+  },
+  "bybit/BTCUSDT/2026-12-16_2027-01-01": {
+    "warmup_bars": 50256,
+    "slice_bars": 2016
+  },
+  "bybit/ETHUSDT/2026-12-16_2027-01-01": {
+    "warmup_bars": 50256,
+    "slice_bars": 2016
+  }
+}

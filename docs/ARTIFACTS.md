@@ -164,6 +164,18 @@ side, qty, entry_ts, exit_ts, entry_px, exit_px, gross_pnl, fees, net_pnl, reaso
 | `matrix_v6/data_provenance/` | v6 manifest（66 数据集）/audit/warmup_audit（462 条）快照 |
 | `docs/V6_BEST_RECOMMENDED.md` | V6 全局最佳推荐配置说明（10m/sl250/BTC+ETH/90/short_only/m2；排名、逐切片、备选与风险） |
 
+## 7-quater. v7 产物（`matrix_v7/`）
+
+| 路径 | 内容 |
+|---|---|
+| `matrix_v7/spec/SPEC_V7.md` | v7 规格（10m sl250，BTC+ETH，short_only，m2，min_score 90/95/100，5m 子 bar 成交，半月切片） |
+| `matrix_v7/results/summary_{nautilus,vectorbt}_{binance_um,okx,bybit}.parquet` | 每引擎 639 行（501/69/69） |
+| `matrix_v7/results/trades/{nautilus,vectorbt}/{venue}/{slice}.parquet` | 每引擎 213 个切片交易台账（14,688 笔/引擎 = 3 scores × 4,896） |
+| `matrix_v7/results/compare/` | `summary_combined.parquet`、`venue_summary_score95.csv`、`venue_score_summary.csv`、`venue_year_summary_score95.csv`、`half_month_slices.csv`、`venue_half_summary_score95.csv`、`trade_stats.csv` |
+| `matrix_v7/verify/` | 独立审计报告（PASS）、full_audit_report、ref_sim_v7 与抽查 |
+| `matrix_v7/attribution/` | rea-quant 归因（73 MB / 195 文件）：`rea_quant_summary.{csv,json}`、`run_meta.json`、5 个 ledger、5 个 dissect run（sqlite/html/json）、5m 上下文行情（`market_*`）、脚本；归因摘要亦见 `verify/FINAL_VERIFICATION_REPORT_V7.md` §6.1 |
+| `matrix_v7/engines/`、`matrix_v7/lake/`、`matrix_v7/data_provenance/` | 双引擎源码、数据构建脚本、v7 manifest/audit/warmup 快照 |
+
 ## 8. 已知非代码产物/限制
 
 - 原始 governed 5m/10s parquet 数据不在仓库中；重跑全矩阵需要数据湖

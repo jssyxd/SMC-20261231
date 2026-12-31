@@ -1,0 +1,1078 @@
+{
+  "generated_utc": "2026-12-31T13:34:56.621055+00:00",
+  "runtime_sec": 48.7,
+  "overall": "PASS",
+  "checks_passed": 139,
+  "checks_total": 139,
+  "checks": [
+    {
+      "name": "warmup_audit 426 entries PASS (warmup>=200, slice>0)",
+      "passed": true,
+      "detail": "checked=426, bad=0"
+    },
+    {
+      "name": "warmup_audit matches independent recompute (manifest bounds)",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "governed v7 manifest: 6 10m + 6 5m refs PASS",
+      "passed": true,
+      "detail": "10m 6/6, 5m 6/6"
+    },
+    {
+      "name": "audit_report overall PASS",
+      "passed": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "frozen contract specs match SPEC_V7 section 2 (binance_um BTC prec=2/tick=0.01)",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "manifest slice_counts 167/23/23",
+      "passed": true,
+      "detail": "{'binance_um': 167, 'okx': 23, 'bybit': 23}"
+    },
+    {
+      "name": "binance_um: trades slice files == manifest slices",
+      "passed": true,
+      "detail": "167 files"
+    },
+    {
+      "name": "binance_um: summary columns exact",
+      "passed": true,
+      "detail": "29 cols"
+    },
+    {
+      "name": "binance_um: summary rows == 501",
+      "passed": true,
+      "detail": "501"
+    },
+    {
+      "name": "binance_um: summary nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "binance_um: no duplicate keys",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "binance_um: complete cartesian coverage (slices x min_score)",
+      "passed": true,
+      "detail": "501/501 missing=0 extra=0"
+    },
+    {
+      "name": "binance_um: slice set == manifest slices",
+      "passed": true,
+      "detail": "167 slices"
+    },
+    {
+      "name": "binance_um: labels/domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "binance_um: total_net_pnl == final_equity-5000",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "binance_um: return_pct == total_net_pnl/50",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "binance_um: max_drawdown_pct <= 0",
+      "passed": true,
+      "detail": "max=-2.969412"
+    },
+    {
+      "name": "binance_um: sharpe_annualized finite",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "binance_um: n_open_positions <= 2",
+      "passed": true,
+      "detail": "max=2"
+    },
+    {
+      "name": "binance_um: n_fills == 2*closed + open",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "binance_um: n_orders >= entries",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "binance_um: n_signals >= n_orders",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "binance_um: n_bars == independent union count",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "binance_um: data_start_utc/data_end_utc match recompute",
+      "passed": true,
+      "detail": "start_bad=0 end_bad=0"
+    },
+    {
+      "name": "binance_um: rows_consumed_strategy == warmup+slice per universe",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "binance_um: trades columns exact",
+      "passed": true,
+      "detail": "18 cols"
+    },
+    {
+      "name": "binance_um: trades nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "binance_um: trade symbol domain (base symbols BTC/ETH)",
+      "passed": true,
+      "detail": "['BTC', 'ETH']"
+    },
+    {
+      "name": "binance_um: trade side domain (short_only => all SHORT)",
+      "passed": true,
+      "detail": "['SHORT']"
+    },
+    {
+      "name": "binance_um: trade reason domain",
+      "passed": true,
+      "detail": "['STOP_LOSS', 'TAKE_PROFIT']"
+    },
+    {
+      "name": "binance_um: trade labels/domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "binance_um: trades keys subset of summary keys",
+      "passed": true,
+      "detail": "orphan=0"
+    },
+    {
+      "name": "binance_um: n_trades_closed == trades count",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "binance_um: gross_pnl == sum(trades.gross_pnl)",
+      "passed": true,
+      "detail": "max diff 4.547e-13"
+    },
+    {
+      "name": "binance_um: net_pnl_realized == sum(trades.net_pnl)",
+      "passed": true,
+      "detail": "max diff 2.274e-13"
+    },
+    {
+      "name": "binance_um: fees == closed fees + open entry fees (>=0)",
+      "passed": true,
+      "detail": "min residual=-4.263e-14"
+    },
+    {
+      "name": "binance_um: n_open==0 => fees == trades fees",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "binance_um: win_rate recompute",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "binance_um: profit_factor recompute",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "binance_um: concurrent closed positions <= max_positions",
+      "passed": true,
+      "detail": "violations=0; max_seen=2"
+    },
+    {
+      "name": "binance_um: same-symbol positions non-overlapping",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "binance_um: exit_ts > entry_ts",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "binance_um: provenance entries = 2 strategy + 2 fine = 4",
+      "passed": true,
+      "detail": "2+2"
+    },
+    {
+      "name": "binance_um: provenance manifest_sha256 matches manifest file",
+      "passed": true,
+      "detail": "1b073151fcc76958580202b58d4db2197aa8f99e74c646c768e6b367ed601e89"
+    },
+    {
+      "name": "binance_um: provenance sha/rows/status match manifest & files",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "binance_um: provenance per-slice strategy fed/consumed match recompute",
+      "passed": true,
+      "detail": "bad=0"
+    },
+    {
+      "name": "binance_um: provenance per-slice fine 5m rows in slice window match",
+      "passed": true,
+      "detail": "bad=0"
+    },
+    {
+      "name": "binance_um: summary rows_consumed_fine totals == provenance",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "binance_um: vbt.Portfolio reconciliation (all slices)",
+      "passed": true,
+      "detail": "slices=167 closed vbt=11289 ledger=11289 max_eq=2.30e-07 max_gross=1.73e-12 max_fee=1.78e-15"
+    },
+    {
+      "name": "binance_um: trade-level ledger audit (11289 trades)",
+      "passed": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "okx: trades slice files == manifest slices",
+      "passed": true,
+      "detail": "23 files"
+    },
+    {
+      "name": "okx: summary columns exact",
+      "passed": true,
+      "detail": "29 cols"
+    },
+    {
+      "name": "okx: summary rows == 69",
+      "passed": true,
+      "detail": "69"
+    },
+    {
+      "name": "okx: summary nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "okx: no duplicate keys",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "okx: complete cartesian coverage (slices x min_score)",
+      "passed": true,
+      "detail": "69/69 missing=0 extra=0"
+    },
+    {
+      "name": "okx: slice set == manifest slices",
+      "passed": true,
+      "detail": "23 slices"
+    },
+    {
+      "name": "okx: labels/domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: total_net_pnl == final_equity-5000",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "okx: return_pct == total_net_pnl/50",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "okx: max_drawdown_pct <= 0",
+      "passed": true,
+      "detail": "max=-2.622966"
+    },
+    {
+      "name": "okx: sharpe_annualized finite",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: n_open_positions <= 2",
+      "passed": true,
+      "detail": "max=2"
+    },
+    {
+      "name": "okx: n_fills == 2*closed + open",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: n_orders >= entries",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: n_signals >= n_orders",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: n_bars == independent union count",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: data_start_utc/data_end_utc match recompute",
+      "passed": true,
+      "detail": "start_bad=0 end_bad=0"
+    },
+    {
+      "name": "okx: rows_consumed_strategy == warmup+slice per universe",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: trades columns exact",
+      "passed": true,
+      "detail": "18 cols"
+    },
+    {
+      "name": "okx: trades nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "okx: trade symbol domain (base symbols BTC/ETH)",
+      "passed": true,
+      "detail": "['BTC', 'ETH']"
+    },
+    {
+      "name": "okx: trade side domain (short_only => all SHORT)",
+      "passed": true,
+      "detail": "['SHORT']"
+    },
+    {
+      "name": "okx: trade reason domain",
+      "passed": true,
+      "detail": "['STOP_LOSS', 'TAKE_PROFIT']"
+    },
+    {
+      "name": "okx: trade labels/domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: trades keys subset of summary keys",
+      "passed": true,
+      "detail": "orphan=0"
+    },
+    {
+      "name": "okx: n_trades_closed == trades count",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: gross_pnl == sum(trades.gross_pnl)",
+      "passed": true,
+      "detail": "max diff 2.274e-13"
+    },
+    {
+      "name": "okx: net_pnl_realized == sum(trades.net_pnl)",
+      "passed": true,
+      "detail": "max diff 2.274e-13"
+    },
+    {
+      "name": "okx: fees == closed fees + open entry fees (>=0)",
+      "passed": true,
+      "detail": "min residual=-5.684e-14"
+    },
+    {
+      "name": "okx: n_open==0 => fees == trades fees",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: win_rate recompute",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: profit_factor recompute",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: concurrent closed positions <= max_positions",
+      "passed": true,
+      "detail": "violations=0; max_seen=2"
+    },
+    {
+      "name": "okx: same-symbol positions non-overlapping",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: exit_ts > entry_ts",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "okx: provenance entries = 2 strategy + 2 fine = 4",
+      "passed": true,
+      "detail": "2+2"
+    },
+    {
+      "name": "okx: provenance manifest_sha256 matches manifest file",
+      "passed": true,
+      "detail": "1b073151fcc76958580202b58d4db2197aa8f99e74c646c768e6b367ed601e89"
+    },
+    {
+      "name": "okx: provenance sha/rows/status match manifest & files",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "okx: provenance per-slice strategy fed/consumed match recompute",
+      "passed": true,
+      "detail": "bad=0"
+    },
+    {
+      "name": "okx: provenance per-slice fine 5m rows in slice window match",
+      "passed": true,
+      "detail": "bad=0"
+    },
+    {
+      "name": "okx: summary rows_consumed_fine totals == provenance",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "okx: vbt.Portfolio reconciliation (all slices)",
+      "passed": true,
+      "detail": "slices=23 closed vbt=1659 ledger=1659 max_eq=1.95e-07 max_gross=1.75e-12 max_fee=1.78e-15"
+    },
+    {
+      "name": "okx: trade-level ledger audit (1659 trades)",
+      "passed": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "bybit: trades slice files == manifest slices",
+      "passed": true,
+      "detail": "23 files"
+    },
+    {
+      "name": "bybit: summary columns exact",
+      "passed": true,
+      "detail": "29 cols"
+    },
+    {
+      "name": "bybit: summary rows == 69",
+      "passed": true,
+      "detail": "69"
+    },
+    {
+      "name": "bybit: summary nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "bybit: no duplicate keys",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "bybit: complete cartesian coverage (slices x min_score)",
+      "passed": true,
+      "detail": "69/69 missing=0 extra=0"
+    },
+    {
+      "name": "bybit: slice set == manifest slices",
+      "passed": true,
+      "detail": "23 slices"
+    },
+    {
+      "name": "bybit: labels/domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: total_net_pnl == final_equity-5000",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "bybit: return_pct == total_net_pnl/50",
+      "passed": true,
+      "detail": "max 0.000e+00"
+    },
+    {
+      "name": "bybit: max_drawdown_pct <= 0",
+      "passed": true,
+      "detail": "max=-3.996191"
+    },
+    {
+      "name": "bybit: sharpe_annualized finite",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: n_open_positions <= 2",
+      "passed": true,
+      "detail": "max=2"
+    },
+    {
+      "name": "bybit: n_fills == 2*closed + open",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: n_orders >= entries",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: n_signals >= n_orders",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: n_bars == independent union count",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: data_start_utc/data_end_utc match recompute",
+      "passed": true,
+      "detail": "start_bad=0 end_bad=0"
+    },
+    {
+      "name": "bybit: rows_consumed_strategy == warmup+slice per universe",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: trades columns exact",
+      "passed": true,
+      "detail": "18 cols"
+    },
+    {
+      "name": "bybit: trades nulls == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "bybit: trade symbol domain (base symbols BTC/ETH)",
+      "passed": true,
+      "detail": "['BTC', 'ETH']"
+    },
+    {
+      "name": "bybit: trade side domain (short_only => all SHORT)",
+      "passed": true,
+      "detail": "['SHORT']"
+    },
+    {
+      "name": "bybit: trade reason domain",
+      "passed": true,
+      "detail": "['STOP_LOSS', 'TAKE_PROFIT']"
+    },
+    {
+      "name": "bybit: trade labels/domains",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: trades keys subset of summary keys",
+      "passed": true,
+      "detail": "orphan=0"
+    },
+    {
+      "name": "bybit: n_trades_closed == trades count",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: gross_pnl == sum(trades.gross_pnl)",
+      "passed": true,
+      "detail": "max diff 4.547e-13"
+    },
+    {
+      "name": "bybit: net_pnl_realized == sum(trades.net_pnl)",
+      "passed": true,
+      "detail": "max diff 2.274e-13"
+    },
+    {
+      "name": "bybit: fees == closed fees + open entry fees (>=0)",
+      "passed": true,
+      "detail": "min residual=-2.842e-14"
+    },
+    {
+      "name": "bybit: n_open==0 => fees == trades fees",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: win_rate recompute",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: profit_factor recompute",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: concurrent closed positions <= max_positions",
+      "passed": true,
+      "detail": "violations=0; max_seen=2"
+    },
+    {
+      "name": "bybit: same-symbol positions non-overlapping",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: exit_ts > entry_ts",
+      "passed": true,
+      "detail": "violations=0"
+    },
+    {
+      "name": "bybit: provenance entries = 2 strategy + 2 fine = 4",
+      "passed": true,
+      "detail": "2+2"
+    },
+    {
+      "name": "bybit: provenance manifest_sha256 matches manifest file",
+      "passed": true,
+      "detail": "1b073151fcc76958580202b58d4db2197aa8f99e74c646c768e6b367ed601e89"
+    },
+    {
+      "name": "bybit: provenance sha/rows/status match manifest & files",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "bybit: provenance per-slice strategy fed/consumed match recompute",
+      "passed": true,
+      "detail": "bad=0"
+    },
+    {
+      "name": "bybit: provenance per-slice fine 5m rows in slice window match",
+      "passed": true,
+      "detail": "bad=0"
+    },
+    {
+      "name": "bybit: summary rows_consumed_fine totals == provenance",
+      "passed": true,
+      "detail": "mismatches=0"
+    },
+    {
+      "name": "bybit: vbt.Portfolio reconciliation (all slices)",
+      "passed": true,
+      "detail": "slices=23 closed vbt=1740 ledger=1740 max_eq=2.01e-07 max_gross=1.66e-12 max_fee=1.78e-15"
+    },
+    {
+      "name": "bybit: trade-level ledger audit (1740 trades)",
+      "passed": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "spot checks vs verify/ref_sim_v7 (19 spots: summary+trades)",
+      "passed": true,
+      "detail": "matched 19/19"
+    }
+  ],
+  "recon": {
+    "binance_um": {
+      "max_eq": 2.2969925339566544e-07,
+      "max_gross": 1.7337242752546445e-12,
+      "max_fee": 1.7763568394002505e-15,
+      "n_vbt": 11289,
+      "n_ledger": 11289,
+      "slices": 167
+    },
+    "okx": {
+      "max_eq": 1.9460185285424814e-07,
+      "max_gross": 1.7479351299698465e-12,
+      "max_fee": 1.7763568394002505e-15,
+      "n_vbt": 1659,
+      "n_ledger": 1659,
+      "slices": 23
+    },
+    "bybit": {
+      "max_eq": 2.0115930965403095e-07,
+      "max_gross": 1.6626700016786344e-12,
+      "max_fee": 1.7763568394002505e-15,
+      "n_vbt": 1740,
+      "n_ledger": 1740,
+      "slices": 23
+    }
+  },
+  "trade_audit": {
+    "binance_um": {
+      "n_checked": 11289,
+      "violations": {},
+      "samples": {}
+    },
+    "okx": {
+      "n_checked": 1659,
+      "violations": {},
+      "samples": {}
+    },
+    "bybit": {
+      "n_checked": 1740,
+      "violations": {},
+      "samples": {}
+    }
+  },
+  "spots": [
+    {
+      "exchange": "binance_um",
+      "slice": "2020-01-16_2020-02-01",
+      "min_score": 95,
+      "match": true,
+      "engine_trades": 15,
+      "ref_trades": 15,
+      "engine_final_eq": 4996.800657801998,
+      "ref_final_eq": 4996.800658,
+      "engine_fees": 58.73561219800001,
+      "ref_fees": 58.735612,
+      "engine_signals": 15,
+      "ref_signals": 15,
+      "trades_match": true
+    },
+    {
+      "exchange": "binance_um",
+      "slice": "2020-03-16_2020-04-01",
+      "min_score": 90,
+      "match": true,
+      "engine_trades": 22,
+      "ref_trades": 22,
+      "engine_final_eq": 5289.586664434,
+      "ref_final_eq": 5289.586664,
+      "engine_fees": 45.83515556600001,
+      "ref_fees": 45.835156,
+      "engine_signals": 22,
+      "ref_signals": 22,
+      "trades_match": true
+    },
+    {
+      "exchange": "binance_um",
+      "slice": "2021-11-16_2021-12-01",
+      "min_score": 100,
+      "match": true,
+      "engine_trades": 27,
+      "ref_trades": 27,
+      "engine_final_eq": 4668.391302273001,
+      "ref_final_eq": 4668.391302,
+      "engine_fees": 81.079297727,
+      "ref_fees": 81.079298,
+      "engine_signals": 27,
+      "ref_signals": 27,
+      "trades_match": true
+    },
+    {
+      "exchange": "binance_um",
+      "slice": "2023-06-01_2023-06-16",
+      "min_score": 95,
+      "match": true,
+      "engine_trades": 24,
+      "ref_trades": 24,
+      "engine_final_eq": 4863.172690787003,
+      "ref_final_eq": 4863.172691,
+      "engine_fees": 128.929279213,
+      "ref_fees": 128.929279,
+      "engine_signals": 25,
+      "ref_signals": 25,
+      "trades_match": true
+    },
+    {
+      "exchange": "binance_um",
+      "slice": "2024-03-01_2024-03-16",
+      "min_score": 100,
+      "match": true,
+      "engine_trades": 16,
+      "ref_trades": 16,
+      "engine_final_eq": 4749.230017046001,
+      "ref_final_eq": 4749.230017,
+      "engine_fees": 61.073722954,
+      "ref_fees": 61.073723,
+      "engine_signals": 16,
+      "ref_signals": 16,
+      "trades_match": true
+    },
+    {
+      "exchange": "binance_um",
+      "slice": "2025-01-16_2025-02-01",
+      "min_score": 90,
+      "match": true,
+      "engine_trades": 15,
+      "ref_trades": 15,
+      "engine_final_eq": 4530.4223334399985,
+      "ref_final_eq": 4530.422333,
+      "engine_fees": 46.391606560000014,
+      "ref_fees": 46.391607,
+      "engine_signals": 18,
+      "ref_signals": 18,
+      "trades_match": true
+    },
+    {
+      "exchange": "binance_um",
+      "slice": "2026-11-16_2026-12-01",
+      "min_score": 95,
+      "match": true,
+      "engine_trades": 28,
+      "ref_trades": 28,
+      "engine_final_eq": 5846.761888924,
+      "ref_final_eq": 5846.761889,
+      "engine_fees": 116.52379107600002,
+      "ref_fees": 116.523791,
+      "engine_signals": 29,
+      "ref_signals": 29,
+      "trades_match": true
+    },
+    {
+      "exchange": "binance_um",
+      "slice": "2026-12-16_2027-01-01",
+      "min_score": 100,
+      "match": true,
+      "engine_trades": 10,
+      "ref_trades": 10,
+      "engine_final_eq": 5007.597945984001,
+      "ref_final_eq": 5007.597946,
+      "engine_fees": 43.01467401600001,
+      "ref_fees": 43.014674,
+      "engine_signals": 10,
+      "ref_signals": 10,
+      "trades_match": true
+    },
+    {
+      "exchange": "okx",
+      "slice": "2026-01-16_2026-02-01",
+      "min_score": 95,
+      "match": true,
+      "engine_trades": 34,
+      "ref_trades": 34,
+      "engine_final_eq": 5586.390431000004,
+      "ref_final_eq": 5586.390431,
+      "engine_fees": 154.635569,
+      "ref_fees": 154.635569,
+      "engine_signals": 35,
+      "ref_signals": 35,
+      "trades_match": true
+    },
+    {
+      "exchange": "okx",
+      "slice": "2026-03-01_2026-03-16",
+      "min_score": 100,
+      "match": true,
+      "engine_trades": 27,
+      "ref_trades": 27,
+      "engine_final_eq": 4543.467221899998,
+      "ref_final_eq": 4543.467222,
+      "engine_fees": 97.55877810000003,
+      "ref_fees": 97.558778,
+      "engine_signals": 27,
+      "ref_signals": 27,
+      "trades_match": true
+    },
+    {
+      "exchange": "okx",
+      "slice": "2026-06-16_2026-07-01",
+      "min_score": 90,
+      "match": true,
+      "engine_trades": 25,
+      "ref_trades": 25,
+      "engine_final_eq": 5142.179796000004,
+      "ref_final_eq": 5142.179796,
+      "engine_fees": 112.25720400000006,
+      "ref_fees": 112.257204,
+      "engine_signals": 26,
+      "ref_signals": 26,
+      "trades_match": true
+    },
+    {
+      "exchange": "okx",
+      "slice": "2026-09-01_2026-09-16",
+      "min_score": 90,
+      "match": true,
+      "engine_trades": 27,
+      "ref_trades": 27,
+      "engine_final_eq": 4549.945471099997,
+      "ref_final_eq": 4549.945471,
+      "engine_fees": 123.95852890000003,
+      "ref_fees": 123.958529,
+      "engine_signals": 29,
+      "ref_signals": 29,
+      "trades_match": true
+    },
+    {
+      "exchange": "okx",
+      "slice": "2026-12-16_2027-01-01",
+      "min_score": 100,
+      "match": true,
+      "engine_trades": 15,
+      "ref_trades": 15,
+      "engine_final_eq": 5342.528499699997,
+      "ref_final_eq": 5342.5285,
+      "engine_fees": 69.6145003,
+      "ref_fees": 69.6145,
+      "engine_signals": 15,
+      "ref_signals": 15,
+      "trades_match": true
+    },
+    {
+      "exchange": "bybit",
+      "slice": "2026-01-16_2026-02-01",
+      "min_score": 95,
+      "match": true,
+      "engine_trades": 30,
+      "ref_trades": 30,
+      "engine_final_eq": 5820.395839509994,
+      "ref_final_eq": 5820.39584,
+      "engine_fees": 137.97886049000002,
+      "ref_fees": 137.97886,
+      "engine_signals": 30,
+      "ref_signals": 30,
+      "trades_match": true
+    },
+    {
+      "exchange": "bybit",
+      "slice": "2026-03-16_2026-04-01",
+      "min_score": 90,
+      "match": true,
+      "engine_trades": 37,
+      "ref_trades": 37,
+      "engine_final_eq": 5093.9442977399995,
+      "ref_final_eq": 5093.944298,
+      "engine_fees": 152.70010226000002,
+      "ref_fees": 152.700102,
+      "engine_signals": 37,
+      "ref_signals": 37,
+      "trades_match": true
+    },
+    {
+      "exchange": "bybit",
+      "slice": "2026-06-16_2026-07-01",
+      "min_score": 95,
+      "match": true,
+      "engine_trades": 27,
+      "ref_trades": 27,
+      "engine_final_eq": 5298.810847219997,
+      "ref_final_eq": 5298.810847,
+      "engine_fees": 124.49485277999999,
+      "ref_fees": 124.494853,
+      "engine_signals": 27,
+      "ref_signals": 27,
+      "trades_match": true
+    },
+    {
+      "exchange": "bybit",
+      "slice": "2026-09-01_2026-09-16",
+      "min_score": 100,
+      "match": true,
+      "engine_trades": 28,
+      "ref_trades": 28,
+      "engine_final_eq": 4685.465121799998,
+      "ref_final_eq": 4685.465122,
+      "engine_fees": 124.7694782,
+      "ref_fees": 124.769478,
+      "engine_signals": 28,
+      "ref_signals": 28,
+      "trades_match": true
+    },
+    {
+      "exchange": "bybit",
+      "slice": "2026-11-16_2026-12-01",
+      "min_score": 100,
+      "match": true,
+      "engine_trades": 32,
+      "ref_trades": 32,
+      "engine_final_eq": 5987.910115920001,
+      "ref_final_eq": 5987.910116,
+      "engine_fees": 116.38328408,
+      "ref_fees": 116.383284,
+      "engine_signals": 33,
+      "ref_signals": 33,
+      "trades_match": true
+    },
+    {
+      "exchange": "bybit",
+      "slice": "2026-12-16_2027-01-01",
+      "min_score": 90,
+      "match": true,
+      "engine_trades": 15,
+      "ref_trades": 15,
+      "engine_final_eq": 5171.292847159998,
+      "ref_final_eq": 5171.292847,
+      "engine_fees": 65.99375284000001,
+      "ref_fees": 65.993753,
+      "engine_signals": 15,
+      "ref_signals": 15,
+      "trades_match": true
+    }
+  ],
+  "venues": {
+    "binance_um": {
+      "summary_rows": 501,
+      "trades": 11289,
+      "slices": 167,
+      "signals": 11727,
+      "orders": 11727,
+      "fills": 22761,
+      "closed": 11289,
+      "open_end": 183,
+      "gross_pnl": -1986.9548699999314,
+      "fees": 44194.484880387,
+      "net_realized": -45968.16234600893,
+      "fine_rows": 12081
+    },
+    "okx": {
+      "summary_rows": 69,
+      "trades": 1659,
+      "slices": 23,
+      "signals": 1728,
+      "orders": 1728,
+      "fills": 3333,
+      "closed": 1659,
+      "open_end": 15,
+      "gross_pnl": 12592.152000000002,
+      "fees": 6996.972137700002,
+      "net_realized": 5612.537976300003,
+      "fine_rows": 1794
+    },
+    "bybit": {
+      "summary_rows": 69,
+      "trades": 1740,
+      "slices": 23,
+      "signals": 1812,
+      "orders": 1812,
+      "fills": 3498,
+      "closed": 1740,
+      "open_end": 18,
+      "gross_pnl": 13800.680699999986,
+      "fees": 7468.021980329998,
+      "net_realized": 6356.89572890998,
+      "fine_rows": 1887
+    }
+  }
+}

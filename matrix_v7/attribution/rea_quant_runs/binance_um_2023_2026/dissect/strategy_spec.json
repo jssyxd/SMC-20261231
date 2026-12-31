@@ -1,0 +1,262 @@
+{
+  "archetype": "trend_momentum_breakout",
+  "runner_up_archetype": "passive_wick_ladder",
+  "sizing_law": "inverse_volatility_risk_budget",
+  "execution_mode": "PASSIVE_LIMIT",
+  "exit_slicing": {
+    "uses_twap_clips": false,
+    "median_clips": null,
+    "median_clip_gap_sec": null
+  },
+  "direction_sleeves": {
+    "LONG": {
+      "status": "LOW_CONFIDENCE_DISABLED_IN_HARDENED",
+      "enabled_in_hardened": false,
+      "sample_pos": 0,
+      "fdr_significant_features": 0,
+      "effective_roc_auc": 0.0
+    },
+    "SHORT": {
+      "status": "OBSERVABLE_ACTIVE",
+      "enabled_in_hardened": true,
+      "sample_pos": 2148,
+      "fdr_significant_features": 13,
+      "effective_roc_auc": 0.972
+    }
+  },
+  "entry_filters": [
+    {
+      "feature": "zscore_20",
+      "op": "<=",
+      "threshold": -1.652536,
+      "direction": "SHORT"
+    }
+  ],
+  "best_inferred_entry_rules": [
+    {
+      "direction": "SHORT",
+      "rule": "zscore_20 <= -1.6525",
+      "filter_clauses": [
+        {
+          "feature": "zscore_20",
+          "op": "<=",
+          "threshold": -1.652536,
+          "direction": "SHORT"
+        }
+      ],
+      "clauses": 1,
+      "dev_tp": 818,
+      "dev_pos_total": 1013,
+      "dev_recall": 0.8075,
+      "dev_lift": 8.075,
+      "score": 1.877
+    },
+    {
+      "direction": "SHORT",
+      "rule": "dist_ema20_atr <= -1.4495",
+      "filter_clauses": [
+        {
+          "feature": "dist_ema20_atr",
+          "op": "<=",
+          "threshold": -1.449497,
+          "direction": "SHORT"
+        }
+      ],
+      "clauses": 1,
+      "dev_tp": 760,
+      "dev_pos_total": 1013,
+      "dev_recall": 0.7502,
+      "dev_lift": 7.502,
+      "score": 1.7455
+    },
+    {
+      "direction": "SHORT",
+      "rule": "donchian40_pos <= 0.16546",
+      "filter_clauses": [
+        {
+          "feature": "donchian40_pos",
+          "op": "<=",
+          "threshold": 0.165464,
+          "direction": "SHORT"
+        }
+      ],
+      "clauses": 1,
+      "dev_tp": 655,
+      "dev_pos_total": 1013,
+      "dev_recall": 0.6466,
+      "dev_lift": 6.466,
+      "score": 1.5009
+    }
+  ],
+  "best_inferred_entry_rules_by_direction": {
+    "LONG": [],
+    "SHORT": [
+      {
+        "direction": "SHORT",
+        "rule": "zscore_20 <= -1.6525",
+        "filter_clauses": [
+          {
+            "feature": "zscore_20",
+            "op": "<=",
+            "threshold": -1.652536,
+            "direction": "SHORT"
+          }
+        ],
+        "clauses": 1,
+        "dev_tp": 818,
+        "dev_pos_total": 1013,
+        "dev_recall": 0.8075,
+        "dev_lift": 8.075,
+        "score": 1.877
+      },
+      {
+        "direction": "SHORT",
+        "rule": "dist_ema20_atr <= -1.4495",
+        "filter_clauses": [
+          {
+            "feature": "dist_ema20_atr",
+            "op": "<=",
+            "threshold": -1.449497,
+            "direction": "SHORT"
+          }
+        ],
+        "clauses": 1,
+        "dev_tp": 760,
+        "dev_pos_total": 1013,
+        "dev_recall": 0.7502,
+        "dev_lift": 7.502,
+        "score": 1.7455
+      },
+      {
+        "direction": "SHORT",
+        "rule": "donchian40_pos <= 0.16546",
+        "filter_clauses": [
+          {
+            "feature": "donchian40_pos",
+            "op": "<=",
+            "threshold": 0.165464,
+            "direction": "SHORT"
+          }
+        ],
+        "clauses": 1,
+        "dev_tp": 655,
+        "dev_pos_total": 1013,
+        "dev_recall": 0.6466,
+        "dev_lift": 6.466,
+        "score": 1.5009
+      }
+    ]
+  },
+  "best_inferred_anchor_model": null,
+  "best_inferred_exit_rule": {
+    "rule": "H1_fixed_tp",
+    "calibrated_params": [
+      1.5
+    ],
+    "train_score": 0.2295,
+    "holdout_evaluated": 716,
+    "holdout_triggered": 210,
+    "holdout_joint_60s_1pp": 86,
+    "joint_time_tol_sec": 450.0,
+    "holdout_timing_err_p50_sec": 600.0,
+    "holdout_return_err_p50_pp": 0.551,
+    "holdout_score": 0.2699
+  },
+  "kernel_params": {
+    "passive_wick_ladder": {
+      "near_offset_pct": 1.5,
+      "rung_step_pct": 0.5,
+      "max_rungs": 5,
+      "tp_pct": 1.5,
+      "max_hold_bars": 96,
+      "exit_order_type": "TAKER"
+    },
+    "cross_sectional_rotational": {
+      "top_k_long": 5,
+      "top_k_short": 5,
+      "keep_rank": 8,
+      "hysteresis_buffer": 3,
+      "min_history_days": 30,
+      "gross_leverage": 0.5,
+      "per_leg_stop_pct": 25.0,
+      "target_ann_vol_pct": 10.0,
+      "dd_throttle_pct": 5.0,
+      "rebalance_hour_utc": 10,
+      "factor": "vol_adj_skip14_2",
+      "weighting": "inv_vol"
+    },
+    "asymmetric_cta": {
+      "entry_primitive": "donchian_breakout",
+      "entry_primitive_audit": {
+        "selected": "donchian_breakout",
+        "matched_entries": 2148,
+        "primitives": {
+          "donchian_breakout": {
+            "hits": 1239,
+            "entries": 2148,
+            "hit_rate": 0.5768,
+            "base_rate": 0.0438,
+            "lift": 13.13,
+            "score": 9.972
+          },
+          "ema_trend_pullback": {
+            "hits": 1710,
+            "entries": 2148,
+            "hit_rate": 0.7961,
+            "base_rate": 0.1823,
+            "lift": 4.365,
+            "score": 3.8945
+          },
+          "mean_reversion_zscore": {
+            "hits": 0,
+            "entries": 2148,
+            "hit_rate": 0.0,
+            "base_rate": 0.0544,
+            "lift": 0.0,
+            "score": 0.0
+          },
+          "ema_cross": {
+            "hits": 243,
+            "entries": 2148,
+            "hit_rate": 0.1131,
+            "base_rate": 0.0244,
+            "lift": 4.62,
+            "score": 1.5539
+          }
+        }
+      },
+      "entry_lookback": 20,
+      "init_sl_atr": 2.0,
+      "trail_arm_atr": 1.5,
+      "trail_dist_atr": 2.5,
+      "risk_budget_pct": 1.0,
+      "enable_pyramiding": true,
+      "forbid_averaging_down": true
+    }
+  },
+  "faithful_spec": {
+    "description": "Replicates observed behavior including loose/absent stops and observed leverage.",
+    "enabled_directions": [
+      "SHORT"
+    ],
+    "price_stop_pct": 3.0,
+    "per_position_equity_stop_pct": 1.5,
+    "max_concurrent_positions": 2,
+    "max_gross_leverage": 6.03,
+    "daily_drawdown_halt_pct": null,
+    "max_loss_hold_hours": null
+  },
+  "hardened_spec": {
+    "description": "Production-safe variant enforcing hard stops, daily drawdown circuit breaker, and exposure caps.",
+    "enabled_directions": [
+      "SHORT"
+    ],
+    "price_stop_pct": 3.0,
+    "per_position_equity_stop_pct": 1.5,
+    "max_concurrent_positions": 2,
+    "max_gross_leverage": 3.5,
+    "daily_drawdown_halt_pct": 5.0,
+    "max_loss_hold_hours": 12.0,
+    "reentry_cooldown_after_stop_min": 360
+  }
+}

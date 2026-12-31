@@ -1,0 +1,1 @@
+{"timestamp_utc": "2026-12-31T13:46:28.763132+00:00", "parent_hash": "GENESIS", "trial_name": "dissect:binance_um_2023_2026", "rule_family": "trend_momentum_breakout", "split": "dev", "T": 1456, "sr_native": 0.086385, "skew": 0.0, "kurt_raw": 3.0, "extra": {"n_tourn_trials": 14}, "entry_hash": "70c2931c0afff7167841d1b6"}

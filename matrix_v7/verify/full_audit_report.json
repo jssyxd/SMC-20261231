@@ -1,0 +1,399 @@
+{
+  "nautilus": {
+    "coverage": {
+      "rows": 639,
+      "expected": 639,
+      "missing": 0,
+      "extra": 0,
+      "dups": 0,
+      "null_cells": 0,
+      "rows_by_exchange": {
+        "binance_um": 501,
+        "bybit": 69,
+        "okx": 69
+      },
+      "expected_by_exchange": {
+        "binance_um": 501,
+        "okx": 69,
+        "bybit": 69
+      },
+      "missing_examples": []
+    },
+    "cap": [
+      {
+        "exchange": "binance_um",
+        "configs": 501,
+        "cap_violations": 0,
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "okx",
+        "configs": 69,
+        "cap_violations": 0,
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "bybit",
+        "configs": 69,
+        "cap_violations": 0,
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      }
+    ],
+    "price_checks": [
+      {
+        "exchange": "binance_um",
+        "exit_px_eq_governed_close": "200/200"
+      },
+      {
+        "exchange": "okx",
+        "exit_px_eq_governed_close": "200/200"
+      },
+      {
+        "exchange": "bybit",
+        "exit_px_eq_governed_close": "200/200"
+      }
+    ],
+    "provenance": {
+      "binance_um": {
+        "datasets": 4,
+        "sha_ok": 4,
+        "rows_ok": 4,
+        "expected": 4,
+        "covered": 4,
+        "missing": [],
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 2392152,
+          "fine": 4383510
+        },
+        "issues": []
+      },
+      "okx": {
+        "datasets": 4,
+        "sha_ok": 4,
+        "rows_ok": 4,
+        "expected": 4,
+        "covered": 4,
+        "missing": [],
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 328272,
+          "fine": 601344
+        },
+        "issues": []
+      },
+      "bybit": {
+        "datasets": 4,
+        "sha_ok": 4,
+        "rows_ok": 4,
+        "expected": 4,
+        "covered": 4,
+        "missing": [],
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 328272,
+          "fine": 601344
+        },
+        "issues": []
+      }
+    },
+    "trade_vs_summary": [
+      {
+        "exchange": "binance_um",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.2737367544323206e-13,
+        "gross_max_diff": 4.547473508864641e-13
+      },
+      {
+        "exchange": "okx",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.2737367544323206e-13,
+        "gross_max_diff": 2.2737367544323206e-13
+      },
+      {
+        "exchange": "bybit",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.2737367544323206e-13,
+        "gross_max_diff": 4.547473508864641e-13
+      }
+    ],
+    "ledger_invariants": [
+      {
+        "exchange": "binance_um",
+        "n_trades": 11289,
+        "max_abs_fee_formula_diff": 0.0,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 0.0,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 0.0,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": 0,
+        "exit_ts_alignment_violations": 0,
+        "fine5_touch": {
+          "checked": 11289,
+          "touched": 11289,
+          "missing_fine_ts": 0
+        }
+      },
+      {
+        "exchange": "okx",
+        "n_trades": 1659,
+        "max_abs_fee_formula_diff": 0.0,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 0.0,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 0.0,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": 0,
+        "exit_ts_alignment_violations": 0,
+        "fine5_touch": {
+          "checked": 1659,
+          "touched": 1659,
+          "missing_fine_ts": 0
+        }
+      },
+      {
+        "exchange": "bybit",
+        "n_trades": 1740,
+        "max_abs_fee_formula_diff": 0.0,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 0.0,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 0.0,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": 0,
+        "exit_ts_alignment_violations": 0,
+        "fine5_touch": {
+          "checked": 1740,
+          "touched": 1740,
+          "missing_fine_ts": 0
+        }
+      }
+    ]
+  },
+  "vectorbt": {
+    "coverage": {
+      "rows": 639,
+      "expected": 639,
+      "missing": 0,
+      "extra": 0,
+      "dups": 0,
+      "null_cells": 0,
+      "rows_by_exchange": {
+        "binance_um": 501,
+        "bybit": 69,
+        "okx": 69
+      },
+      "expected_by_exchange": {
+        "binance_um": 501,
+        "okx": 69,
+        "bybit": 69
+      },
+      "missing_examples": []
+    },
+    "cap": [
+      {
+        "exchange": "binance_um",
+        "configs": 501,
+        "cap_violations": 0,
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "okx",
+        "configs": 69,
+        "cap_violations": 0,
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      },
+      {
+        "exchange": "bybit",
+        "configs": 69,
+        "cap_violations": 0,
+        "max_open": 2,
+        "same_symbol_overlap_max": 1,
+        "sample_violations": []
+      }
+    ],
+    "price_checks": [
+      {
+        "exchange": "binance_um",
+        "exit_px_eq_governed_close": "200/200"
+      },
+      {
+        "exchange": "okx",
+        "exit_px_eq_governed_close": "200/200"
+      },
+      {
+        "exchange": "bybit",
+        "exit_px_eq_governed_close": "200/200"
+      }
+    ],
+    "provenance": {
+      "binance_um": {
+        "datasets": 4,
+        "sha_ok": 4,
+        "rows_ok": 4,
+        "expected": 4,
+        "covered": 4,
+        "missing": [],
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 730584,
+          "fine": 1461170
+        },
+        "issues": []
+      },
+      "okx": {
+        "datasets": 4,
+        "sha_ok": 4,
+        "rows_ok": 4,
+        "expected": 4,
+        "covered": 4,
+        "missing": [],
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 100224,
+          "fine": 200448
+        },
+        "issues": []
+      },
+      "bybit": {
+        "datasets": 4,
+        "sha_ok": 4,
+        "rows_ok": 4,
+        "expected": 4,
+        "covered": 4,
+        "missing": [],
+        "manifest_file_sha_ok": true,
+        "rows_consumed": {
+          "strategy": 100224,
+          "fine": 200448
+        },
+        "issues": []
+      }
+    },
+    "trade_vs_summary": [
+      {
+        "exchange": "binance_um",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.2737367544323206e-13,
+        "gross_max_diff": 4.547473508864641e-13
+      },
+      {
+        "exchange": "okx",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.2737367544323206e-13,
+        "gross_max_diff": 2.2737367544323206e-13
+      },
+      {
+        "exchange": "bybit",
+        "n_mismatch": 0,
+        "net_realized_max_diff": 2.2737367544323206e-13,
+        "gross_max_diff": 4.547473508864641e-13
+      }
+    ],
+    "ledger_invariants": [
+      {
+        "exchange": "binance_um",
+        "n_trades": 11289,
+        "max_abs_fee_formula_diff": 0.0,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 0.0,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 5.684341886080802e-14,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": 0,
+        "exit_ts_alignment_violations": 0,
+        "fine5_touch": {
+          "checked": 11289,
+          "touched": 11289,
+          "missing_fine_ts": 0
+        }
+      },
+      {
+        "exchange": "okx",
+        "n_trades": 1659,
+        "max_abs_fee_formula_diff": 1.7763568394002505e-15,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 5.684341886080802e-14,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 5.684341886080802e-14,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": 0,
+        "exit_ts_alignment_violations": 0,
+        "fine5_touch": {
+          "checked": 1659,
+          "touched": 1659,
+          "missing_fine_ts": 0
+        }
+      },
+      {
+        "exchange": "bybit",
+        "n_trades": 1740,
+        "max_abs_fee_formula_diff": 0.0,
+        "fee_formula_violations_1e-5": 0,
+        "max_abs_gross_formula_diff": 0.0,
+        "gross_formula_violations_1e-5": 0,
+        "max_abs_net_eq_gross_minus_fees_diff": 2.842170943040401e-14,
+        "net_identity_violations_1e-5": 0,
+        "entry_ts_alignment_violations": 0,
+        "exit_ts_alignment_violations": 0,
+        "fine5_touch": {
+          "checked": 1740,
+          "touched": 1740,
+          "missing_fine_ts": 0
+        }
+      }
+    ]
+  },
+  "parity": {
+    "compared": 639,
+    "n_trades_closed": {
+      "max_abs_diff": 0.0,
+      "within_tol": 639,
+      "mismatch": 0
+    },
+    "gross_pnl": {
+      "max_abs_diff": 2.2737367544323206e-13,
+      "within_tol": 639,
+      "mismatch": 0
+    },
+    "fees": {
+      "max_abs_diff": 1.4210854715202004e-14,
+      "within_tol": 639,
+      "mismatch": 0
+    },
+    "net_pnl_realized": {
+      "max_abs_diff": 2.8421709430404007e-13,
+      "within_tol": 639,
+      "mismatch": 0
+    },
+    "final_equity": {
+      "max_abs_diff": 0.0,
+      "within_tol": 639,
+      "mismatch": 0
+    },
+    "total_net_pnl": {
+      "max_abs_diff": 0.0,
+      "within_tol": 639,
+      "mismatch": 0
+    },
+    "mismatch_rows": 0
+  },
+  "ledger_sample": {
+    "sampled": 32,
+    "equal": 32,
+    "diff": 0,
+    "order_different": 32,
+    "details": []
+  }
+}
