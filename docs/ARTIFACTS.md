@@ -152,9 +152,10 @@ side, qty, entry_ts, exit_ts, entry_px, exit_px, gross_pnl, fees, net_pnl, reaso
 |---|---|
 | `matrix_v6/spec/SPEC_V6.md` | v6 规格（13 单元 SL/TF 等价性，全天流，无 session） |
 | `matrix_v6/results/summary_{nautilus,vectorbt}_{okx,bybit}.parquet` | 各 17,472 行；每引擎 34,944 行 |
+| `matrix_v6/results/trades/{nautilus,vectorbt}/{okx,bybit}/{slice}.parquet` | 28 个文件 / 58 MB；v6 双引擎全量已平仓交易台账（每引擎 1,136,559 笔：OKX 567,823 + Bybit 568,736；18 列含 `sl_variant`） |
 | `matrix_v6/results/compare/` | `cell_summary.csv`、`arm_summary.csv`、`arm_summary_excl_1m_5m.csv`、`paired_45m_60m_base_vs_sl250.csv`、`per_slice_cell.csv`、`cell_trade_stats.csv`、`summary_combined.parquet` |
 | `matrix_v6/verify/` | 独立审计报告（PASS）、`full_audit_report.json`、ref_sim_v6 与抽查结果 |
-| `matrix_v6/attribution/` | `ATTRIBUTION_V6.md`、`rea_quant_summary.{csv,json}`、`run_meta.json`、归因脚本（完整 137 MB ledgers/rea_quant_runs 保留在原始工作区，不随仓库分发） |
+| `matrix_v6/attribution/` | 完整 rea-quant 归因（137 MB / 614 文件）：`ATTRIBUTION_V6.md`、`rea_quant_summary.{csv,json}`、`run_meta.json`、`ledgers/`（8 个 canonical fill 账本）、`rea_quant_runs/`（8 个 dissect 运行：sqlite/html/json）、`market_{okx,bybit}/`（15m 上下文行情）、归因脚本与日志 |
 | `matrix_v6/engines/` | v6 双引擎源码 |
 | `matrix_v6/lake/` | v6 governed 数据构建脚本（含 15m 补齐与切片边界修复） |
 | `matrix_v6/data_provenance/` | v6 manifest（66 数据集）/audit/warmup_audit（462 条）快照 |

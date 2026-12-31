@@ -1,0 +1,551 @@
+{
+  "fingerprint": {
+    "name": "all_bybit_B",
+    "venue": "canonical",
+    "account_id": "all_bybit_B",
+    "source_sha256": "5652d27fa8d9f22f476235cfc953e5aaa35b1eb3aacd64036519ea9017a7f738",
+    "fills_count": 38000,
+    "positions_count": 19000,
+    "cashflows_count": 0,
+    "window_ms": [
+      1789433530000,
+      1798569900000
+    ],
+    "symbols_count": 1483
+  },
+  "era_slice": null,
+  "universe_audit": {
+    "universe_mode": "ledger_only",
+    "ledger_symbols_count": 1483,
+    "market_symbols_count": 0,
+    "extra_non_ledger_symbols": 0,
+    "survivorship_caveat": null,
+    "warnings": []
+  },
+  "forensics": {
+    "headline": {
+      "total_positions": 19000,
+      "closed_positions": 19000,
+      "partially_closed_positions": 0,
+      "partially_closed_pnl_usd": 0,
+      "total_fills": 38000,
+      "logical_orders_count": 38000,
+      "unique_symbols": 1483,
+      "top_symbols": [
+        [
+          "ETHUSDT_45M_BASE_UETH_S60_LS_M1",
+          61
+        ],
+        [
+          "BTCUSDT_45M_BASE_UBTCETH_S60_LS_M2",
+          58
+        ],
+        [
+          "ETHUSDT_45M_BASE_UBTCETH_S70_LS_M3",
+          57
+        ],
+        [
+          "ETHUSDT_45M_BASE_UETH_S60_LS_M3",
+          56
+        ],
+        [
+          "ETHUSDT_45M_BASE_UBTCETHBNB_S70_LS_M2",
+          55
+        ],
+        [
+          "ETHUSDT_45M_BASE_UETH_S70_LS_M1",
+          52
+        ],
+        [
+          "ETHUSDT_45M_BASE_UBTCETH_S70_LS_M2",
+          52
+        ],
+        [
+          "ETHUSDT_45M_BASE_UBTCETH_S75_LS_M2",
+          51
+        ],
+        [
+          "BTCUSDT_45M_BASE_UBTC_S60_LS_M1",
+          50
+        ],
+        [
+          "ETHUSDT_45M_BASE_UETH_S70_LS_M2",
+          50
+        ]
+      ],
+      "long_count": 4236,
+      "short_count": 14764,
+      "net_pnl_usd": 94375.57,
+      "rebates_and_yield_usd": 0,
+      "rebates_by_type": {},
+      "all_in_net_pnl_usd": 94375.57,
+      "total_fees_usd": 52686.76,
+      "total_funding_usd": 0.0,
+      "carry_pnl_share": 0.0,
+      "carry_dominance_ratio": 0.0,
+      "win_rate": 0.3864,
+      "profit_factor": 1.156,
+      "payoff_ratio": 1.836,
+      "daily_sharpe_ann": 2.119,
+      "active_trading_days": 105,
+      "calendar_days": 106,
+      "max_drawdown_pct": -100.0,
+      "median_hold_sec": 27000.0,
+      "p90_hold_sec": 129600.0,
+      "win_median_hold_sec": 39600.0,
+      "loss_median_hold_sec": 20160.0,
+      "top1_pnl_share": 0.0046,
+      "top2_pnl_share": 0.0092,
+      "top5_pnl_share": 0.023,
+      "pnl_ex_top2_usd": 93503.6,
+      "pyramiding_index_mean_pct": null
+    },
+    "reconciliation": {
+      "status": "reconstructed_from_fills"
+    },
+    "platform_summary": null,
+    "implied_cost_forensics": null,
+    "execution_modes": {
+      "counts": {
+        "PASSIVE_LIMIT": 19000
+      },
+      "covered_positions": 19000,
+      "passive_limit_share": 1.0,
+      "median_maker_ratio": 0.499,
+      "median_fills_per_order": 1.0,
+      "logical_orders_per_day": 359.35,
+      "median_placement_lag_sec": null,
+      "median_limit_resting_lag_sec": null
+    },
+    "clock_regularity": {
+      "sample_n": 19000,
+      "position_distinct_utc_days": 106,
+      "boundary_rates": {
+        "1m_boundary": 0.6798,
+        "5m_boundary": 0.6358,
+        "15m_boundary": 0.6768,
+        "1h_boundary": 0.5545,
+        "4h_boundary": 0.2183,
+        "1d_utc_boundary": 0.0345
+      },
+      "strongest_period": "15m_boundary",
+      "boundary_hit_rate": 0.6768,
+      "boundary_lift": 30.46,
+      "boundary_p_value": 0.0,
+      "boundary_distinct_boundaries": 1519,
+      "rayleigh_best_period": "1h_phase",
+      "rayleigh_R": 0.5165,
+      "rayleigh_p": 0.0,
+      "dominant_utc_phase_hour": 0.016,
+      "phase_hit_rate": 0.5753,
+      "logical_order_count": 38000,
+      "logical_order_distinct_utc_days": 106,
+      "logical_order_rayleigh_R": 0.1317,
+      "logical_order_rayleigh_p": 8.67535080328664e-287,
+      "logical_order_dominant_utc_phase_hour": 14.416,
+      "logical_order_phase_hit_rate": 0.0359,
+      "close_hourly_post_boundary_rate": 0.7106,
+      "close_hourly_lift": 8.53,
+      "tied_order_ms_share": 0.0,
+      "rest_api_burst_share": 0.0,
+      "same_sec_order_burst_share": 0.8899,
+      "clock_score": 0.776
+    },
+    "portfolio_waves": {
+      "multi_symbol_wave_count": 1747,
+      "multi_symbol_wave_share": 0.9762,
+      "median_within_wave_notional_cv": 0.119243,
+      "close_then_open_rotation_share": 0.3984,
+      "fixed_k_mode": 73,
+      "fixed_k_active_days": 106,
+      "fixed_k_concurrency_purity": 0.0283,
+      "correlated_group_count": 0,
+      "correlated_group_sweep_share": 0.0
+    },
+    "structural_regime_shift": {
+      "detected": false,
+      "sample_n": 19000,
+      "split_ts_ms": 1794211200000,
+      "optimal_break_idx": 9477,
+      "optimal_break_ts_ms": 1794211200000,
+      "early_half_n": 9477,
+      "late_half_n": 9523,
+      "early_half_pnl_usd": -2051.44,
+      "late_half_pnl_usd": 96427.01,
+      "median_notional_ratio": 1.58,
+      "long_share_delta": 0.1211,
+      "close_clock_delta": 0.0175,
+      "hold_duration_ratio": 1.19,
+      "universe_jaccard": 0.8739,
+      "bic_gain": 4872.59,
+      "variance_explained": 0.0506,
+      "midpoint_variance_explained": 0.05,
+      "triggers": [],
+      "features_used": [
+        "log_notional",
+        "is_long",
+        "log_hold_sec",
+        "trailing_universe_novelty",
+        "close_hourly_clock"
+      ]
+    },
+    "ladder_and_ticks": {
+      "multi_rung_batches": 0,
+      "testable_3plus_batches": 0,
+      "arithmetic_exact": 0,
+      "arithmetic_with_gaps": 0,
+      "geometric_exact": 0,
+      "coarse_tick_walks": 0,
+      "one_interval": 0,
+      "irregular": 0,
+      "lattice_conformity_ratio": 0.0,
+      "median_step_pct": null,
+      "front_run_10tick_hits": 0,
+      "front_run_10tick_total": 0,
+      "front_run_10tick_rate": 0.0,
+      "front_run_exact_2tick_count": 0,
+      "front_run_exact_2tick_rate": 0.0,
+      "sample_batches": []
+    },
+    "add_direction_audit": {
+      "positions_with_adds": 0,
+      "averaging_down_adds": 0,
+      "pyramid_winning_adds": 0,
+      "flat_price_adds": 0,
+      "directional_adds": 0,
+      "averaging_down_ratio": 0.0,
+      "pyramid_winning_ratio": 0.0
+    },
+    "sizing_law": {
+      "sample_n": 19000,
+      "sizing_basis": "logical_entry_orders",
+      "dominant_sizing_law": "variable_or_volatility_scaled",
+      "median_rung_usd": 3629.06,
+      "median_equity_fraction_pct": 8.3067,
+      "notional_cv": 0.4734,
+      "robust_notional_cv": 0.3773,
+      "equity_fraction_cv": 4.1351,
+      "robust_equity_fraction_cv": 2.3126,
+      "margin_equity_fraction_cv": null,
+      "median_rung0_margin_eq_pct": null,
+      "progressive_ramp_law": null,
+      "progressive_ramp_positions": 0,
+      "inverse_vol_corr": null,
+      "inverse_vol_risk_cv_ratio": null,
+      "discrete_tier_coverage": 0.0,
+      "fixed_base_batches": 0,
+      "tiers": []
+    },
+    "exit_slicing": {
+      "total_close_rows": 19000,
+      "market_close_rows": 19000,
+      "limit_close_rows": 0,
+      "market_close_share": 1.0,
+      "positions_with_3plus_equal_market_clips": 0,
+      "div10_twap_matches": 0,
+      "eligible_pure_market_multi": 0,
+      "median_clips_when_sliced": null,
+      "median_adjacent_market_gap_sec": null,
+      "iqr_adjacent_market_gap_sec": null
+    },
+    "sibling_sync": {
+      "available": false
+    },
+    "concurrency_and_exposure": {
+      "peak_concurrent_positions": 342,
+      "peak_gross_exposure_usd": 1418057.08,
+      "peak_gross_exposure_ts_ms": 1792252890000,
+      "peak_gross_leverage_est": 48.642,
+      "simultaneous_long_short_rate": 0.4718
+    },
+    "mae_mfe": {
+      "enriched_positions": 0,
+      "median_mae_pct": null,
+      "median_mfe_pct": null,
+      "max_mae_pct": null,
+      "underwater_winners_20pct_count": 0,
+      "top_underwater_winners": [],
+      "worst_losses": []
+    }
+  },
+  "markout": {
+    "pre_fill_30s_adverse_impulse_median_pct": null,
+    "pre_fill_5m_aligned_return_median_pct": null,
+    "markout_table": [],
+    "copy_decay": [
+      {
+        "lag_sec": 0,
+        "net_pnl_usd": 94375.57,
+        "matched_base_pnl_usd": 94375.57,
+        "retention": 1.0,
+        "evaluated_n": 19000,
+        "coverage": 1.0
+      }
+    ],
+    "alpha_half_life_sec": null
+  },
+  "decomposition": {
+    "power_tier": "TIER_2_STANDARD",
+    "entry_alpha": {
+      "evaluated_n": 0,
+      "actual_entry_mech_exit_mean_pct": null,
+      "stale_shift_null_mean_pct": null,
+      "entry_alpha_delta_pct": null,
+      "stale_shift_p_value": null,
+      "e_ratio": null
+    },
+    "exit_counterfactuals": [],
+    "sizing_alpha": {
+      "evaluated_n": 19000,
+      "spearman_size_return_rho": 0.149,
+      "spearman_p_value": 0.0,
+      "actual_weighted_return_sum": -50.3589,
+      "equal_notional_return_sum": 139.8618,
+      "sizing_cov_delta": -190.2206,
+      "size_permutation_p_value": 1.0
+    },
+    "beta_and_carry": {
+      "carry_pnl_share": 0.0,
+      "benchmark_symbol": null,
+      "market_beta": null,
+      "alpha_ann_pct": null
+    },
+    "kill_switches": []
+  },
+  "botness": {
+    "bot_score": 56.1,
+    "verdict": "CONFIRMED_SYSTEMATIC_BOT",
+    "scoring_mode": "FULL_ORDER_TAPE",
+    "evidence_breakdown": {
+      "clock_and_batch_timing": 22.1,
+      "passive_execution_discipline": 20.0,
+      "lattice_and_tick_precision": 0.0,
+      "deterministic_sizing_law": 0.0,
+      "exit_slicing_twap": 0.0,
+      "cross_account_or_portfolio_sync": 14.0,
+      "statistical_systematic_signal": 0.0
+    },
+    "warnings": [],
+    "primary_archetype": "cross_sectional_stat_arb",
+    "runner_up_archetype": "trend_momentum_breakout",
+    "primary_confidence": 0.512,
+    "archetype_mix": {
+      "cross_sectional_stat_arb": 0.512,
+      "trend_momentum_breakout": 0.315,
+      "passive_wick_ladder": 0.155
+    },
+    "sleeves": [
+      {
+        "sleeve": "Alt_or_Other_SHORT",
+        "positions": 14764,
+        "wins": 6088,
+        "losses": 8676,
+        "win_rate": 0.4124,
+        "net_pnl_usd": 147266.64,
+        "pnl_share": 1.5604,
+        "unique_symbols": 1464
+      },
+      {
+        "sleeve": "Alt_or_Other_LONG",
+        "positions": 4236,
+        "wins": 1253,
+        "losses": 2983,
+        "win_rate": 0.2958,
+        "net_pnl_usd": -52891.07,
+        "pnl_share": -0.5604,
+        "unique_symbols": 653
+      }
+    ],
+    "portfolio_style": "market_neutral_ls"
+  },
+  "observability": {
+    "verdict": "NO_OHLCV_DATA",
+    "reason": "No local OHLCV market bars available to evaluate observable feature lift.",
+    "long": null,
+    "short": null,
+    "direction_sleeves": {},
+    "sub_bar_blind_spot": {
+      "triggered": false,
+      "excluded_truncated_positions": 0
+    },
+    "microstructure_spread_capture_unreplicable": false,
+    "microstructure_gate": {
+      "triggered": false
+    },
+    "excluded_low_coverage_features": [],
+    "warnings": []
+  },
+  "feasibility": {
+    "tier": "MEDIUM_NEEDS_TICK_DATA",
+    "traffic_light": "YELLOW",
+    "requires_user_confirmation": true,
+    "barrier_codes": [
+      "MISSING_REQUIRED_DATA"
+    ],
+    "barriers": [
+      {
+        "code": "MISSING_REQUIRED_DATA",
+        "severity": "WARNING",
+        "metric_evidence": "NO_OHLCV_DATA; market_coverage_pct=0.0%<50%",
+        "free_data_option": "rea-quant fetch-market <ledger_dir> --tf 1m --context-tfs 1h,4h,1d --include-funding --cutoff-utc <ISO> (~20-150 MB)",
+        "infra_requirement": "Complete local OHLCV + funding/mark bars aligned strictly `< cutoff_utc`.",
+        "user_action": "Pause before guessing rules: fetch missing local OHLCV market data via `rea-quant fetch-market`, or ask the user to supply local market bars if venue download is blocked."
+      }
+    ],
+    "recommended_next_action": "PAUSE & ASK USER (MISSING_REQUIRED_DATA): Confirm required free market/tick data download (disk & time cost) or latency/tail-risk tolerance before proceeding to replication.",
+    "metrics_snapshot": {
+      "closed_positions": 19000,
+      "excluded_truncated_positions": 0,
+      "median_hold_sec": 27000.0,
+      "pct_hold_lt_60s": 0.0,
+      "maker_share": 0.499,
+      "market_coverage_pct": 0.0,
+      "no_ohlcv_data": true,
+      "venue": "canonical",
+      "net_fee_usd": 52686.759,
+      "total_rebate_usd": 0.0,
+      "rebate_share_of_pnl": 0.0,
+      "microstructure_spread_capture_unreplicable": false,
+      "sub_bar_execution_blind_spot": false,
+      "survivorship_warning": false
+    }
+  },
+  "entry_reverse": {
+    "status": "COMPLETED",
+    "sparse_candidate_rules": [],
+    "passive_anchor_tournament": {
+      "applicable": false,
+      "batches": 0
+    },
+    "direction_sleeves": {}
+  },
+  "exit_reverse": {
+    "status": "NO_OR_LIMITED_OHLCV",
+    "train_n": 0,
+    "holdout_n": 0,
+    "winner": null,
+    "tournament": [],
+    "stop_loss_audit": {
+      "applicable": false,
+      "total_losses": 11659,
+      "loss_count": 0
+    },
+    "dual_spec": {
+      "archetype": "cross_sectional_stat_arb",
+      "runner_up_archetype": "trend_momentum_breakout",
+      "sizing_law": "variable_or_volatility_scaled",
+      "execution_mode": "PASSIVE_LIMIT",
+      "exit_slicing": {
+        "uses_twap_clips": false,
+        "median_clips": null,
+        "median_clip_gap_sec": null
+      },
+      "direction_sleeves": {},
+      "entry_filters": [],
+      "best_inferred_entry_rules": [],
+      "best_inferred_entry_rules_by_direction": {
+        "LONG": [],
+        "SHORT": []
+      },
+      "best_inferred_anchor_model": null,
+      "best_inferred_exit_rule": null,
+      "kernel_params": {
+        "passive_wick_ladder": {
+          "near_offset_pct": 1.5,
+          "rung_step_pct": 0.5,
+          "max_rungs": 5,
+          "tp_pct": 2.4982,
+          "max_hold_bars": 1350,
+          "exit_order_type": "TAKER"
+        },
+        "cross_sectional_rotational": {
+          "top_k_long": 73,
+          "top_k_short": 73,
+          "keep_rank": 117,
+          "hysteresis_buffer": 44,
+          "min_history_days": 30,
+          "gross_leverage": 0.5,
+          "per_leg_stop_pct": 25.0,
+          "target_ann_vol_pct": 10.0,
+          "dd_throttle_pct": 5.0,
+          "rebalance_hour_utc": 0,
+          "factor": "vol_adj_skip14_2",
+          "weighting": "inv_vol"
+        },
+        "asymmetric_cta": {
+          "entry_primitive": "donchian_breakout",
+          "entry_primitive_audit": {
+            "selected": "donchian_breakout",
+            "matched_entries": 0,
+            "primitives": {}
+          },
+          "entry_lookback": 20,
+          "init_sl_atr": 2.0,
+          "trail_arm_atr": 1.5,
+          "trail_dist_atr": 2.5,
+          "risk_budget_pct": 1.0,
+          "enable_pyramiding": true,
+          "forbid_averaging_down": true
+        }
+      },
+      "faithful_spec": {
+        "description": "Replicates observed behavior including loose/absent stops and observed leverage.",
+        "enabled_directions": [
+          "LONG",
+          "SHORT"
+        ],
+        "price_stop_pct": 30.0,
+        "per_position_equity_stop_pct": 15.0,
+        "max_concurrent_positions": 342,
+        "max_gross_leverage": 48.64,
+        "daily_drawdown_halt_pct": null,
+        "max_loss_hold_hours": null
+      },
+      "hardened_spec": {
+        "description": "Production-safe variant enforcing hard stops, daily drawdown circuit breaker, and exposure caps.",
+        "enabled_directions": [
+          "LONG",
+          "SHORT"
+        ],
+        "price_stop_pct": 16.5,
+        "per_position_equity_stop_pct": 4.0,
+        "max_concurrent_positions": 15,
+        "max_gross_leverage": 3.5,
+        "daily_drawdown_halt_pct": 5.0,
+        "max_loss_hold_hours": 72.0,
+        "reentry_cooldown_after_stop_min": 360
+      }
+    }
+  },
+  "dsr": {
+    "status": "OK",
+    "T": 106,
+    "rf_annual_pct": 4.0,
+    "sr_native": 0.11089,
+    "sr_ann_365": 2.118,
+    "skewness": 10.1905,
+    "kurtosis_raw": 107.4976,
+    "lag1_autocorr": -0.0084,
+    "n_eff_trials": 1.0,
+    "sr_star_hurdle": 0.0,
+    "dsr_iid": 0.9947,
+    "dsr_hac": 0.9961,
+    "dsr_conservative": 0.9947,
+    "min_trl_iid_periods": 44.4,
+    "min_trl_hac_periods": 44.4,
+    "min_trl_periods": 44.4,
+    "closed_roundtrips": null,
+    "min_roundtrips_required": 10,
+    "insufficient_trades_guard": false,
+    "underpowered_track_record": false
+  },
+  "readers": [
+    "tools"
+  ],
+  "unresolved": [
+    "Canceled/unfilled resting orders and original submitted limit prices are unobserved in executed-fill exports.",
+    "Entry observability ceiling verdict: NO_OHLCV_DATA (No local OHLCV market bars available to evaluate observable feature lift.).",
+    "No local OHLCV market data supplied; MAE/MFE, markouts, and entry/exit tournaments require market bars.",
+    "Off-venue/cross-exchange spot or option hedges are unobservable from a single-venue ledger."
+  ]
+}

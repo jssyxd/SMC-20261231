@@ -1,0 +1,126 @@
+[
+  {
+    "name": "all_okx_A",
+    "trades": 19000,
+    "fills": 38000,
+    "net_pnl_sum": -12960.930700440163,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\ledgers\\all_okx_A.csv"
+  },
+  {
+    "name": "best_okx_A",
+    "trades": 158,
+    "fills": 316,
+    "net_pnl_sum": 2957.929729199992,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\ledgers\\best_okx_A.csv",
+    "best_config": {
+      "timeframe": "10m",
+      "sl_variant": "sl250",
+      "universe": "BTC+ETH",
+      "min_score": 95,
+      "direction": "short_only",
+      "entry_mode": "m2_limit_close"
+    },
+    "slices": [
+      "2026-09-15_2026-09-30",
+      "2026-10-01_2026-10-15",
+      "2026-10-16_2026-10-31",
+      "2026-11-01_2026-11-15",
+      "2026-11-16_2026-11-30",
+      "2026-12-01_2026-12-15",
+      "2026-12-16_2026-12-30"
+    ]
+  },
+  {
+    "name": "all_okx_B",
+    "trades": 19000,
+    "fills": 38000,
+    "net_pnl_sum": 91345.64303270014,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\ledgers\\all_okx_B.csv"
+  },
+  {
+    "name": "best_okx_B",
+    "trades": 200,
+    "fills": 400,
+    "net_pnl_sum": 2298.958421029995,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\ledgers\\best_okx_B.csv",
+    "best_config": {
+      "timeframe": "45m",
+      "sl_variant": "base",
+      "universe": "BTC+ETH+BNB",
+      "min_score": 75,
+      "direction": "short_only",
+      "entry_mode": "m1_existing"
+    },
+    "slices": [
+      "2026-09-15_2026-09-30",
+      "2026-10-01_2026-10-15",
+      "2026-10-16_2026-10-31",
+      "2026-11-01_2026-11-15",
+      "2026-11-16_2026-11-30",
+      "2026-12-01_2026-12-15",
+      "2026-12-16_2026-12-30"
+    ]
+  },
+  {
+    "name": "all_bybit_A",
+    "trades": 19000,
+    "fills": 38000,
+    "net_pnl_sum": -4270.4340205099,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\ledgers\\all_bybit_A.csv"
+  },
+  {
+    "name": "best_bybit_A",
+    "trades": 158,
+    "fills": 316,
+    "net_pnl_sum": 3075.6482697099937,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\ledgers\\best_bybit_A.csv",
+    "best_config": {
+      "timeframe": "10m",
+      "sl_variant": "sl250",
+      "universe": "BTC+ETH",
+      "min_score": 100,
+      "direction": "short_only",
+      "entry_mode": "m1_existing"
+    },
+    "slices": [
+      "2026-09-15_2026-09-30",
+      "2026-10-01_2026-10-15",
+      "2026-10-16_2026-10-31",
+      "2026-11-01_2026-11-15",
+      "2026-11-16_2026-11-30",
+      "2026-12-01_2026-12-15",
+      "2026-12-16_2026-12-30"
+    ]
+  },
+  {
+    "name": "all_bybit_B",
+    "trades": 19000,
+    "fills": 38000,
+    "net_pnl_sum": 94375.57144202985,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\ledgers\\all_bybit_B.csv"
+  },
+  {
+    "name": "best_bybit_B",
+    "trades": 196,
+    "fills": 392,
+    "net_pnl_sum": 2327.7097073300033,
+    "path": "D:\\Users\\da\\Downloads\\strategy-main (1)\\strategy-main\\001_smc_matrix_v2\\matrix_v6_20260915\\attribution\\ledgers\\best_bybit_B.csv",
+    "best_config": {
+      "timeframe": "60m",
+      "sl_variant": "base",
+      "universe": "BTC+ETH+BNB",
+      "min_score": 60,
+      "direction": "short_only",
+      "entry_mode": "m3_limit_0.1atr"
+    },
+    "slices": [
+      "2026-09-15_2026-09-30",
+      "2026-10-01_2026-10-15",
+      "2026-10-16_2026-10-31",
+      "2026-11-01_2026-11-15",
+      "2026-11-16_2026-11-30",
+      "2026-12-01_2026-12-15",
+      "2026-12-16_2026-12-30"
+    ]
+  }
+]

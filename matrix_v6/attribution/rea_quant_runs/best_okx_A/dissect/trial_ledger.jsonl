@@ -1,0 +1,1 @@
+{"timestamp_utc": "2026-12-30T19:17:37.418025+00:00", "parent_hash": "GENESIS", "trial_name": "dissect:best_okx_A", "rule_family": "trend_momentum_breakout", "split": "dev", "T": 105, "sr_native": 0.245375, "skew": 0.0, "kurt_raw": 3.0, "extra": {"n_tourn_trials": 11}, "entry_hash": "2bba91028c1c700f0d0d8e44"}

@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>best_okx_A — rea-quant v0.7.0</title>
+<style>
+  :root, :root[data-theme="light"] {
+    --bg:#FAF8F4; --surface:#FFFFFF; --surface-alt:#F3EFE6; --border:#E5DFD3; --border-strong:#CFC6B4;
+    --ink:#18181B; --muted:#64615B; --pos:#0F766E; --pos-bg:rgba(15,118,110,0.09);
+    --neg:#BE123C; --neg-bg:rgba(190,18,60,0.08); --warn:#B45309; --warn-bg:rgba(180,83,9,0.09);
+    --accent:#1D4ED8; --accent-bg:rgba(29,78,216,0.08); --gold:#B45309; --gold-line:#D97706;
+    --code:#EFECE4; --shadow:0 1px 2px rgba(24,24,27,0.04), 0 6px 20px rgba(24,24,27,0.03);
+    --warm-band:rgba(180,83,9,0.09); --cash-band:rgba(100,116,139,0.09); --tip-bg:#18181B; --tip-ink:#FAF8F4;
+  }
+  :root[data-theme="dark"] {
+    --bg:#0A0D12; --surface:#111620; --surface-alt:#171E2B; --border:#232D3F; --border-strong:#334155;
+    --ink:#F1F5F9; --muted:#94A3B8; --pos:#34D399; --pos-bg:rgba(52,211,153,0.12);
+    --neg:#FB7185; --neg-bg:rgba(251,113,133,0.12); --warn:#FBBF24; --warn-bg:rgba(251,191,36,0.12);
+    --accent:#38BDF8; --accent-bg:rgba(56,189,248,0.12); --gold:#FBBF24; --gold-line:#F59E0B;
+    --code:#1B2433; --shadow:0 4px 20px rgba(0,0,0,0.35);
+    --warm-band:rgba(251,191,36,0.11); --cash-band:rgba(148,163,184,0.10); --tip-bg:#0F172A; --tip-ink:#F8FAFC;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Segoe UI",Roboto,sans-serif; line-height:1.55; -webkit-font-smoothing:antialiased; }
+  code, pre, .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; font-variant-numeric:tabular-nums; }
+  code { background:var(--code); padding:1px 6px; border-radius:4px; font-size:0.86em; }
+  .wrap { max-width:1320px; margin:0 auto; padding:20px 22px 64px; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:1px solid var(--border); padding-bottom:12px; margin-bottom:18px; }
+  .brand { display:flex; align-items:center; gap:12px; font-size:12px; letter-spacing:1.4px; color:var(--muted); font-weight:700; text-transform:uppercase; }
+  .back-link { color:var(--accent); text-decoration:none; font-weight:600; font-size:13px; letter-spacing:0; text-transform:none; padding:4px 10px; border-radius:6px; background:var(--accent-bg); white-space:nowrap; flex-shrink:0; }
+  .back-link:hover { text-decoration:underline; }
+  .nowrap { white-space:nowrap; }
+  .btn { background:var(--surface); color:var(--ink); border:1px solid var(--border-strong); padding:6px 13px; border-radius:8px; cursor:pointer; font-size:12.5px; font-weight:600; transition:border-color 0.15s; }
+  .btn:hover { border-color:var(--accent); }
+  .btn-guide { background:var(--accent-bg); color:var(--accent); border-color:var(--accent); }
+  .verdict-hero { display:grid; grid-template-columns:1fr auto; gap:18px; align-items:center; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px 24px; margin-bottom:16px; box-shadow:var(--shadow); }
+  .verdict-hero h1 { margin:0 0 8px; font-size:24px; line-height:1.25; letter-spacing:-0.01em; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .chip { font-size:11.5px; padding:2px 9px; border-radius:999px; background:var(--surface-alt); border:1px solid var(--border); color:var(--muted); font-weight:600; }
+  .chip-mono { font-family:ui-monospace,monospace; }
+  .verdict-badges { display:flex; gap:10px; align-items:stretch; flex-wrap:wrap; }
+  .light-pill { display:inline-flex; align-items:center; gap:6px; padding:8px 14px; border-radius:10px; font-weight:800; font-size:12px; letter-spacing:0.6px; border:1.5px solid; }
+  .light-green { color:var(--pos); background:var(--pos-bg); border-color:var(--pos); }
+  .light-yellow { color:var(--warn); background:var(--warn-bg); border-color:var(--warn); }
+  .light-red { color:var(--neg); background:var(--neg-bg); border-color:var(--neg); }
+  .light-black { color:var(--ink); background:var(--surface-alt); border-color:var(--ink); }
+  .light-muted { color:var(--muted); background:var(--surface-alt); border-color:var(--border-strong); }
+  .seal { padding:8px 16px; border-radius:10px; border:2px solid; text-align:center; min-width:155px; }
+  .seal-main { font-size:14px; font-weight:800; letter-spacing:0.6px; }
+  .seal-sub { font-size:10.5px; font-family:ui-monospace,monospace; opacity:0.85; margin-top:2px; }
+  .seal-pos { border-color:var(--pos); color:var(--pos); background:var(--pos-bg); }
+  .seal-warn { border-color:var(--warn); color:var(--warn); background:var(--warn-bg); }
+  .seal-neg { border-color:var(--neg); color:var(--neg); background:var(--neg-bg); }
+  .seal-accent { border-color:var(--accent); color:var(--accent); background:var(--accent-bg); }
+  .seal-red { border-color:var(--neg); color:var(--neg); background:var(--neg-bg); }
+  .seal-black { border-color:var(--ink); color:var(--ink); background:var(--surface-alt); }
+  .seal-muted { border-color:var(--border-strong); color:var(--muted); background:var(--surface-alt); }
+  .callout { padding:10px 14px; border-radius:10px; margin-bottom:10px; font-size:13px; border:1px solid; }
+  .callout-warn { border-color:var(--warn); background:var(--warn-bg); }
+  .callout-alert { border-color:var(--neg); background:var(--neg-bg); }
+  .callout-ok { border-color:var(--pos); background:var(--pos-bg); }
+  .warn-code { font-weight:700; margin-right:6px; }
+  .kpis { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px; margin-bottom:16px; }
+  .kpi { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow); min-width:0; }
+  .kpi-lbl { font-size:11.5px; color:var(--muted); font-weight:700; }
+  .kpi-val { font-size:24px; font-weight:800; font-family:ui-monospace,monospace; font-variant-numeric:tabular-nums; margin-top:5px; line-height:1.18; white-space:nowrap; }
+  .kpi-mini { font-size:12px; font-weight:600; color:var(--muted); margin-left:4px; }
+  .kpi-sub { font-size:11.5px; color:var(--muted); margin-top:6px; font-variant-numeric:tabular-nums; line-height:1.45; }
+  .pos { color:var(--pos); } .neg { color:var(--neg); } .warn { color:var(--warn); } .muted { color:var(--muted); }
+  .small { font-size:12px; }
+  .panel { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:18px 20px; margin-bottom:16px; box-shadow:var(--shadow); min-width:0; }
+  .panel td, .panel li, .stop-rationale { overflow-wrap:anywhere; word-break:break-word; }
+  .panel-head { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px; }
+  .panel h2 { margin:0; font-size:15.5px; font-weight:750; }
+  .panel h2 .sub { font-weight:500; font-size:12px; color:var(--muted); margin-left:6px; }
+  .sec-h { font-size:12.5px; color:var(--muted); letter-spacing:0.4px; margin:14px 0 6px; }
+  .sec-h:first-of-type { margin-top:4px; }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(440px,1fr)); gap:16px; align-items:start; }
+  .grid2 > * { min-width:0; }
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .seg-group { display:inline-flex; background:var(--surface-alt); border:1px solid var(--border); border-radius:8px; padding:2px; }
+  .seg { background:transparent; border:none; color:var(--muted); padding:5px 10px; border-radius:6px; font-size:12px; font-weight:600; cursor:pointer; }
+  .seg.active { background:var(--surface); color:var(--ink); box-shadow:0 1px 2px rgba(0,0,0,0.08); }
+  .seg:disabled { opacity:0.4; cursor:not-allowed; }
+  .chk { display:inline-flex; align-items:center; gap:5px; font-size:12px; color:var(--muted); cursor:pointer; user-select:none; }
+  .chart-stage { position:relative; width:100%; }
+  .hi-canvas { width:100%; display:block; cursor:crosshair; }
+  .crosshair-tip { position:absolute; pointer-events:none; background:var(--tip-bg); color:var(--tip-ink); border:1px solid var(--border-strong); padding:9px 12px; border-radius:9px; font-size:11.5px; font-family:ui-monospace,monospace; line-height:1.5; box-shadow:0 8px 24px rgba(0,0,0,0.26); z-index:20; min-width:215px; }
+  .legend-bar { display:flex; flex-wrap:wrap; gap:14px; font-size:11.5px; color:var(--muted); margin-top:10px; padding-top:8px; border-top:1px solid var(--border); }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:5px; vertical-align:-1px; }
+  .dot-strat { background:var(--pos); } .dot-btc { background:var(--muted); border:1px dashed var(--ink); }
+  .dot-gold { background:var(--gold-line); } .dot-vir { background:var(--pos-bg); border:1px solid var(--pos); }
+  .dot-warm { background:var(--warm-band); border:1px solid var(--warn); }
+  .dot-cash { background:var(--cash-band); border:1px solid var(--muted); }
+  .table-wrap { overflow-x:auto; max-width:100%; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; font-variant-numeric:tabular-nums; }
+  th, td { text-align:left; padding:8px 8px; border-bottom:1px solid var(--border); vertical-align:middle; }
+  th { color:var(--muted); font-size:11px; background:var(--surface-alt); font-weight:700; white-space:nowrap; }
+  .tape-tbl th, .tape-tbl td { padding:7px 6px; font-size:11.8px; white-space:nowrap; }
+  th.num, td.num { text-align:right; }
+  tbody tr:hover { background:var(--surface-alt); }
+  .clean-list { margin:0; padding-left:18px; font-size:13px; }
+  .clean-list li { margin-bottom:5px; }
+  .details-sum { cursor:pointer; font-size:12.5px; font-weight:600; color:var(--accent); }
+  .code-box { background:var(--surface-alt); border:1px solid var(--border); border-radius:8px; padding:12px; font-size:11.5px; overflow-x:auto; max-height:300px; }
+  #qHeatmapWrap { overflow-x:auto; }
+  .qgrid { display:grid; grid-template-columns:80px repeat(4, 1fr); gap:6px; align-items:stretch; min-width:520px; }
+  .qhdr { font-size:11px; font-weight:700; color:var(--muted); text-align:center; padding:6px; background:var(--surface-alt); border-radius:6px; }
+  .qyr { font-weight:800; font-family:ui-monospace,monospace; display:flex; align-items:center; justify-content:center; background:var(--surface-alt); border-radius:6px; font-size:13px; }
+  .qcell { border-radius:8px; padding:9px 10px; border:1px solid var(--border); text-align:center; font-variant-numeric:tabular-nums; }
+  .qcell .qroi { font-size:15px; font-weight:800; font-family:ui-monospace,monospace; }
+  .qcell .qmeta { font-size:10.5px; color:var(--muted); margin-top:2px; font-family:ui-monospace,monospace; }
+  .qempty { border-radius:8px; padding:9px; border:1px dashed var(--border); color:var(--muted); text-align:center; font-size:11.5px; display:flex; align-items:center; justify-content:center; }
+  .tape-controls { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  .inp, .sel { background:var(--bg); color:var(--ink); border:1px solid var(--border-strong); border-radius:8px; padding:7px 11px; font-size:12.5px; }
+  .inp { flex:1; min-width:220px; }
+  .pager { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-top:12px; font-size:12.5px; }
+  .pager-btns { display:flex; gap:6px; align-items:center; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; white-space:nowrap; }
+  .badge-pos { color:var(--pos); background:var(--pos-bg); }
+  .badge-neg { color:var(--neg); background:var(--neg-bg); }
+  .badge-warn { color:var(--warn); background:var(--warn-bg); }
+  .badge-accent { color:var(--accent); background:var(--accent-bg); }
+  .stop-gate { background:var(--surface); border:2px solid var(--neg); border-radius:14px; padding:24px; margin-bottom:16px; box-shadow:var(--shadow); }
+  .stop-gate.stop-black { border-color:var(--ink); }
+  .stop-gate.stop-yellow { border-color:var(--warn); }
+  .stop-header { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:12px; }
+  .stop-header h2 { margin:0; font-size:19px; }
+  .stop-rationale { font-size:14px; background:var(--surface-alt); padding:14px 16px; border-radius:10px; border-left:4px solid var(--neg); margin:0 0 16px; }
+  .stop-gate.stop-black .stop-rationale { border-left-color:var(--ink); }
+  .stop-gate.stop-yellow .stop-rationale { border-left-color:var(--warn); }
+  .barrier-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:12px; margin-bottom:14px; }
+  .barrier-card { background:var(--surface-alt); border:1px solid var(--border); border-radius:10px; padding:13px 15px; }
+  .barrier-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:6px; }
+  .barrier-zh { font-weight:750; font-size:14px; color:var(--ink); }
+  .barrier-en { font-size:12px; margin-top:4px; }
+  .barrier-code-row { margin-top:8px; font-size:10.5px; }
+  .stop-footnote { font-size:12px; color:var(--muted); border-top:1px dashed var(--border-strong); padding-top:10px; }
+  .axis-row { display:grid; grid-template-columns:150px 1fr 44px; gap:10px; align-items:center; margin-bottom:7px; font-size:12px; }
+  .axis-lbl { color:var(--muted); text-transform:capitalize; }
+  .axis-track { height:10px; background:var(--surface-alt); border-radius:5px; overflow:hidden; }
+  .axis-fill { height:100%; background:var(--accent); border-radius:5px; }
+  .axis-val { text-align:right; font-weight:700; }
+  .footer { font-size:11.5px; color:var(--muted); border-top:1px solid var(--border); padding-top:14px; margin-top:24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+  
+  .qmark { display:inline-flex; align-items:center; justify-content:center; width:15px; height:15px; border-radius:999px; border:1px solid var(--border-strong); background:var(--surface); color:var(--muted); font-size:10px; font-weight:800; line-height:1; cursor:pointer; margin-left:4px; vertical-align:1px; padding:0; font-family:-apple-system,sans-serif; transition:all 0.14s; flex-shrink:0; position:relative; z-index:2; }
+  .qmark:hover, .qmark.active { border-color:var(--accent); color:var(--accent); background:var(--accent-bg); transform:scale(1.08); }
+  /* Visual Proportional Timeline Strip */
+  .tl-strip { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:12px 15px 10px; margin-bottom:16px; box-shadow:var(--shadow); }
+  .tl-bar { display:flex; align-items:stretch; gap:4px; width:100%; }
+  .tl-seg { border-radius:8px; padding:7px 12px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px 10px; font-size:12px; min-width:0; }
+  .tl-warm { background:var(--warn-bg); border:1px dashed var(--warn); color:var(--warn); justify-content:center; padding:7px 8px; }
+  .tl-dev { background:var(--accent-bg); border:1px solid var(--accent); color:var(--ink); }
+  .tl-vir { background:var(--pos-bg); border:1px solid var(--pos); color:var(--ink); }
+  .tl-seg-t { font-weight:800; white-space:nowrap; }
+  .tl-seg-d { font-size:11.5px; color:var(--muted); white-space:nowrap; }
+  .tl-lock { display:flex; align-items:center; justify-content:center; padding:0 8px; background:var(--gold-line); color:#fff; border-radius:8px; font-size:11px; font-weight:800; white-space:nowrap; flex-shrink:0; }
+  .tl-cap { font-size:11.5px; color:var(--muted); margin-top:7px; }
+  @media (max-width:760px) { .tl-bar { flex-direction:column; gap:6px; } .tl-lock { padding:4px 10px; justify-content:flex-start; } .tl-seg-d { white-space:normal; } }
+  .term-pop { position:fixed; z-index:90; width:min(340px, 90vw); background:var(--surface); color:var(--ink); border:1px solid var(--border-strong); border-radius:12px; padding:14px 16px; box-shadow:0 16px 40px rgba(0,0,0,0.22); display:none; text-align:left; font-weight:400; text-transform:none; letter-spacing:0; line-height:1.55; }
+  .term-pop.open { display:block; }
+  .term-pop-head { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:6px; }
+  .term-pop-title { font-size:14.5px; font-weight:800; color:var(--ink); }
+  .term-pop-tech { font-size:11px; color:var(--muted); font-family:ui-monospace,monospace; margin-top:2px; }
+  .term-pop-close { border:none; background:transparent; color:var(--muted); cursor:pointer; font-size:15px; padding:0 2px; line-height:1; }
+  .term-pop-close:hover { color:var(--ink); }
+  .term-pop-body { font-size:13px; color:var(--ink); margin-bottom:8px; }
+  .term-pop-judge { font-size:12px; color:var(--pos); background:var(--pos-bg); border-radius:8px; padding:7px 10px; border-left:3px solid var(--pos); }
+  .gloss-backdrop { position:fixed; inset:0; background:rgba(15,23,42,0.42); backdrop-filter:blur(2px); z-index:95; display:none; align-items:center; justify-content:center; padding:18px; }
+  .gloss-backdrop.open { display:flex; }
+  .gloss-modal { width:min(760px, 96vw); max-height:86vh; background:var(--surface); border:1px solid var(--border-strong); border-radius:16px; box-shadow:0 24px 60px rgba(0,0,0,0.28); display:flex; flex-direction:column; overflow:hidden; }
+  .gloss-head { padding:16px 20px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:10px; }
+  .gloss-head h3 { margin:0; font-size:17px; }
+  .gloss-sub { font-size:12px; color:var(--muted); margin-top:2px; }
+  .gloss-search-bar { padding:12px 20px; border-bottom:1px solid var(--border); background:var(--surface-alt); }
+  .gloss-search-bar input { width:100%; background:var(--surface); color:var(--ink); border:1px solid var(--border-strong); border-radius:8px; padding:8px 12px; font-size:13px; }
+  .gloss-body { padding:16px 20px 22px; overflow-y:auto; }
+  .gloss-cat { font-size:12px; font-weight:800; color:var(--accent); letter-spacing:0.4px; margin:14px 0 8px; }
+  .gloss-cat:first-child { margin-top:0; }
+  .gloss-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:10px; }
+  .gloss-card { background:var(--surface-alt); border:1px solid var(--border); border-radius:10px; padding:11px 13px; }
+  .gloss-card .gt { font-weight:800; font-size:13.5px; }
+  .gloss-card .ge { font-size:11px; color:var(--muted); font-family:ui-monospace,monospace; margin:2px 0 6px; }
+  .gloss-card .gs { font-size:12.5px; margin-bottom:6px; }
+  .gloss-card .gj { font-size:11.5px; color:var(--pos); }
+
+  @media (max-width:960px) { .kpis { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
+  @media (max-width:760px) { .wrap { padding:14px 12px 48px; } .panel { padding:14px 12px; } .verdict-hero { grid-template-columns:1fr; padding:16px; } .grid2 { grid-template-columns:1fr; } }
+  @media (max-width:540px) { .kpis { grid-template-columns:1fr; } }
+  @media print { .no-print { display:none !important; } body { background:#fff; color:#111; } .panel, .kpi, .verdict-hero { box-shadow:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand">
+      
+      <span>REA-QUANT v0.7.0 · 策略深度审计报告</span>
+    </div>
+    <div class="no-print" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn btn-guide" onclick="openGlossary()">? 怎么看懂这页</button>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">深色模式</button>
+      <button class="btn" onclick="downloadCardPng()">导出 PNG 卡片</button>
+      <button class="btn" onclick="window.print()">打印 / PDF</button>
+    </div>
+  </header>
+
+  <section class="verdict-hero">
+    <div>
+      <h1>best_okx_A</h1>
+      <div class="chips"><span class='chip'>实盘交割单审计</span><span class='chip' title='trend_momentum_breakout'>trend_momentum_breakout</span><span class='chip' title='observed'>observed</span><span class='chip'>无风险基准 4.0%<button type="button" class="qmark no-print" data-term="rf" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></span></div>
+    </div>
+    <div class="verdict-badges">
+      <div class="light-pill light-green" title="GREEN · LOW_RETAIL_VIABLE">绿灯 · 可跑<button type="button" class="qmark no-print" data-term="traffic_light" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></div>
+      <div class="seal seal-accent">
+        <div class="seal-main">实盘取证 · LEDGER<button type="button" class="qmark no-print" data-term="lockbox_verdict" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></div>
+        <div class="seal-sub">LEDGER FORENSICS</div>
+      </div>
+    </div>
+  </section>
+
+  
+  
+        <section class="tl-strip"><div class="tl-bar"><div class="tl-seg tl-dev" style="flex:100.0 1 0;"><span class="tl-seg-t">历史回测期</span><span class="tl-seg-d mono">2026-09-15 ~ 2026-12-28（105天）</span></div></div><div class="tl-cap">本次仅展示了单一历史区间（尚未进入参数锁死后的留出盲测期）</div></section>
+        
+        <section class="kpis">
+          <div class="kpi">
+            <div class="kpi-lbl">历史回测 (26.09–26.12) · 超额年化<button type="button" class="qmark no-print" data-term="excess_cagr" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></div>
+            <div class="kpi-val pos">+399.04%</div>
+            <div class='kpi-sub'>未扣基准年化 +403.04% · 区间收益 +59.16%</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">历史回测 (26.09–26.12) · 超额夏普<button type="button" class="qmark no-print" data-term="excess_sharpe" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></div>
+            <div class="kpi-val pos">4.46</div>
+            <div class='kpi-sub'>对数夏普 4.36 · 未扣基准 4.69</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">最惨盘中回撤<button type="button" class="qmark no-print" data-term="intraday_mdd" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></div>
+            <div class="kpi-val neg">-14.65%</div>
+            <div class="kpi-sub">收盘口径回撤 -14.65%</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">防过拟合可信度<button type="button" class="qmark no-print" data-term="batch_dsr" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></div>
+            <div class="kpi-val warn">80.8%</div>
+            <div class="kpi-sub">独立试验 — / 1 · <span class='nowrap'>最少需验 372天<button type="button" class="qmark no-print" data-term="mintrl" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></span></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">完整成交 / 胜率 · 盈亏比<button type="button" class="qmark no-print" data-term="trades_count" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></div>
+            <div class="kpi-val">158 笔 <span class="kpi-mini">胜率 47% · 2.0x</span></div>
+            <div class="kpi-sub">活跃 77 天 · 持仓占比 73.3%</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">收益回撤比 &amp; 成本拆解<button type="button" class="qmark no-print" data-term="calmar" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></div>
+            <div class="kpi-val pos">27.25</div>
+            <div class="kpi-sub">年化波动 23.7% · 价差 — · 费 — · 资费 —</div>
+          </div>
+        </section>
+        
+        <section class="panel chart-panel">
+          <div class="panel-head">
+            <div>
+              <h2>资金曲线 &amp; 水下回撤<button type="button" class="qmark no-print" data-term="warmup_band" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button> <span class="sub">图上直接分区展示历史回测与留出盲测，悬停看每日净值</span></h2>
+            </div>
+            <div class="toolbar no-print">
+              <div class="seg-group" id="curveModeGroup">
+                <button type="button" class="seg active" data-mode="continuous">连续曲线</button>
+                <button type="button" class="seg" data-mode="cold_start" disabled>盲测从头重算</button>
+                <button type="button" class="seg" data-mode="dev_only">只看历史</button>
+                <button type="button" class="seg" data-mode="virgin_only" disabled>只看盲测</button>
+              </div>
+              <label class="chk" style="opacity:0.45;" title="历史数据未包含 BTC 基准列"><input type="checkbox" id="chkBtc" disabled/> 暂无 BTC 对比</label>
+              <label class="chk"><input type="checkbox" id="chkLog"/> 对数坐标</label>
+              <label class="chk"><input type="checkbox" id="chkBands" checked/> 预热/空仓底纹</label>
+            </div>
+          </div>
+          <div class="chart-stage" id="chartStage">
+            <canvas id="eqCanvas" class="hi-canvas" style="height:315px;"></canvas>
+            <canvas id="ddCanvas" class="hi-canvas" style="height:138px;margin-top:4px;"></canvas>
+            <div class="crosshair-tip" id="chartTip" style="display:none;"></div>
+          </div>
+          <div class="legend-bar">
+            <span><i class="dot dot-strat"></i>策略资金曲线</span>
+            
+            <span><i class="dot dot-gold"></i>参数锁死 · 盲测起点</span>
+            <span><i class="dot dot-vir"></i>留出盲测区间</span>
+            <span><i class="dot dot-warm"></i>指标预热期</span>
+            <span><i class="dot dot-cash"></i>空仓避险期</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>季度收益热力图 <span class="sub">逐季看稳定性（仅统计有效交易 ≥ 45 天的完整季度）</span></h2>
+          </div>
+          <div id="qHeatmapWrap"></div>
+        </section>
+
+        
+            <section class="grid2">
+              <div class="panel">
+                <div class="panel-head">
+                  <h2>交割单程序化指纹 <span class="sub">Ledger Bot-ness · 72/100 (CONFIRMED_SYSTEMATIC_BOT)</span></h2>
+                  <span class="chip chip-mono">Obs: OBSERVABLE</span>
+                </div>
+                <div class="muted small" style="margin-bottom:10px;">
+                  实盘已平仓 158 笔 · 实盘净盈亏 $+2,957.93 · 胜率 47.5% · 实盘日夏普 4.69
+                </div>
+                <div class='axis-row'><span class='axis-lbl'>clock and batch timing</span><div class='axis-track'><div class='axis-fill' style='width:100.0%'></div></div><span class='axis-val mono'>25.0</span></div><div class='axis-row'><span class='axis-lbl'>passive execution discipline</span><div class='axis-track'><div class='axis-fill' style='width:80.0%'></div></div><span class='axis-val mono'>20.0</span></div><div class='axis-row'><span class='axis-lbl'>deterministic sizing law</span><div class='axis-track'><div class='axis-fill' style='width:60.0%'></div></div><span class='axis-val mono'>15.0</span></div><div class='axis-row'><span class='axis-lbl'>statistical systematic signal</span><div class='axis-track'><div class='axis-fill' style='width:48.0%'></div></div><span class='axis-val mono'>12.0</span></div><div class='axis-row'><span class='axis-lbl'>lattice and tick precision</span><div class='axis-track'><div class='axis-fill' style='width:0.0%'></div></div><span class='axis-val mono'>0.0</span></div><div class='axis-row'><span class='axis-lbl'>exit slicing twap</span><div class='axis-track'><div class='axis-fill' style='width:0.0%'></div></div><span class='axis-val mono'>0.0</span></div><div class='axis-row'><span class='axis-lbl'>cross account or portfolio sync</span><div class='axis-track'><div class='axis-fill' style='width:0.0%'></div></div><span class='axis-val mono'>0.0</span></div>
+                <div style="margin-top:12px;"><div class='callout callout-ok'>未触发硬性 Kill-Switch 红旗告警。</div></div>
+              </div>
+              <div class="panel">
+                <div class="panel-head"><h2>子策略分桶归因 <span class="sub">Sub-Sleeve Attribution</span></h2></div>
+                <div class="table-wrap">
+                  <table><thead><tr><th>Sleeve</th><th>笔数</th><th>胜率</th><th>净盈亏</th><th>占比</th></tr></thead><tbody><tr><td><code>Alt_or_Other_SHORT</code></td><td>158</td><td>47.5%</td><td class='pos'>$+2,957.93</td><td>100.0%</td></tr></tbody></table>
+                </div>
+              </div>
+            </section>
+        
+        <section class="grid2">
+          
+      <div class="panel">
+        <div class="panel-head"><h2>策略规则拆解 <span class="sub">分清「原文明确说的」与「复现时补齐的假设」</span></h2></div>
+        <h3 class="sec-h">原文明确规则</h3>
+        <ul class="clean-list"><li class='muted'>原文未给出可机械化公式规则。</li></ul>
+        
+        <h3 class='sec-h'>仍未解决的盲区</h3><ul class='clean-list muted'><li>Canceled/unfilled resting orders and original submitted limit prices are unobserved in executed-fill exports.</li><li>Off-venue/cross-exchange spot or option hedges are unobservable from a single-venue ledger.</li></ul>
+      </div>
+          <div class="panel">
+            <div class="panel-head"><h2>原版复现 vs 生产加固对照<button type="button" class="qmark no-print" data-term="dual_spec" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></h2></div>
+            <div class='table-wrap'><table><thead><tr><th>风控 / 执行项</th><th>原版复现</th><th>生产加固版</th></tr></thead><tbody><tr><td title='enabled_directions'>允许交易方向</td><td class='mono'>做空</td><td class='mono'>做空</td></tr><tr><td title='price_stop_pct'>硬止损比例</td><td class='mono'>3.0</td><td class='mono'>3.0</td></tr><tr><td title='per_position_equity_stop_pct'>per_position_equity_stop_pct</td><td class='mono'>1.5</td><td class='mono'>1.5</td></tr><tr><td title='max_concurrent_positions'>max_concurrent_positions</td><td class='mono'>2</td><td class='mono'>2</td></tr><tr><td title='max_gross_leverage'>最大总杠杆</td><td class='mono'>2.19</td><td class='mono'>1.75</td></tr><tr><td title='daily_drawdown_halt_pct'>daily_drawdown_halt_pct</td><td class='mono'>—</td><td class='mono'>5.0</td></tr><tr><td title='max_loss_hold_hours'>max_loss_hold_hours</td><td class='mono'>—</td><td class='mono'>12.0</td></tr><tr><td title='reentry_cooldown_after_stop_min'>reentry_cooldown_after_stop_min</td><td class='mono'>—</td><td class='mono'>360</td></tr></tbody></table></div>
+            <details style="margin-top:14px;">
+              <summary class="details-sum">展开底层执行参数 JSON（进阶查看）</summary>
+              <pre class="code-box">{}</pre>
+            </details>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>完整成交流水 <span class="sub">零截断分页检索（共 158 笔）</span></h2>
+            <div class="muted small mono" id="tradeStatsBar"></div>
+          </div>
+          <div class="tape-controls no-print">
+            <input id="tradeSearch" class="inp" type="search" placeholder="搜索币种、做多/做空或平仓原因（如 BTCUSDT、止损）..."/>
+            <select id="tradeSplit" class="sel">
+              <option value="ALL">全部阶段（历史 + 盲测）</option>
+              <option value="0">仅历史回测</option>
+              <option value="1">仅留出盲测</option>
+            </select>
+            <select id="tradeDir" class="sel">
+              <option value="ALL">全部方向</option>
+              <option value="1">仅做多</option>
+              <option value="-1">仅做空</option>
+            </select>
+            <select id="tradeSort" class="sel">
+              <option value="idx_asc">按时间正序</option>
+              <option value="idx_desc">按时间倒序</option>
+              <option value="net_desc">净盈亏由高到低</option>
+              <option value="net_asc">净盈亏由低到高</option>
+              <option value="mae_desc">盘中最惨浮亏 ↓</option>
+              <option value="ntl_desc">投入仓位 ↓</option>
+            </select>
+            <select id="tradePageSize" class="sel">
+              <option value="50" selected>50 笔/页</option>
+              <option value="100">100 笔/页</option>
+              <option value="200">200 笔/页</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table class="tape-tbl">
+              <thead>
+                <tr>
+                  <th>#</th><th>阶段</th><th>币种</th><th>方向</th><th>开仓时间</th><th>平仓时间</th>
+                  <th class="num">开仓价</th><th class="num">平仓价</th><th class="num">投入仓位</th>
+                  <th class="num">净盈亏</th><th class="num">费 / 资费</th><th class="num">最惨浮亏<button type="button" class="qmark no-print" data-term="mae" aria-label="查看大白话解释" onclick="event.stopPropagation();openTermPop(this,this.dataset.term);">?</button></th><th>平仓原因</th>
+                </tr>
+              </thead>
+              <tbody id="tradeBody"></tbody>
+            </table>
+          </div>
+          <div class="pager no-print" id="tradePager"></div>
+        </section>
+        
+
+  <footer class="footer">
+    <span><strong>免责声明：</strong>仅供量化研究与工程取证审计，不构成任何投资建议。</span>
+    <span class="mono">rea-quant v0.7.0 · 纯离线单文件 HTML</span>
+  </footer>
+</div>
+
+
+<!-- Floating Click-to-Inspect Term Popover -->
+<div class="term-pop no-print" id="termPop" role="dialog" aria-hidden="true">
+  <div class="term-pop-head">
+    <div>
+      <div class="term-pop-title" id="tpTitle">—</div>
+      <div class="term-pop-tech" id="tpTech"></div>
+    </div>
+    <button type="button" class="term-pop-close" onclick="closeTermPop()" aria-label="关闭">✕</button>
+  </div>
+  <div class="term-pop-body" id="tpBody"></div>
+  <div class="term-pop-judge" id="tpJudge"></div>
+</div>
+
+<!-- Plain-Language Reading Guide & Glossary Modal -->
+<div class="gloss-backdrop no-print" id="glossBackdrop" onclick="if(event.target===this)closeGlossary()">
+  <div class="gloss-modal" role="dialog" aria-label="指标大白话速查词典">
+    <div class="gloss-head">
+      <div>
+        <h3>怎么看懂这页？· 量化指标大白话速查</h3>
+        <div class="gloss-sub">点击页面上任意「?」圆点也可随时弹出对应名词的详细说明</div>
+      </div>
+      <button type="button" class="btn" onclick="closeGlossary()">关闭 ✕</button>
+    </div>
+    <div class="gloss-search-bar" style="display:flex;align-items:center;gap:10px;">
+      <input type="search" id="glossSearch" placeholder="输入关键词查找（如：盲测、夏普、回撤、过拟合、四色灯...）" oninput="renderGlossaryList(this.value)"/>
+      <span id="glossCount" class="muted mono" style="font-size:11.5px;white-space:nowrap;"></span>
+    </div>
+    <div class="gloss-body" id="glossBody"></div>
+  </div>
+</div>
+
+<script id="rea-glossary" type="application/json">{"terms":{"dev_phase":{"category":"核心测试流程","title":"历史回测（开发验证期）","tech":"DEV · In-Sample Development Window","simple":"用较早一段历史行情跑出策略表现，用来检验思路能不能赚钱、并敲定参数。","judge":"这一阶段赚钱只是「初试过关」，因为策略可能在历史行情里刚好撞大运，必须再过「未来盲测」。"},"virgin_phase":{"category":"核心测试流程","title":"未来盲测（SHA-256 锁盒考卷）","tech":"Virgin Lockbox · Out-of-Sample Forward Holdout","simple":"在把参数用加密指纹（SHA-256）彻底锁死之后，拿最新一段从未碰过的行情做「一次性闭卷考试」。","judge":"不能考完觉得不好再改参数重考。只有历史回测和未来盲测双双达标，策略才算初步经受住考验。"},"traffic_light":{"category":"策略类型与四色灯","title":"可行性四色灯","tech":"4-Color Feasibility Gate (GREEN / YELLOW / RED / BLACK)","simple":"先判断这策略普通人到底能不能用公开 K 线复现：绿灯可直接跑；黄灯能跑但有局限；红灯缺高频/期权等机构数据直接停手；黑灯属于主观玄学拒跑。","judge":"红灯和黑灯策略我们故意不画假净值曲线，避免用拍脑袋模拟出来的假结果误导你。"},"kernel_type":{"category":"策略类型与四色灯","title":"策略类型（回测引擎）","tech":"Execution Kernel (CTA / XS / Pairs / Carry / Grid)","simple":"按赚钱逻辑把策略分成 5 大类：趋势/择时、多币轮动、配对价差、费率套利、网格/挂单接针。","judge":"不同类型适合的行情完全不同，比如趋势类靠大单边行情赚钱，网格类怕大单边暴跌。"},"excess_cagr":{"category":"收益与风险指标","title":"超额年化收益率","tech":"Excess CAGR (扣除 4% 年化无风险利率 Rf)","simple":"策略折算成一年的复利收益率，再扣掉 4% 的无风险底息（相当于把钱存稳定币理财或买美债躺赚的收益）。","judge":"大于 0% 才算真正跑赢躺平利息；如果是负数，哪怕总收益微正，也不如直接存无风险理财。"},"excess_sharpe":{"category":"收益与风险指标","title":"超额夏普（风险收益比）","tech":"Annualized Excess Sharpe Ratio (Rf = 4%)","simple":"衡量「每承受 1 份净值波动，能换来多少超额收益」。同样赚 30%，稳稳涨上去的夏普远高于坐过山车的。","judge":"\u003c 0 表示不如存无风险利率；0.5~1.0 勉强及格；\u003e 1.0 较优秀；短周期突然飙到 3~4 以上要小心样本太少。"},"intraday_mdd":{"category":"收益与风险指标","title":"最惨盘中回撤","tech":"Peak Intraday Max Drawdown (MDD)","simple":"从历史最高点一路跌到最低点最痛的那一次跌幅——而且是按盘中最高/最低价算，不是按收盘价糊弄。","judge":"比普通收盘回撤更真实，能直接揪出「盘中差点爆仓、收盘刚好拉回来」的隐藏风险。数值越接近 0% 越稳。"},"trades_count":{"category":"收益与风险指标","title":"完整交易笔数","tech":"Closed Roundtrips / Trades Count","simple":"完整完成「开仓 → 平仓」的交易回合次数（不含回测结束被强制平仓的尾单）。","judge":"笔数太少（比如只有 1~4 笔）说明全靠一两次行情碰运气，统计上不可靠，容易被判「样本不足待证」。"},"lockbox_verdict":{"category":"核心测试流程","title":"未来盲测三态裁决","tech":"3-State Lockbox Verdict (PASS / INCONCLUSIVE / FAIL)","simple":"盲测不是简单非黑即白：盲测通过=收益/风险/笔数全达标；样本不足待证=例如熊市全程空仓避险、笔数太少或缺少现货基差数据，不冤杀也不放水；盲测淘汰=真亏了、没跑赢无风险收益或回撤爆表。","judge":"「样本不足待证」不一定是坏策略（可能是空仓躲过了大跌），需要拉更长的牛熊周期再验。"},"batch_dsr":{"category":"防过拟合与数据红线","title":"防过拟合可信度（批次 DSR）","tech":"Batch Deflated Sharpe Ratio (Lo 2002 HAC-DSR)","simple":"当你一口气测试 46 个策略再挑前几名时，就算全靠抛硬币也总有一两个看起来很牛。这个百分比告诉你：排除「批量筛查撞大运」后，这策略真有能力的概率是多少。","judge":"越接近 100% 越可信；量化学术界通常要求 ≥ 95% 才算统计显著。如果整批都低于 95%，说明当前回测时长还不够证明不是运气。"},"sr_star":{"category":"防过拟合与数据红线","title":"跑赢运气的夏普门槛（SR*）","tech":"Null-Hypothesis Expected Maximum Sharpe Hurdle","simple":"在一批测了 N 个策略的前提下，纯靠随机噪声能刷出的最高夏普期望值。N_eff 是把高度相似的策略去重后折算出的独立策略个数。","judge":"只有策略自身的超额夏普高于这条门槛线，才算真正跑赢了「多试几次总能蒙对」的假象。"},"mintrl":{"category":"防过拟合与数据红线","title":"最少需验证天数","tech":"MinTRL · Minimum Track Record Length","simple":"按这个策略当前的夏普和波动算，理论上至少需要连续实盘/回测多少天，才能有 95% 把握确认它真赚钱（不是运气）。","judge":"如果显示 ∞ 或大于实际回测天数，说明目前数据长度还不足以盖棺定论，需要拉长多年牛熊周期复核。"},"calmar":{"category":"收益与风险指标","title":"收益回撤比（Calmar）","tech":"Excess Calmar Ratio = 超额年化 ÷ |最惨盘中回撤|","simple":"用「一年能多赚多少」除以「最惨时可能亏多少」，衡量扛回撤的性价比。","judge":"一般 \u003e 0.5 算及格，\u003e 1.5 说明回撤控制和赚钱能力都很扎实。"},"symlog_scatter":{"category":"核心测试流程","title":"四象限对照图怎么看","tech":"DEV vs Virgin Symlog Quadrant Scatter","simple":"横轴是「历史回测」成绩，纵轴是「未来盲测」成绩；圆点越大代表盲测成交越多。坐标做了压缩缩放，防止个别极端值把其他点挤成一团。","judge":"右上角（绿区）= 历史赚、未来也赚（最理想）；右下角（红区）= 历史吹得猛、未来一测就亏（典型过拟合）。"},"warmup_band":{"category":"防过拟合与数据红线","title":"指标预热期 \u0026 空仓避险带","tech":"Warmup Pre-Roll \u0026 Cash Regime Bands","simple":"图上浅黄色底纹是「指标预热期」（刚开盘还没凑齐 200 日均线等历史数据，不能算真实交易表现）；浅灰色底纹是策略主动「空仓拿现金」躲避大盘下跌的时期。","judge":"看净值平走时，分清是「还没预热完」还是「策略主动空仓保命」。"},"dual_spec":{"category":"防过拟合与数据红线","title":"原版复现 vs 生产加固","tech":"Faithful Spec vs Hardened Spec","simple":"原版复现（Faithful）尽量 1:1 还原博主/论文原本的写法；生产加固（Hardened）则加上实盘必需的止损、仓位上限或剔除统计样本不足的方向。","judge":"对比两列可以一眼看出：原策略缺了哪些实盘保命风控。"},"mae":{"category":"收益与风险指标","title":"单笔最惨浮亏（MAE）","tech":"Maximum Adverse Excursion (%)","simple":"这笔单子从开仓到平仓之间，中途最多亏过百分之几——哪怕最后赚着出来了，也能看到过程有多惊险。","judge":"如果很多盈利单中途都扛过 -15% 以上浮亏，实盘开杠杆极容易提前爆仓。"},"rf":{"category":"收益与风险指标","title":"4% 无风险利率基准","tech":"Risk-Free Rate Benchmark (Rf = 4.0%/yr)","simple":"把资金直接拿去买美债或低风险理财大约能拿到 4%/年。所有收益与夏普都先扣掉这 4%，防止把年化只有 2% 的低波策略吹成「高夏普神策」。","judge":"任何跑不赢 4% 的策略，哪怕稳如直线，在资金效率上也是不及格的。"}},"kernels":{"asymmetric_cta":{"zh":"趋势 / 择时","desc":"单币种突破、均线或动量择时策略（含动态止盈止损）"},"cross_sectional_rotational":{"zh":"多币轮动","desc":"跨币种强弱排序，定期买入最强/做空最弱的多币篮子"},"pairs_spread":{"zh":"配对价差","desc":"同时做多一个币、做空另一个币，赚两者价差回归的钱"},"funding_carry":{"zh":"费率套利","desc":"持有现货或对冲仓位，赚取永续合约资金费率（Delta 中性）"},"passive_wick_ladder":{"zh":"网格 / 挂单接针","desc":"提前在低位阶梯挂限价单吃插针，或等距网格/马丁加仓"},"GATED":{"zh":"不可复现","desc":"因缺少关键数据或规则过于主观，按纪律诚实停手"}},"lights":{"GREEN":{"zh":"绿灯 · 可跑","desc":"规则清晰且普通 K 线 + 资金费率即可忠实复现"},"YELLOW":{"zh":"黄灯 · 有局限","desc":"核心逻辑可跑，但存在周期/近似/部分条件限制，需留意提示"},"RED":{"zh":"红灯 · 缺数据","desc":"依赖期权曲面、高频盘口、跨所价差等外部数据，已诚实停手"},"BLACK":{"zh":"黑灯 · 太主观","desc":"仅靠主观画线或缺乏明确买卖规则，无法写成量化程序"}},"exits":{"stop_loss":"止损平仓","init_sl":"初始止损","stop_loss_gap":"跳空止损","stop_loss_entrybar":"开仓同根止损","take_profit":"止盈平仓","take_profit_entrybar":"开仓同根止盈","trailing_stop":"移动止损平仓","trailing_sl":"移动止损","trail_stop":"移动止损","signal_exit":"信号退出","signal_flip":"反向信号翻仓","signal_reverse":"反向信号平仓","rebalance":"定期调仓","rebalance_trim":"调仓减仓","rebalance_exit":"调仓清仓","time_stop":"超时平仓","max_hold":"到期平仓","end_of_window":"回测结束强平","cash_regime":"大盘避险清仓","funding_exit":"费率转弱平仓","zscore_exit":"价差回归平仓","max_hold_exit":"超最大持仓期平仓","liquidation":"触发强平","observed_fill":"实盘成交"},"warnings":{"WARMUP_EATS_EVAL_WINDOW":{"zh":"指标预热占用了部分回测期","desc":"起始日期前的历史 K 线不够算均线（如 200 日线），前期空仓天数已自动剔除，不拉低真实收益统计。"},"ARITHMETIC_GEOMETRIC_SHARPE_DIVERGENCE":{"zh":"剧烈波动导致普通夏普失真","desc":"账户实际上在亏钱，但单日暴涨暴跌拉高了算术均值，导致普通夏普看起来是正数；请以「超额年化」和「对数夏普」为准。"},"SPOT_PERP_BASIS_PROXY_NO_SEPARATE_SPOT_FEED":{"zh":"缺独立现货数据，基差回撤偏低估","desc":"未接入独立现货 K 线，暂按期货与现货价格同步估算，未反映极端插针时的期现价差波动，裁决上限锁定为「待证」。"},"FUNDING_CONCENTRATION_RISK":{"zh":"超半数收益来自资金费率而非涨跌","desc":"策略总利润里超过 50% 来自吃资金费率，市场情绪反转或费率转负时收益会明显缩水。"},"EXEC_TF_FINER_THAN_SOURCE_BARS":{"zh":"策略要求周期比本地 K 线更细","desc":"本地数据颗粒度略粗于原策略设定，回测结果仅供参考。"},"PAIRS_ASYMMETRIC_TIMESTAMP_COVERAGE":{"zh":"配对双币历史时长不一致","desc":"两个币种上市或有效行情时间没完全对齐，对齐过程中丢弃了超过 10% 的 K 线。"},"EXPOST_UNIVERSE_SURVIVORSHIP_BIAS":{"zh":"可能存在选币幸存者偏差","desc":"回测币池仅包含实盘曾交易过的币种，未包含同期暴跌退市的其他币种。"},"SHORT_GAMMA_STOP_PARADOX":{"zh":"窄止损破坏接针/网格胜率","desc":"对逆势接针或网格类策略强行加紧止损，反而会反复被扫损、降低夏普。"},"ZERO_COST_DEBUG_MODE":{"zh":"零手续费调试模式（非实盘）","desc":"本次运行关闭了手续费与滑点扣除，仅用于调试逻辑，不能代表实盘结果。"}}}</script>
+<script id="rea-data" type="application/json">{"is_gated":false,"slug":"dissect","timeline":{"dev_start":"2026-09-15","dev_end":"2026-12-28","dev_days":105,"dev_short":"26.09–26.12","warmup_days":0,"split_date":null,"vir_start":null,"vir_end":null,"vir_days":0,"vir_short":""},"series":{"dev":{"dates":["2026-09-15","2026-09-15","2026-09-15","2026-09-15","2026-09-16","2026-09-16","2026-09-16","2026-09-18","2026-09-18","2026-09-23","2026-09-24","2026-09-25","2026-09-25","2026-09-26","2026-09-26","2026-09-27","2026-09-28","2026-09-28","2026-09-28","2026-09-30","2026-09-30","2026-10-01","2026-10-01","2026-10-03","2026-10-03","2026-10-05","2026-10-05","2026-10-07","2026-10-07","2026-10-07","2026-10-07","2026-10-08","2026-10-08","2026-10-08","2026-10-08","2026-10-08","2026-10-11","2026-10-12","2026-10-12","2026-10-13","2026-10-14","2026-10-14","2026-10-15","2026-10-15","2026-10-15","2026-10-15","2026-10-17","2026-10-18","2026-10-20","2026-10-20","2026-10-22","2026-10-23","2026-10-24","2026-10-24","2026-10-25","2026-10-26","2026-10-26","2026-10-26","2026-10-29","2026-10-30","2026-10-30","2026-11-02","2026-11-03","2026-11-03","2026-11-04","2026-11-05","2026-11-05","2026-11-08","2026-11-08","2026-11-09","2026-11-10","2026-11-10","2026-11-11","2026-11-11","2026-11-11","2026-11-11","2026-11-12","2026-11-12","2026-11-13","2026-11-13","2026-11-14","2026-11-14","2026-11-14","2026-11-15","2026-11-15","2026-11-15","2026-11-16","2026-11-16","2026-11-16","2026-11-16","2026-11-17","2026-11-17","2026-11-17","2026-11-18","2026-11-18","2026-11-18","2026-11-18","2026-11-19","2026-11-20","2026-11-20","2026-11-21","2026-11-21","2026-11-24","2026-11-24","2026-11-24","2026-11-25","2026-11-25","2026-11-25","2026-11-27","2026-11-27","2026-11-28","2026-11-28","2026-11-29","2026-11-29","2026-11-30","2026-11-30","2026-12-01","2026-12-02","2026-12-02","2026-12-03","2026-12-03","2026-12-04","2026-12-04","2026-12-04","2026-12-05","2026-12-06","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-10","2026-12-11","2026-12-11","2026-12-11","2026-12-11","2026-12-11","2026-12-13","2026-12-14","2026-12-14","2026-12-14","2026-12-14","2026-12-15","2026-12-15","2026-12-16","2026-12-18","2026-12-20","2026-12-20","2026-12-21","2026-12-21","2026-12-21","2026-12-22","2026-12-23","2026-12-26","2026-12-27","2026-12-27","2026-12-28","2026-12-28","2026-12-28"],"eq":[5000.0,5072.57,5015.69,4974.57,4929.21,4899.32,4807.14,4787.64,4731.9,4810.98,4908.28,4882.87,4816.84,4773.51,4739.97,4698.58,4682.04,4661.77,4618.96,4583.0,4564.69,4528.56,4491.19,4444.53,4396.97,4363.21,4329.62,4446.02,4488.31,4571.27,4517.12,4536.89,4486.77,4555.18,4608.04,4692.46,4643.63,4600.56,4704.83,4783.64,4724.45,4681.43,4767.09,4897.09,4965.41,4938.57,4969.59,4926.07,4995.88,5073.8,5052.89,5002.53,5106.91,5148.68,5084.53,5160.07,5101.59,5086.98,5192.86,5153.55,5100.76,5054.41,5019.29,4982.66,5063.54,5146.86,5296.93,5490.68,5616.93,5571.22,5680.72,5723.71,5674.75,5622.87,5566.41,5502.01,5583.19,5641.67,5708.4,5833.69,5964.1,6052.84,5992.13,6132.46,6239.11,6198.3,6154.08,6107.42,6070.89,5983.43,5937.79,5873.83,5946.91,6027.91,6075.85,6148.71,6099.71,6046.73,6158.94,6232.94,6444.27,6521.89,6657.87,6621.51,6579.49,6684.31,6773.59,6740.79,6827.04,6953.91,7028.37,7039.55,7141.85,7186.16,7156.22,7109.61,7191.7,7165.57,7138.23,7196.59,7362.5,7316.83,7400.74,7563.36,7551.65,7502.04,7456.1,7387.06,7331.93,7270.45,7331.92,7416.9,7474.95,7432.3,7507.47,7466.88,7407.36,7355.69,7336.53,7434.99,7378.73,7480.2,7555.31,7615.4,7722.78,7802.38,7881.26,7828.03,7935.67,7998.94,7972.02,7890.11,7979.43,7937.17,7885.89,7838.25,7936.68,7990.3,7957.93],"ret":[0.0,1.4514,-1.1213,-0.8198,-0.9118,-0.6064,-1.8815,-0.4056,-1.1642,1.6712,2.0225,-0.5177,-1.3523,-0.8996,-0.7026,-0.8732,-0.352,-0.4329,-0.9183,-0.7785,-0.3995,-0.7915,-0.8252,-1.0389,-1.0701,-0.7678,-0.7698,2.6885,0.9512,1.8484,-1.1846,0.4377,-1.1047,1.5247,1.1604,1.832,-1.0406,-0.9275,2.2665,1.6751,-1.2373,-0.9106,1.8298,2.727,1.3951,-0.5405,0.6281,-0.8757,1.4172,1.5597,-0.4121,-0.9967,2.0865,0.8179,-1.246,1.4857,-1.1333,-0.2864,2.0814,-0.757,-1.0243,-0.9087,-0.6948,-0.7298,1.6232,1.6455,2.9158,3.6578,2.2994,-0.8138,1.9655,0.7568,-0.8554,-0.9142,-1.0041,-1.1569,1.4755,1.0474,1.1828,2.1948,2.2355,1.4879,-1.003,2.3419,1.7391,-0.6541,-0.7134,-0.7582,-0.5981,-1.4406,-0.7628,-1.0772,1.2442,1.3621,0.7953,1.1992,-0.7969,-0.8686,1.8557,1.2015,3.3905,1.2045,2.085,-0.5461,-0.6346,1.5931,1.3357,-0.4842,1.2795,1.8583,1.0708,0.1591,1.4532,0.6204,-0.4166,-0.6513,1.1546,-0.3633,-0.3815,0.8176,2.3054,-0.6203,1.1468,2.1973,-0.1548,-0.6569,-0.6124,-0.926,-0.7463,-0.8385,0.8455,1.159,0.7827,-0.5706,1.0114,-0.5407,-0.7971,-0.6975,-0.2605,1.3421,-0.7567,1.3752,1.0041,0.7953,1.41,1.0307,1.011,-0.6754,1.3751,0.7973,-0.3365,-1.0275,1.1321,-0.5296,-0.6461,-0.6041,1.2558,0.6756,-0.4051],"dd":[0.0,0.0,-1.121,-1.932,-2.826,-3.415,-5.233,-5.617,-6.716,-5.157,-3.239,-3.74,-5.041,-5.896,-6.557,-7.373,-7.699,-8.098,-8.942,-9.651,-10.012,-10.725,-11.461,-12.381,-13.319,-13.984,-14.646,-12.352,-11.518,-9.883,-10.95,-10.56,-11.548,-10.2,-9.158,-7.493,-8.456,-9.305,-7.25,-5.696,-6.863,-7.711,-6.022,-3.459,-2.113,-2.642,-2.03,-2.888,-1.512,0.0,-0.412,-1.405,0.0,0.0,-1.246,0.0,-1.133,-1.416,0.0,-0.757,-1.774,-2.666,-3.342,-4.048,-2.49,-0.886,0.0,0.0,0.0,-0.814,0.0,0.0,-0.855,-1.762,-2.748,-3.873,-2.455,-1.433,-0.267,0.0,0.0,0.0,-1.003,0.0,0.0,-0.654,-1.363,-2.111,-2.696,-4.098,-4.83,-5.855,-4.683,-3.385,-2.617,-1.449,-2.234,-3.083,-1.285,-0.099,0.0,0.0,0.0,-0.546,-1.177,0.0,0.0,-0.484,0.0,0.0,0.0,0.0,0.0,0.0,-0.417,-1.065,0.0,-0.363,-0.743,0.0,0.0,-0.62,0.0,0.0,-0.155,-0.811,-1.418,-2.331,-3.06,-3.873,-3.06,-1.936,-1.169,-1.733,-0.739,-1.276,-2.063,-2.746,-2.999,-1.697,-2.441,-1.1,-0.106,0.0,0.0,0.0,0.0,-0.675,0.0,0.0,-0.337,-1.361,-0.244,-0.772,-1.413,-2.009,-0.778,-0.108,-0.513],"act":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"exp":[100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0],"cash":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"warm":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"btc_ret":null,"has_btc":false},"virgin":null,"virgin_start_date":null,"has_btc":false,"spark":[4974.57,4731.9,4810.98,4816.84,4698.58,4618.96,4491.19,4329.62,4692.46,4643.63,4783.64,4938.57,4969.59,5073.8,5002.53,5148.68,5086.98,5100.76,5054.41,5063.54,5616.93,5571.22,5502.01,5833.69,6198.3,5983.43,6099.71,6232.94,6521.89,6740.79,7039.55,7186.16,7191.7,7362.5,7563.36,7456.1,7331.93,7270.45,7407.36,7480.2,7722.78,7802.38,7972.02,7979.43,7937.17,7957.93],"spark_chart":{"vals":[4974.57,4731.9,4810.98,4816.84,4698.58,4618.96,4491.19,4329.62,4692.46,4643.63,4783.64,4938.57,4969.59,5073.8,5002.53,5148.68,5086.98,5100.76,5054.41,5063.54,5616.93,5571.22,5502.01,5833.69,6198.3,5983.43,6099.71,6232.94,6521.89,6740.79,7039.55,7186.16,7191.7,7362.5,7563.36,7456.1,7331.93,7270.45,7407.36,7480.2,7722.78,7802.38,7972.02,7979.43,7937.17,7957.93],"split_idx":-1,"start_date":"2026-09-15","split_date":null,"end_date":"2026-12-28","dev_days":105,"vir_days":0,"dev_roi":59.16,"vir_roi":null}},"lockbox":{"freeze_sha256":null,"virgin_start_date":null,"max_intraday_mdd_pct":null},"quarterly_dev":[],"quarterly_virgin":[],"trades":{"syms":["ETHUSDTSWAP","BTCUSDTSWAP"],"reasons":["PASSIVE_LIMIT"],"splits":["DEV","VIRGIN"],"total":158,"rows":[[1,0,-1,1789479600,1789483800,2438.66,2406.73,5852.78,76.63,4.06,0.0,72.57,1.59,0,0],[2,1,-1,1789479600,1789493400,76273.5,76930.8,6101.88,-52.58,4.3,0.0,-56.88,1.38,0,0],[3,1,-1,1789498200,1789498800,75007.5,75982.6,3000.3,-39.0,2.12,0.0,-41.12,1.63,0,0],[4,0,-1,1789515600,1789558800,2397.72,2421.23,4315.9,-42.32,3.04,0.0,-45.36,1.35,0,0],[5,1,-1,1789580400,1789581000,75428.7,75749.3,6034.3,-25.65,4.24,0.0,-29.88,0.62,0,0],[6,0,-1,1789580400,1789581600,2375.07,2415.29,5225.15,-88.48,3.7,0.0,-92.19,2.28,0,0],[7,1,-1,1789679400,1789698000,76476.0,76886.8,9177.12,-49.3,6.45,0.0,-55.74,0.54,0,0],[8,0,-1,1789683000,1789695600,2443.19,2457.72,2931.83,-17.44,2.06,0.0,-19.5,0.59,0,0],[9,0,-1,1790153410,1790172000,2731.66,2698.13,6829.15,83.82,4.74,0.0,79.09,0.4,0,0],[10,1,-1,1790213400,1790239200,84200.1,83257.1,9262.01,103.73,6.43,0.0,97.3,0.45,0,0],[11,1,-1,1790317800,1790326800,84060.7,84601.9,9246.68,-59.53,6.5,0.0,-66.03,0.75,0,0],[12,0,-1,1790318400,1790324400,2670.16,2691.38,2937.18,-23.34,2.07,0.0,-25.41,0.97,0,0],[13,1,-1,1790350800,1790411400,83440.1,84247.9,4172.01,-40.39,2.94,0.0,-43.33,1.03,0,0],[14,0,-1,1790350800,1790473800,2672.65,2700.33,3741.71,-38.75,2.64,0.0,-41.39,1.25,0,0],[15,1,-1,1790451600,1790460000,83945.3,84305.6,6715.62,-28.82,4.72,0.0,-33.54,0.53,0,0],[16,0,-1,1790541000,1790554800,2687.59,2691.67,9137.81,-13.87,6.4,0.0,-20.28,0.58,0,0],[17,1,-1,1790548820,1790554200,84182.2,84674.1,2525.47,-14.76,1.78,0.0,-16.53,0.42,0,0],[18,1,-1,1790586600,1790595600,82600.0,82970.1,8260.0,-37.01,5.8,0.0,-42.81,0.58,0,0],[19,0,-1,1790717400,1790760600,2678.07,2687.79,8302.02,-30.13,5.83,0.0,-35.96,0.71,0,0],[20,1,-1,1790738400,1790760600,83132.7,83532.0,3325.31,-15.97,2.34,0.0,-18.31,0.79,0,0],[21,1,-1,1790813400,1790827800,83447.4,83717.3,9179.21,-29.69,6.44,0.0,-36.13,0.56,0,0],[22,0,-1,1790866200,1790875800,2685.88,2703.66,5103.17,-33.78,3.59,0.0,-37.37,0.95,0,0],[23,0,-1,1790986200,1790988600,2664.51,2675.6,9592.24,-39.92,6.73,0.0,-46.66,0.51,0,0],[24,1,-1,1791001820,1791034200,84491.1,84864.2,9294.02,-41.04,6.53,0.0,-47.57,0.54,0,0],[25,0,-1,1791204000,1791205800,2709.68,2721.84,6503.23,-29.18,4.57,0.0,-33.75,0.37,0,0],[26,1,-1,1791204000,1791207600,85832.9,86252.5,6008.3,-29.37,4.22,0.0,-33.59,0.4,0,0],[27,1,-1,1791325800,1791337800,85447.5,84330.1,9399.23,122.91,6.52,0.0,116.4,0.15,0,0],[28,0,-1,1791333000,1791337800,2693.02,2655.91,3231.62,44.53,2.24,0.0,42.29,0.17,0,0],[29,1,-1,1791360000,1791379200,84087.7,83275.1,9249.65,89.39,6.43,0.0,82.96,0.06,0,0],[30,1,-1,1791380400,1791388800,83068.6,83551.7,8306.86,-48.31,5.84,0.0,-54.15,0.62,0,0],[31,1,-1,1791424800,1791433200,83076.2,82838.4,9138.38,26.16,6.38,0.0,19.77,0.23,0,0],[32,1,-1,1791434400,1791443400,82538.2,83106.6,6603.06,-45.47,4.64,0.0,-50.12,0.6,0,0],[33,0,-1,1791448800,1791457800,2559.28,2530.14,6398.2,72.85,4.44,0.0,68.41,0.38,0,0],[34,1,-1,1791448810,1791466800,82806.2,82087.9,6624.5,57.46,4.61,0.0,52.86,0.4,0,0],[35,1,-1,1791472800,1791480000,81968.7,80705.9,5737.81,88.4,3.97,0.0,84.42,0.28,0,0],[36,0,-1,1791680400,1791732600,2503.06,2513.51,10012.24,-41.8,7.03,0.0,-48.83,1.26,0,0],[37,0,-1,1791816010,1791845400,2516.45,2465.06,5284.55,107.92,3.65,0.0,104.27,0.75,0,0],[38,1,-1,1791824400,1791835200,82471.1,83028.4,5772.98,-39.01,4.06,0.0,-43.07,0.68,0,0],[39,1,-1,1791846000,1791852000,82111.2,81266.1,8211.12,84.51,5.71,0.0,78.8,0.14,0,0],[40,0,-1,1791933000,1791937200,2498.37,2511.05,10243.32,-51.99,7.2,0.0,-59.18,0.51,0,0],[41,0,-1,1791970200,1791979800,2499.35,2510.25,8497.79,-37.06,5.97,0.0,-43.03,0.69,0,0],[42,1,-1,1791986400,1792030800,82291.7,80807.2,4937.5,89.07,3.41,0.0,85.66,0.25,0,0],[43,0,-1,1792025400,1792030800,2414.47,2344.39,4587.49,133.15,3.14,0.0,130.01,0.57,0,0],[44,1,-1,1792061560,1792072200,80907.0,80167.6,8090.7,73.94,5.63,0.0,68.31,0.3,0,0],[45,0,-1,1792068600,1792073400,2352.87,2375.61,2588.16,-25.01,1.82,0.0,-26.84,1.27,0,0],[46,1,-1,1792198200,1792287600,81456.2,81761.7,9774.74,-36.66,6.86,0.0,-43.52,0.51,0,0],[47,0,-1,1792250400,1792272000,2416.81,2392.97,3383.53,33.38,2.35,0.0,31.02,0.33,0,0],[48,1,-1,1792417200,1792458000,82212.1,81282.4,6576.97,74.38,4.57,0.0,69.81,0.4,0,0],[49,0,-1,1792417200,1792458000,2408.14,2377.61,6501.98,82.43,4.51,0.0,77.92,0.65,0,0],[50,0,-1,1792672800,1792675800,2399.46,2403.14,9357.89,-14.35,6.56,0.0,-20.91,0.74,0,0],[51,1,-1,1792688140,1792719600,81083.5,81586.1,7297.52,-45.23,5.13,0.0,-50.36,0.56,0,0],[52,1,-1,1792795200,1792851000,81109.8,80183.6,9733.18,111.14,6.76,0.0,104.39,0.25,0,0],[53,0,-1,1792828830,1792851000,2373.88,2344.39,3560.82,44.24,2.47,0.0,41.76,0.08,0,0],[54,0,-1,1792931400,1792939800,2326.95,2342.65,8609.72,-58.09,6.06,0.0,-64.15,0.73,0,0],[55,1,-1,1792970400,1792978800,80265.0,79579.7,9631.8,82.24,6.7,0.0,75.53,0.21,0,0],[56,0,-1,1792972200,1793028000,2316.33,2332.97,1853.06,-13.31,1.3,0.0,-14.62,1.19,0,0],[57,1,-1,1793002640,1793003400,79797.0,80272.5,8777.67,-52.3,6.17,0.0,-58.48,0.76,0,0],[58,0,-1,1793304600,1793306400,2310.56,2260.84,5083.23,109.38,3.5,0.0,105.88,1.11,0,0],[59,0,-1,1793346600,1793358000,2229.82,2245.34,5128.59,-35.7,3.61,0.0,-39.3,1.03,0,0],[60,0,-1,1793368200,1793371200,2215.22,2236.61,5095.01,-49.2,3.59,0.0,-52.79,1.02,0,0],[61,1,-1,1793623200,1793626200,77744.8,78076.5,9329.38,-39.8,6.55,0.0,-46.35,0.63,0,0],[62,1,-1,1793674800,1793679600,76696.5,77081.6,6135.72,-30.81,4.31,0.0,-35.12,0.56,0,0],[63,0,-1,1793674800,1793697000,2251.12,2262.17,6528.25,-32.05,4.59,0.0,-36.63,0.7,0,0],[64,0,-1,1793754600,1793761200,2264.34,2230.42,5660.85,84.8,3.92,0.0,80.88,0.6,0,0],[65,1,-1,1793880600,1793887800,80150.1,79400.0,9618.01,90.01,6.69,0.0,83.32,0.3,0,0],[66,0,-1,1793889600,1793890800,2366.62,2299.75,5443.23,153.8,3.73,0.0,150.07,0.98,0,0],[67,0,-1,1793913000,1794174600,2235.0,2125.85,4023.0,196.47,2.72,0.0,193.75,0.85,0,0],[68,1,-1,1793913050,1794174600,75949.9,74094.1,5316.49,129.91,3.66,0.0,126.25,0.59,0,0],[69,0,-1,1794205200,1794238200,2120.15,2135.59,5724.41,-41.69,4.03,0.0,-45.72,1.12,0,0],[70,1,-1,1794285600,1794317400,74685.8,73851.8,10456.01,116.76,7.26,0.0,109.5,0.39,0,0],[71,0,-1,1794301800,1794317400,2098.1,2063.58,2727.53,44.88,1.89,0.0,42.99,0.93,0,0],[72,1,-1,1794325200,1794384000,73231.7,74044.7,4393.9,-48.78,3.1,0.0,-51.88,1.25,0,0],[73,0,-1,1794359400,1794360600,2044.13,2059.01,6132.39,-44.64,4.31,0.0,-48.95,1.21,0,0],[74,0,-1,1794390000,1794393000,2048.5,2062.32,7579.45,-51.13,5.33,0.0,-56.47,0.82,0,0],[75,1,-1,1794409200,1794411000,73541.7,74075.4,8089.59,-58.71,5.69,0.0,-64.4,1.23,0,0],[76,1,-1,1794445800,1794484200,73785.2,72922.2,7378.52,86.3,5.12,0.0,81.18,0.39,0,0],[77,0,-1,1794458400,1794484200,2048.55,2021.7,4711.66,61.76,3.27,0.0,58.49,0.23,0,0],[78,0,-1,1794495080,1794541800,2000.52,1933.21,3800.99,127.89,2.6,0.0,125.29,1.36,0,0],[79,1,-1,1794525600,1794535800,71310.5,70593.7,7131.05,71.68,4.96,0.0,66.72,0.26,0,0],[80,1,-1,1794581400,1794622800,68926.1,67248.6,5514.09,134.2,3.79,0.0,130.41,0.43,0,0],[81,0,-1,1794604800,1794622800,1932.28,1888.69,4057.79,91.54,2.79,0.0,88.74,0.29,0,0],[82,0,-1,1794640800,1794649200,1893.9,1913.5,5492.31,-56.84,3.87,0.0,-60.71,0.8,0,0],[83,1,-1,1794690000,1794704400,64734.4,62685.3,4531.41,143.44,3.1,0.0,140.34,0.33,0,0],[84,0,-1,1794690000,1794706200,1782.67,1714.8,2852.27,108.59,1.94,0.0,106.65,0.65,0,0],[85,1,-1,1794760800,1794769800,64448.7,64913.5,5155.9,-37.18,3.63,0.0,-40.81,1.2,0,0],[86,1,-1,1794794400,1794795000,64537.5,65044.8,5163.0,-40.58,3.63,0.0,-44.22,0.72,0,0],[87,0,-1,1794813600,1794814200,1805.74,1820.56,5236.65,-42.98,3.69,0.0,-46.67,0.97,0,0],[88,0,-1,1794817200,1794838200,1806.76,1819.54,4697.58,-33.23,3.3,0.0,-36.53,1.03,0,0],[89,1,-1,1794831000,1794839400,64157.9,65361.7,4491.05,-84.27,3.19,0.0,-87.45,2.33,0,0],[90,0,-1,1794882600,1794885000,1812.28,1825.73,5618.07,-41.7,3.95,0.0,-45.65,0.44,0,0],[91,1,-1,1794882600,1794885600,64376.3,64970.5,6437.63,-59.42,4.54,0.0,-63.96,1.12,0,0],[92,0,-1,1794928200,1794930000,1799.24,1763.2,3778.4,75.68,2.61,0.0,73.08,1.01,0,0],[93,1,-1,1795005600,1795012200,64091.4,63371.9,7690.97,86.34,5.34,0.0,81.0,0.24,0,0],[94,0,-1,1795012800,1795020000,1769.86,1740.61,4601.64,76.05,3.18,0.0,72.87,1.54,0,0],[95,1,-1,1795014600,1795018800,63519.9,62517.1,3175.99,50.14,2.2,0.0,47.94,0.55,0,0],[96,1,-1,1795042210,1795042800,62088.1,62588.9,5587.93,-45.07,3.93,0.0,-49.01,0.85,0,0],[97,1,-1,1795051800,1795060800,62640.1,63352.7,4384.81,-49.88,3.09,0.0,-52.98,1.45,0,0],[98,1,-1,1795139400,1795187400,61873.3,60227.8,4331.13,115.19,2.97,0.0,112.21,0.82,0,0],[99,0,-1,1795186450,1795187400,1733.9,1679.86,2427.46,75.66,1.66,0.0,73.99,0.81,0,0],[100,1,-1,1795228220,1795231800,58876.2,57074.8,7065.14,216.17,4.84,0.0,211.33,0.01,0,0],[101,0,-1,1795228830,1795231800,1618.58,1571.81,2751.59,79.51,1.89,0.0,77.62,0.22,0,0],[102,1,-1,1795485600,1795489200,61062.4,59660.6,6106.24,140.18,4.2,0.0,135.98,0.05,0,0],[103,0,-1,1795509000,1795524000,1690.07,1701.24,5746.24,-37.98,4.04,0.0,-42.02,1.04,0,0],[104,1,-1,1795511400,1795521000,59830.2,60394.0,3589.81,-33.83,2.53,0.0,-36.36,1.0,0,0],[105,1,-1,1795533600,1795617000,59600.6,57812.7,3576.04,107.27,2.45,0.0,104.82,1.13,0,0],[106,0,-1,1795533600,1795617600,1668.84,1620.71,3170.8,91.45,2.17,0.0,89.27,1.25,0,0],[107,0,-1,1795620000,1795623600,1627.16,1646.51,2603.46,-30.96,1.84,0.0,-32.8,2.12,0,0],[108,1,-1,1795790400,1795791600,60128.6,59128.7,5411.57,89.99,3.74,0.0,86.25,2.14,0,0],[109,0,-1,1795790400,1795791600,1687.66,1641.19,4725.45,130.12,3.24,0.0,126.87,2.11,0,0],[110,1,-1,1795834220,1795849200,59929.1,59495.5,11386.53,82.38,7.93,0.0,74.45,0.22,0,0],[111,0,-1,1795842600,1795849200,1655.07,1649.05,3806.66,13.85,2.66,0.0,11.19,0.44,0,0],[112,1,-1,1795860700,1795940400,59405.3,58795.7,10692.95,109.73,7.43,0.0,102.3,0.47,0,0],[113,0,-1,1795862400,1795940400,1648.47,1626.23,3461.79,46.7,2.4,0.0,44.3,0.51,0,0],[114,0,-1,1796046000,1796076600,1647.49,1658.93,6095.71,-42.33,4.29,0.0,-46.62,0.76,0,0],[115,1,-1,1796052600,1796058600,58645.7,59203.0,2932.28,-27.87,2.07,0.0,-29.93,1.0,0,0],[116,1,-1,1796155940,1796167200,60521.4,59658.5,6052.14,86.29,4.19,0.0,82.1,0.22,0,0],[117,0,-1,1796159400,1796198400,1676.09,1687.98,3352.18,-23.78,2.36,0.0,-26.14,1.3,0,0],[118,1,-1,1796220600,1796230200,59561.6,59730.1,7743.01,-21.91,5.43,0.0,-27.34,1.04,0,0],[119,0,-1,1796247610,1796275200,1659.27,1615.59,6471.15,170.35,4.44,0.0,165.91,0.69,0,0],[120,1,-1,1796271600,1796274600,59135.7,58365.2,4730.86,61.64,3.28,0.0,58.36,0.26,0,0],[121,1,-1,1796350800,1796407200,52058.7,49925.7,2082.35,85.32,1.41,0.0,83.91,1.15,0,0],[122,0,-1,1796367000,1796379600,1554.17,1583.51,2331.26,-44.01,1.65,0.0,-45.66,2.27,0,0],[123,0,-1,1796416200,1796424000,1514.49,1405.07,2271.74,164.13,1.51,0.0,162.62,1.93,0,0],[124,1,-1,1796466600,1796467200,43629.4,43833.0,2181.47,-10.18,1.53,0.0,-11.71,2.81,0,0],[125,1,-1,1796512800,1796522400,42791.6,43680.0,2139.58,-44.42,1.52,0.0,-45.94,2.51,0,0],[126,0,-1,1796513400,1796519400,1317.12,1347.19,2107.39,-48.11,1.5,0.0,-49.61,1.94,0,0],[127,0,-1,1796605800,1796608200,1417.25,1445.01,3401.4,-66.62,2.41,0.0,-69.04,2.17,0,0],[128,0,-1,1796688000,1796728200,1442.2,1460.19,4182.38,-52.17,2.95,0.0,-55.12,1.13,0,0],[129,0,-1,1796782800,1796799600,1424.8,1439.56,5556.72,-57.56,3.92,0.0,-61.48,1.47,0,0],[130,0,-1,1796875800,1796943600,1476.68,1448.25,4577.71,88.13,3.16,0.0,84.97,0.99,0,0],[131,1,-1,1796887460,1796892600,48515.1,47603.4,3396.06,63.82,2.35,0.0,61.47,0.23,0,0],[132,1,-1,1796914800,1796958000,47862.2,46668.2,2393.11,59.7,1.65,0.0,58.05,0.37,0,0],[133,1,-1,1796975400,1796977800,46289.8,46645.0,5091.88,-39.07,3.58,0.0,-42.66,1.2,0,0],[134,0,-1,1796999400,1797001200,1441.14,1419.26,5188.1,78.77,3.59,0.0,75.18,0.22,0,0],[135,1,-1,1797000000,1797004200,46036.8,46680.8,2762.21,-38.64,1.95,0.0,-40.59,2.09,0,0],[136,0,-1,1797022800,1797033000,1435.83,1448.99,6030.49,-55.27,4.25,0.0,-59.52,1.01,0,0],[137,0,-1,1797180000,1797185400,1465.61,1477.18,6009.0,-47.44,4.23,0.0,-51.67,0.87,0,0],[138,1,-1,1797204410,1797236400,47721.4,47072.9,7635.42,103.76,5.29,0.0,98.47,0.58,0,0],[139,0,-1,1797212400,1797214800,1468.03,1475.71,3229.67,-16.9,2.27,0.0,-19.17,0.86,0,0],[140,1,-1,1797260400,1797261000,46639.0,47075.0,5596.68,-52.32,3.94,0.0,-56.26,0.77,0,0],[141,1,-1,1797267000,1797288000,46560.5,45260.2,3724.84,104.02,2.56,0.0,101.47,0.7,0,0],[142,1,-1,1797301200,1797309600,45483.9,44701.3,4548.39,78.26,3.14,0.0,75.12,0.4,0,0],[143,0,-1,1797303600,1797322800,1381.35,1356.36,3453.38,62.48,2.39,0.0,60.09,0.35,0,0],[144,1,-1,1797402000,1797412200,44604.1,43597.2,4906.45,110.76,3.38,0.0,107.38,0.24,0,0],[145,1,-1,1797582600,1797599400,44645.5,44002.3,5803.91,83.62,4.02,0.0,79.6,0.34,0,0],[146,1,-1,1797732600,1797735600,46784.1,46287.6,7953.3,84.41,5.53,0.0,78.88,0.43,0,0],[147,1,-1,1797762000,1797769200,46276.7,46539.9,8329.81,-47.38,5.85,0.0,-53.23,0.65,0,0],[148,0,-1,1797812400,1797821400,1533.4,1497.62,4753.54,110.92,3.27,0.0,107.65,0.11,0,0],[149,1,-1,1797820200,1797847800,45993.4,45170.7,3679.47,65.82,2.54,0.0,63.27,0.19,0,0],[150,1,-1,1797852600,1797871800,45059.7,45220.4,6308.36,-22.5,4.43,0.0,-26.93,0.88,0,0],[151,1,-1,1797901870,1797906000,44845.4,45325.7,7175.26,-76.85,5.06,0.0,-81.91,1.22,0,0],[152,0,-1,1798033200,1798038600,1509.48,1486.65,6188.87,93.6,4.29,0.0,89.32,0.64,0,0],[153,1,-1,1798278600,1798281000,48832.2,49032.7,8789.8,-36.09,6.17,0.0,-42.26,0.6,0,0],[154,1,-1,1798338000,1798344000,49133.2,49355.1,9826.64,-44.38,6.9,0.0,-51.28,0.56,0,0],[155,1,-1,1798347000,1798354800,49182.2,49374.5,10328.26,-40.38,7.25,0.0,-47.63,0.76,0,0],[156,0,-1,1798410710,1798431000,1585.13,1554.21,5230.93,102.04,3.61,0.0,98.43,0.17,0,0],[157,1,-1,1798413000,1798431600,49265.1,48337.4,2955.91,55.66,2.04,0.0,53.62,0.75,0,0],[158,0,-1,1798458600,1798464000,1533.3,1538.83,7513.17,-27.1,5.27,0.0,-32.37,0.7,0,0]]},"share_svg":"\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 675\" width=\"1200\" height=\"675\"\u003e\n  \u003cdefs\u003e\n    \u003clinearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"\u003e\n      \u003cstop offset=\"0%\" stop-color=\"#070a0f\"/\u003e\n      \u003cstop offset=\"100%\" stop-color=\"#0f1622\"/\u003e\n    \u003c/linearGradient\u003e\n    \u003clinearGradient id=\"eqFill\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"\u003e\n      \u003cstop offset=\"0%\" stop-color=\"#34d399\" stop-opacity=\"0.30\"/\u003e\n      \u003cstop offset=\"100%\" stop-color=\"#34d399\" stop-opacity=\"0.0\"/\u003e\n    \u003c/linearGradient\u003e\n  \u003c/defs\u003e\n  \u003crect width=\"1200\" height=\"675\" fill=\"url(#bg)\"/\u003e\n  \u003crect x=\"24\" y=\"24\" width=\"1152\" height=\"627\" rx=\"18\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/\u003e\n\n  \u003c!-- Header --\u003e\n  \u003ctext x=\"60\" y=\"76\" fill=\"#64748b\" font-size=\"14\" font-weight=\"700\" letter-spacing=\"2\" font-family=\"ui-monospace,SFMono-Regular,Menlo,monospace\"\u003eREA-QUANT · STRATEGY FORENSIC CARD\u003c/text\u003e\n  \u003ctext x=\"60\" y=\"128\" fill=\"#f8fafc\" font-size=\"40\" font-weight=\"800\" font-family=\"-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif\"\u003ebest_okx_A\u003c/text\u003e\n  \u003ctext x=\"60\" y=\"162\" fill=\"#94a3b8\" font-size=\"18\" font-family=\"ui-monospace,monospace\"\u003eARCHETYPE~: trend_momentum_breakout (71%)  ·  OBSERVABILITY: OBSERVABLE  ·  N=158 POS\u003c/text\u003e\n\n  \u003c!-- Verdict Stamp --\u003e\n  \u003crect x=\"820\" y=\"54\" width=\"320\" height=\"86\" rx=\"12\" fill=\"#1b2810\" stroke=\"#c8ff2e\" stroke-width=\"2\"/\u003e\n  \u003ctext x=\"980\" y=\"88\" text-anchor=\"middle\" fill=\"#c8ff2e\" font-size=\"18\" font-weight=\"800\" letter-spacing=\"1\" font-family=\"ui-monospace,monospace\"\u003eSYSTEMATIC BOT\u003c/text\u003e\n  \u003ctext x=\"980\" y=\"122\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"24\" font-weight=\"700\" font-family=\"ui-monospace,monospace\"\u003eBOT-NESS 72 / 100\u003c/text\u003e\n\n  \u003c!-- 4 KPI Cards --\u003e\n  \u003cg font-family=\"ui-monospace,SFMono-Regular,Menlo,monospace\"\u003e\n    \u003crect x=\"60\" y=\"198\" width=\"252\" height=\"118\" rx=\"12\" fill=\"#0d131d\" stroke=\"#1e293b\"/\u003e\n    \u003ctext x=\"82\" y=\"228\" fill=\"#64748b\" font-size=\"13\" font-weight=\"700\"\u003eNET PNL (USD)\u003c/text\u003e\n    \u003ctext x=\"82\" y=\"284\" fill=\"#34d399\" font-size=\"36\" font-weight=\"800\"\u003e$+2,958\u003c/text\u003e\n\n    \u003crect x=\"336\" y=\"198\" width=\"252\" height=\"118\" rx=\"12\" fill=\"#0d131d\" stroke=\"#1e293b\"/\u003e\n    \u003ctext x=\"358\" y=\"228\" fill=\"#64748b\" font-size=\"13\" font-weight=\"700\"\u003eWIN RATE / PF\u003c/text\u003e\n    \u003ctext x=\"358\" y=\"284\" fill=\"#f8fafc\" font-size=\"32\" font-weight=\"800\"\u003e47.5% · 1.802\u003c/text\u003e\n\n    \u003crect x=\"612\" y=\"198\" width=\"252\" height=\"118\" rx=\"12\" fill=\"#0d131d\" stroke=\"#1e293b\"/\u003e\n    \u003ctext x=\"634\" y=\"228\" fill=\"#64748b\" font-size=\"13\" font-weight=\"700\"\u003eDAILY SHARPE (ANN)\u003c/text\u003e\n    \u003ctext x=\"634\" y=\"284\" fill=\"#38bdf8\" font-size=\"36\" font-weight=\"800\"\u003e4.69\u003c/text\u003e\n\n    \u003crect x=\"888\" y=\"198\" width=\"252\" height=\"118\" rx=\"12\" fill=\"#0d131d\" stroke=\"#1e293b\"/\u003e\n    \u003ctext x=\"910\" y=\"228\" fill=\"#64748b\" font-size=\"13\" font-weight=\"700\"\u003eMAX DRAWDOWN\u003c/text\u003e\n    \u003ctext x=\"910\" y=\"284\" fill=\"#fb923c\" font-size=\"36\" font-weight=\"800\"\u003e-14.6%\u003c/text\u003e\n  \u003c/g\u003e\n\n  \u003c!-- Equity Sparkline --\u003e\n  \u003ctext x=\"60\" y=\"388\" fill=\"#94a3b8\" font-size=\"14\" font-weight=\"700\" letter-spacing=\"1\" font-family=\"ui-monospace,monospace\"\u003eRECONSTRUCTED EQUITY CURVE\u003c/text\u003e\n  \u003crect x=\"60\" y=\"400\" width=\"520\" height=\"168\" rx=\"10\" fill=\"#0b1018\" stroke=\"#1e293b\"/\u003e\n  \u003cpath d=\"M 60.0,529.4 L 63.3,526.7 L 66.6,528.8 L 69.9,530.4 L 73.2,532.1 L 76.5,533.3 L 79.7,536.8 L 83.0,537.5 L 86.3,539.7 L 89.6,536.6 L 92.9,532.9 L 96.2,533.9 L 99.5,536.4 L 102.8,538.1 L 106.1,539.3 L 109.4,540.9 L 112.7,541.6 L 115.9,542.3 L 119.2,544.0 L 122.5,545.3 L 125.8,546.0 L 129.1,547.4 L 132.4,548.8 L 135.7,550.6 L 139.0,552.4 L 142.3,553.7 L 145.6,555.0 L 148.9,550.6 L 152.2,548.9 L 155.4,545.8 L 158.7,547.8 L 162.0,547.1 L 165.3,549.0 L 168.6,546.4 L 171.9,544.4 L 175.2,541.2 L 178.5,543.0 L 181.8,544.7 L 185.1,540.7 L 188.4,537.7 L 191.6,539.9 L 194.9,541.6 L 198.2,538.3 L 201.5,533.3 L 204.8,530.7 L 208.1,531.8 L 211.4,530.6 L 214.7,532.2 L 218.0,529.6 L 221.3,526.6 L 224.6,527.4 L 227.8,529.3 L 231.1,525.3 L 234.4,523.7 L 237.7,526.2 L 241.0,523.3 L 244.3,525.5 L 247.6,526.1 L 250.9,522.1 L 254.2,523.6 L 257.5,525.6 L 260.8,527.3 L 264.1,528.7 L 267.3,530.1 L 270.6,527.0 L 273.9,523.8 L 277.2,518.1 L 280.5,510.7 L 283.8,505.9 L 287.1,507.6 L 290.4,503.5 L 293.7,501.8 L 297.0,503.7 L 300.3,505.7 L 303.5,507.8 L 306.8,510.3 L 310.1,507.2 L 313.4,504.9 L 316.7,502.4 L 320.0,497.6 L 323.3,492.6 L 326.6,489.3 L 329.9,491.6 L 333.2,486.2 L 336.5,482.1 L 339.7,483.7 L 343.0,485.4 L 346.3,487.2 L 349.6,488.6 L 352.9,491.9 L 356.2,493.6 L 359.5,496.1 L 362.8,493.3 L 366.1,490.2 L 369.4,488.4 L 372.7,485.6 L 375.9,487.5 L 379.2,489.5 L 382.5,485.2 L 385.8,482.4 L 389.1,474.3 L 392.4,471.4 L 395.7,466.2 L 399.0,467.6 L 402.3,469.2 L 405.6,465.2 L 408.9,461.8 L 412.2,463.0 L 415.4,459.7 L 418.7,454.9 L 422.0,452.0 L 425.3,451.6 L 428.6,447.7 L 431.9,446.0 L 435.2,447.2 L 438.5,448.9 L 441.8,445.8 L 445.1,446.8 L 448.4,447.8 L 451.6,445.6 L 454.9,439.3 L 458.2,441.0 L 461.5,437.8 L 464.8,431.6 L 468.1,432.1 L 471.4,434.0 L 474.7,435.7 L 478.0,438.3 L 481.3,440.4 L 484.6,442.8 L 487.8,440.4 L 491.1,437.2 L 494.4,435.0 L 497.7,436.6 L 501.0,433.8 L 504.3,435.3 L 507.6,437.6 L 510.9,439.5 L 514.2,440.3 L 517.5,436.5 L 520.8,438.7 L 524.1,434.8 L 527.3,431.9 L 530.6,429.6 L 533.9,425.5 L 537.2,422.5 L 540.5,419.5 L 543.8,421.5 L 547.1,417.4 L 550.4,415.0 L 553.7,416.0 L 557.0,419.2 L 560.3,415.7 L 563.5,417.4 L 566.8,419.3 L 570.1,421.1 L 573.4,417.4 L 576.7,415.3 L 580.0,416.6 L 580,555 L 60,555 Z\" fill=\"url(#eqFill)\"/\u003e\n  \u003cpath d=\"M 60.0,529.4 L 63.3,526.7 L 66.6,528.8 L 69.9,530.4 L 73.2,532.1 L 76.5,533.3 L 79.7,536.8 L 83.0,537.5 L 86.3,539.7 L 89.6,536.6 L 92.9,532.9 L 96.2,533.9 L 99.5,536.4 L 102.8,538.1 L 106.1,539.3 L 109.4,540.9 L 112.7,541.6 L 115.9,542.3 L 119.2,544.0 L 122.5,545.3 L 125.8,546.0 L 129.1,547.4 L 132.4,548.8 L 135.7,550.6 L 139.0,552.4 L 142.3,553.7 L 145.6,555.0 L 148.9,550.6 L 152.2,548.9 L 155.4,545.8 L 158.7,547.8 L 162.0,547.1 L 165.3,549.0 L 168.6,546.4 L 171.9,544.4 L 175.2,541.2 L 178.5,543.0 L 181.8,544.7 L 185.1,540.7 L 188.4,537.7 L 191.6,539.9 L 194.9,541.6 L 198.2,538.3 L 201.5,533.3 L 204.8,530.7 L 208.1,531.8 L 211.4,530.6 L 214.7,532.2 L 218.0,529.6 L 221.3,526.6 L 224.6,527.4 L 227.8,529.3 L 231.1,525.3 L 234.4,523.7 L 237.7,526.2 L 241.0,523.3 L 244.3,525.5 L 247.6,526.1 L 250.9,522.1 L 254.2,523.6 L 257.5,525.6 L 260.8,527.3 L 264.1,528.7 L 267.3,530.1 L 270.6,527.0 L 273.9,523.8 L 277.2,518.1 L 280.5,510.7 L 283.8,505.9 L 287.1,507.6 L 290.4,503.5 L 293.7,501.8 L 297.0,503.7 L 300.3,505.7 L 303.5,507.8 L 306.8,510.3 L 310.1,507.2 L 313.4,504.9 L 316.7,502.4 L 320.0,497.6 L 323.3,492.6 L 326.6,489.3 L 329.9,491.6 L 333.2,486.2 L 336.5,482.1 L 339.7,483.7 L 343.0,485.4 L 346.3,487.2 L 349.6,488.6 L 352.9,491.9 L 356.2,493.6 L 359.5,496.1 L 362.8,493.3 L 366.1,490.2 L 369.4,488.4 L 372.7,485.6 L 375.9,487.5 L 379.2,489.5 L 382.5,485.2 L 385.8,482.4 L 389.1,474.3 L 392.4,471.4 L 395.7,466.2 L 399.0,467.6 L 402.3,469.2 L 405.6,465.2 L 408.9,461.8 L 412.2,463.0 L 415.4,459.7 L 418.7,454.9 L 422.0,452.0 L 425.3,451.6 L 428.6,447.7 L 431.9,446.0 L 435.2,447.2 L 438.5,448.9 L 441.8,445.8 L 445.1,446.8 L 448.4,447.8 L 451.6,445.6 L 454.9,439.3 L 458.2,441.0 L 461.5,437.8 L 464.8,431.6 L 468.1,432.1 L 471.4,434.0 L 474.7,435.7 L 478.0,438.3 L 481.3,440.4 L 484.6,442.8 L 487.8,440.4 L 491.1,437.2 L 494.4,435.0 L 497.7,436.6 L 501.0,433.8 L 504.3,435.3 L 507.6,437.6 L 510.9,439.5 L 514.2,440.3 L 517.5,436.5 L 520.8,438.7 L 524.1,434.8 L 527.3,431.9 L 530.6,429.6 L 533.9,425.5 L 537.2,422.5 L 540.5,419.5 L 543.8,421.5 L 547.1,417.4 L 550.4,415.0 L 553.7,416.0 L 557.0,419.2 L 560.3,415.7 L 563.5,417.4 L 566.8,419.3 L 570.1,421.1 L 573.4,417.4 L 576.7,415.3 L 580.0,416.6\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"3\" stroke-linejoin=\"round\"/\u003e\n\n  \u003c!-- Bot-ness Evidence --\u003e\n  \u003ctext x=\"640\" y=\"388\" fill=\"#94a3b8\" font-size=\"14\" font-weight=\"700\" letter-spacing=\"1\" font-family=\"ui-monospace,monospace\"\u003ePROGRAMMATIC FINGERPRINT AXES\u003c/text\u003e\n  \u003ctext x=\"640\" y=\"428\" fill=\"#94a3b8\" font-size=\"13\" font-family=\"ui-monospace,SFMono-Regular,Menlo,monospace\"\u003eclock and batch timing\u003c/text\u003e\u003crect x=\"860\" y=\"415\" width=\"280\" height=\"16\" rx=\"4\" fill=\"#161c26\"/\u003e\u003crect x=\"860\" y=\"415\" width=\"280.0\" height=\"16\" rx=\"4\" fill=\"#c8ff2e\"/\u003e\u003ctext x=\"1146\" y=\"428\" text-anchor=\"end\" fill=\"#e2e8f0\" font-size=\"12\" font-family=\"ui-monospace,monospace\"\u003e25\u003c/text\u003e\u003ctext x=\"640\" y=\"459\" fill=\"#94a3b8\" font-size=\"13\" font-family=\"ui-monospace,SFMono-Regular,Menlo,monospace\"\u003epassive execution discipline\u003c/text\u003e\u003crect x=\"860\" y=\"446\" width=\"280\" height=\"16\" rx=\"4\" fill=\"#161c26\"/\u003e\u003crect x=\"860\" y=\"446\" width=\"224.0\" height=\"16\" rx=\"4\" fill=\"#c8ff2e\"/\u003e\u003ctext x=\"1146\" y=\"459\" text-anchor=\"end\" fill=\"#e2e8f0\" font-size=\"12\" font-family=\"ui-monospace,monospace\"\u003e20\u003c/text\u003e\u003ctext x=\"640\" y=\"490\" fill=\"#94a3b8\" font-size=\"13\" font-family=\"ui-monospace,SFMono-Regular,Menlo,monospace\"\u003edeterministic sizing law\u003c/text\u003e\u003crect x=\"860\" y=\"477\" width=\"280\" height=\"16\" rx=\"4\" fill=\"#161c26\"/\u003e\u003crect x=\"860\" y=\"477\" width=\"168.0\" height=\"16\" rx=\"4\" fill=\"#c8ff2e\"/\u003e\u003ctext x=\"1146\" y=\"490\" text-anchor=\"end\" fill=\"#e2e8f0\" font-size=\"12\" font-family=\"ui-monospace,monospace\"\u003e15\u003c/text\u003e\u003ctext x=\"640\" y=\"521\" fill=\"#94a3b8\" font-size=\"13\" font-family=\"ui-monospace,SFMono-Regular,Menlo,monospace\"\u003estatistical systematic signal\u003c/text\u003e\u003crect x=\"860\" y=\"508\" width=\"280\" height=\"16\" rx=\"4\" fill=\"#161c26\"/\u003e\u003crect x=\"860\" y=\"508\" width=\"134.4\" height=\"16\" rx=\"4\" fill=\"#c8ff2e\"/\u003e\u003ctext x=\"1146\" y=\"521\" text-anchor=\"end\" fill=\"#e2e8f0\" font-size=\"12\" font-family=\"ui-monospace,monospace\"\u003e12\u003c/text\u003e\u003ctext x=\"640\" y=\"552\" fill=\"#94a3b8\" font-size=\"13\" font-family=\"ui-monospace,SFMono-Regular,Menlo,monospace\"\u003elattice and tick precision\u003c/text\u003e\u003crect x=\"860\" y=\"539\" width=\"280\" height=\"16\" rx=\"4\" fill=\"#161c26\"/\u003e\u003crect x=\"860\" y=\"539\" width=\"4.0\" height=\"16\" rx=\"4\" fill=\"#c8ff2e\"/\u003e\u003ctext x=\"1146\" y=\"552\" text-anchor=\"end\" fill=\"#e2e8f0\" font-size=\"12\" font-family=\"ui-monospace,monospace\"\u003e0\u003c/text\u003e\n\n  \u003c!-- Footer --\u003e\n  \u003cline x1=\"60\" y1=\"598\" x2=\"1140\" y2=\"598\" stroke=\"#1e293b\" stroke-width=\"1\"/\u003e\n  \u003ctext x=\"60\" y=\"628\" fill=\"#fb923c\" font-size=\"13\" font-family=\"ui-monospace,monospace\"\u003eFLAGS: NONE\u003c/text\u003e\n  \u003ctext x=\"1140\" y=\"628\" text-anchor=\"end\" fill=\"#64748b\" font-size=\"13\" font-family=\"ui-monospace,monospace\"\u003eREA-QUANT · github.com/rzr002/rea-quant · NOT FINANCIAL ADVICE\u003c/text\u003e\n\u003c/svg\u003e\n"}</script>
+<script>
+const DATA = JSON.parse(document.getElementById("rea-data").textContent);
+
+function esc(s) {
+  return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+}
+
+const GLOSS = JSON.parse(document.getElementById("rea-glossary").textContent);
+let activePopBtn = null;
+let popOpenedAt = 0;
+
+function kLabel(k) {
+  const m = GLOSS.kernels && GLOSS.kernels[k || "GATED"];
+  return m ? m.zh : (k || "不可复现");
+}
+function kDesc(k) {
+  const m = GLOSS.kernels && GLOSS.kernels[k || "GATED"];
+  return m ? m.desc : "";
+}
+function lLabel(l) {
+  const m = GLOSS.lights && GLOSS.lights[String(l || "").toUpperCase()];
+  return m ? m.zh : (l || "未知");
+}
+function exitLabel(code) {
+  const m = GLOSS.exits && GLOSS.exits[code];
+  return m ? m : (code || "—");
+}
+function warnLabel(code) {
+  const m = GLOSS.warnings && GLOSS.warnings[code];
+  return m ? m.zh : code;
+}
+
+function openTermPop(anchorEl, key, customObj) {
+  const pop = document.getElementById("termPop");
+  if (!pop) return;
+  if (activePopBtn === anchorEl && pop.classList.contains("open")) {
+    closeTermPop();
+    return;
+  }
+  const info = customObj || (GLOSS.terms && GLOSS.terms[key]);
+  if (!info) return;
+  if (activePopBtn) activePopBtn.classList.remove("active");
+  activePopBtn = anchorEl;
+  if (anchorEl && anchorEl.classList) anchorEl.classList.add("active");
+
+  document.getElementById("tpTitle").textContent = info.title || key;
+  document.getElementById("tpTech").textContent = info.tech || "";
+  document.getElementById("tpBody").textContent = info.simple || "";
+  const jEl = document.getElementById("tpJudge");
+  if (info.judge) {
+    jEl.textContent = info.judge;
+    jEl.style.display = "block";
+  } else {
+    jEl.style.display = "none";
+  }
+
+  pop.classList.add("open");
+  pop.setAttribute("aria-hidden", "false");
+  popOpenedAt = Date.now();
+  const r = anchorEl.getBoundingClientRect();
+  const pw = pop.offsetWidth || 320;
+  const ph = pop.offsetHeight || 160;
+  let left = r.left + r.width / 2 - pw / 2;
+  left = Math.max(12, Math.min(window.innerWidth - pw - 12, left));
+  let top = r.bottom + 8;
+  if (top + ph > window.innerHeight - 12) {
+    top = Math.max(12, r.top - ph - 8);
+  }
+  pop.style.left = left + "px";
+  pop.style.top = top + "px";
+}
+
+function closeTermPop() {
+  const pop = document.getElementById("termPop");
+  if (pop) {
+    pop.classList.remove("open");
+    pop.setAttribute("aria-hidden", "true");
+  }
+  if (activePopBtn) {
+    activePopBtn.classList.remove("active");
+    activePopBtn = null;
+  }
+}
+
+function renderGlossaryList(q) {
+  const body = document.getElementById("glossBody");
+  const cntEl = document.getElementById("glossCount");
+  if (!body) return;
+  const kw = String(q || "").trim().toLowerCase();
+  const byCat = {};
+  const totalAll = Object.keys(GLOSS.terms || {}).length;
+  let matched = 0;
+  Object.entries(GLOSS.terms || {}).forEach(([k, v]) => {
+    const hay = [k, v.title, v.tech, v.simple, v.judge, v.category].join(" ").toLowerCase();
+    if (kw && !hay.includes(kw)) return;
+    matched += 1;
+    const cat = v.category || "其他";
+    if (!byCat[cat]) byCat[cat] = [];
+    byCat[cat].push(v);
+  });
+  if (cntEl) cntEl.textContent = kw ? `匹配 ${matched} / ${totalAll}` : `共 ${totalAll} 条`;
+  const cats = Object.keys(byCat);
+  if (!cats.length) {
+    body.innerHTML = '<div class="muted" style="text-align:center;padding:24px;">没有找到相关术语，换个关键词试试。</div>';
+    return;
+  }
+  body.innerHTML = cats.map(cat =>
+    `<div class="gloss-cat">${esc(cat)}</div><div class="gloss-grid">` +
+    byCat[cat].map(v =>
+      `<div class="gloss-card"><div class="gt">${esc(v.title)}</div><div class="ge">${esc(v.tech)}</div><div class="gs">${esc(v.simple)}</div><div class="gj">${esc(v.judge)}</div></div>`
+    ).join("") + `</div>`
+  ).join("");
+}
+
+function openGlossary() {
+  closeTermPop();
+  renderGlossaryList("");
+  const inp = document.getElementById("glossSearch");
+  if (inp) inp.value = "";
+  document.getElementById("glossBackdrop").classList.add("open");
+}
+function closeGlossary() {
+  document.getElementById("glossBackdrop").classList.remove("open");
+}
+
+document.addEventListener("click", (e) => {
+  const pop = document.getElementById("termPop");
+  if (!pop || !pop.classList.contains("open")) return;
+  if (pop.contains(e.target) || (activePopBtn && activePopBtn.contains(e.target))) return;
+  closeTermPop();
+});
+window.addEventListener("scroll", () => { if (Date.now() - popOpenedAt > 200) closeTermPop(); }, { passive: true });
+window.addEventListener("resize", closeTermPop);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { closeTermPop(); closeGlossary(); }
+});
+
+function css(name) {
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+}
+function applyTheme(t) {
+  document.documentElement.setAttribute("data-theme", t);
+  const btn = document.getElementById("themeBtn");
+  if (btn) btn.textContent = t === "dark" ? "浅色纸面" : "深色模式";
+  const tip = document.getElementById("chartTip");
+  if (tip) tip.style.display = "none";
+  hoverIdx = -1;
+  try { localStorage.setItem("rea_quant_theme", t); } catch (e) {}
+  if (!DATA.is_gated) drawCharts();
+}
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute("data-theme") || "light";
+  applyTheme(cur === "dark" ? "light" : "dark");
+}
+(function initTheme() {
+  try {
+    const saved = localStorage.getItem("rea_quant_theme");
+    if (saved === "dark" || saved === "light") {
+      document.documentElement.setAttribute("data-theme", saved);
+      const btn = document.getElementById("themeBtn");
+      if (btn) btn.textContent = saved === "dark" ? "浅色纸面" : "深色模式";
+    }
+  } catch (e) {}
+})();
+
+function downloadCardPng() {
+  if (!DATA.share_svg) return;
+  const img = new Image();
+  const blob = new Blob([DATA.share_svg], {type:"image/svg+xml;charset=utf-8"});
+  const url = URL.createObjectURL(blob);
+  img.onload = () => {
+    const cv = document.createElement("canvas"); cv.width = 2400; cv.height = 1350;
+    const ctx = cv.getContext("2d"); ctx.scale(2, 2); ctx.drawImage(img, 0, 0);
+    URL.revokeObjectURL(url);
+    const a = document.createElement("a"); a.download = (DATA.slug || "strategy") + "-card.png";
+    a.href = cv.toDataURL("image/png"); a.click();
+  };
+  img.src = url;
+}
+
+// ---------- Interactive HiDPI Equity & Underwater Drawdown Dual Chart ----------
+let curveMode = "continuous";
+let activeSeries = null;
+let hoverIdx = -1;
+
+function buildDisplaySeries(mode) {
+  const dev = DATA.series && DATA.series.dev;
+  const vir = DATA.series && DATA.series.virgin;
+  const out = { dates:[], eq:[], ret:[], dd:[], btcEq:[], btcBase:[], act:[], exp:[], cash:[], warm:[], phase:[], splitIdx:-1 };
+
+  function appendBlock(blk, phaseName, scaleFactor, startEqRef, btcStartRef) {
+    if (!blk || !blk.dates || !blk.dates.length) return;
+    let btcVal = btcStartRef;
+    const phaseBtcBase = btcStartRef;
+    for (let i = 0; i < blk.dates.length; i++) {
+      out.dates.push(blk.dates[i]);
+      const e = blk.eq[i] * scaleFactor;
+      out.eq.push(e);
+      out.ret.push(blk.ret[i]);
+      out.act.push(blk.act[i]);
+      out.exp.push(blk.exp[i]);
+      out.cash.push(blk.cash[i]);
+      out.warm.push(blk.warm[i]);
+      out.phase.push(blk.warm[i] ? "WARMUP" : phaseName);
+      if (blk.btc_ret && blk.btc_ret[i] !== null && blk.btc_ret[i] !== undefined) {
+        btcVal = btcVal * (1 + blk.btc_ret[i]);
+        out.btcEq.push(btcVal);
+        out.btcBase.push(phaseBtcBase);
+      } else {
+        out.btcEq.push(null);
+        out.btcBase.push(phaseBtcBase);
+      }
+    }
+  }
+
+  if (mode === "dev_only" && dev) {
+    appendBlock(dev, "DEV", 1.0, dev.eq[0] || 10000, dev.eq[0] || 10000);
+  } else if (mode === "virgin_only" && vir) {
+    appendBlock(vir, "VIRGIN", 1.0, vir.eq[0] || 10000, vir.eq[0] || 10000);
+  } else if (mode === "cold_start" && dev && vir) {
+    appendBlock(dev, "DEV", 1.0, dev.eq[0] || 10000, dev.eq[0] || 10000);
+    out.splitIdx = out.dates.length;
+    appendBlock(vir, "VIRGIN", 1.0, vir.eq[0] || 10000, vir.eq[0] || 10000);
+  } else if (dev && vir) {
+    const d0 = dev.eq[0] || 10000;
+    appendBlock(dev, "DEV", 1.0, d0, d0);
+    out.splitIdx = out.dates.length;
+    const lastDevEq = out.eq.length ? out.eq[out.eq.length - 1] : 10000;
+    const vir0 = vir.eq[0] || 10000;
+    const sf = lastDevEq / Math.max(vir0, 1e-9);
+    const lastBtc = out.btcEq.length && out.btcEq[out.btcEq.length - 1] !== null ? out.btcEq[out.btcEq.length - 1] : lastDevEq;
+    appendBlock(vir, "VIRGIN", sf, lastDevEq, lastBtc);
+    for (let i = out.splitIdx; i < out.btcBase.length; i++) out.btcBase[i] = d0;
+  } else if (dev) {
+    appendBlock(dev, "DEV", 1.0, dev.eq[0] || 10000, dev.eq[0] || 10000);
+  } else if (vir) {
+    appendBlock(vir, "VIRGIN", 1.0, vir.eq[0] || 10000, vir.eq[0] || 10000);
+  }
+
+  // Compute underwater drawdown (reset peak at split in cold_start mode!)
+  let peak = -Infinity;
+  for (let i = 0; i < out.eq.length; i++) {
+    if (mode === "cold_start" && i === out.splitIdx) peak = -Infinity;
+    if (out.eq[i] > peak) peak = out.eq[i];
+    out.dd.push(peak > 1e-9 ? ((out.eq[i] - peak) / peak) * 100 : 0);
+  }
+  return out;
+}
+
+function setupHiDpi(canvas) {
+  const dpr = Math.max(1, window.devicePixelRatio || 1);
+  const rect = canvas.getBoundingClientRect();
+  const w = Math.max(280, Math.floor(rect.width));
+  const h = Math.max(110, Math.floor(rect.height));
+  if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+    canvas.width = Math.floor(w * dpr);
+    canvas.height = Math.floor(h * dpr);
+  }
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return { ctx, W: w, H: h };
+}
+
+function drawCharts() {
+  const eqC = document.getElementById("eqCanvas");
+  const ddC = document.getElementById("ddCanvas");
+  if (!eqC || !ddC) return;
+  activeSeries = buildDisplaySeries(curveMode);
+  const s = activeSeries;
+  const showBtc = document.getElementById("chkBtc") && document.getElementById("chkBtc").checked;
+  const useLog = document.getElementById("chkLog") && document.getElementById("chkLog").checked;
+  const showBands = document.getElementById("chkBands") && document.getElementById("chkBands").checked;
+
+  const { ctx: g1, W: W1, H: H1 } = setupHiDpi(eqC);
+  const { ctx: g2, W: W2, H: H2 } = setupHiDpi(ddC);
+  g1.clearRect(0, 0, W1, H1);
+  g2.clearRect(0, 0, W2, H2);
+
+  const n = s.dates.length;
+  if (n < 2) {
+    g1.fillStyle = css("--muted"); g1.font = "13px ui-monospace,monospace";
+    g1.fillText("No daily equity curve available.", 20, 40);
+    return;
+  }
+
+  const padL = 62, padR = 18, padT = 26, padB = 26;
+  const plotW = W1 - padL - padR;
+  const xOf = (i) => padL + plotW * (i / (n - 1));
+
+  // Visual two-zone phase background tint (clearly separates Historical vs Holdout Blind Test!)
+  if (s.splitIdx > 0 && s.splitIdx < n) {
+    const sx = xOf(s.splitIdx);
+    g1.fillStyle = css("--pos-bg"); g1.globalAlpha = 0.55;
+    g1.fillRect(sx, padT, W1 - padR - sx, H1 - padT - padB);
+    g1.globalAlpha = 1;
+    g2.fillStyle = css("--pos-bg"); g2.globalAlpha = 0.45;
+    g2.fillRect(sx, 10, W2 - padR - sx, H2 - 34);
+    g2.globalAlpha = 1;
+  }
+
+  // Optional warmup & cash regime bands on BOTH charts
+  if (showBands) {
+    const bw = Math.max(1.5, plotW / n + 0.6);
+    for (let i = 0; i < n; i++) {
+      if (s.warm[i]) {
+        g1.fillStyle = css("--warm-band"); g1.fillRect(xOf(i) - bw/2, padT, bw, H1 - padT - padB);
+        g2.fillStyle = css("--warm-band"); g2.fillRect(xOf(i) - bw/2, 10, bw, H2 - 34);
+      } else if (s.cash[i] && s.act[i] === 0) {
+        g1.fillStyle = css("--cash-band"); g1.fillRect(xOf(i) - bw/2, padT, bw, H1 - padT - padB);
+      }
+    }
+  }
+
+  // Equity Y scaling
+  const yVals = s.eq.filter(v => Number.isFinite(v) && (!useLog || v > 0));
+  if (showBtc) {
+    s.btcEq.forEach(v => { if (v !== null && Number.isFinite(v) && (!useLog || v > 0)) yVals.push(v); });
+  }
+  const tf = (v) => useLog ? Math.log10(Math.max(v, 1)) : v;
+  let yMin = Math.min(...yVals.map(tf)), yMax = Math.max(...yVals.map(tf));
+  if (Math.abs(yMax - yMin) < 1e-6) { yMin -= 1; yMax += 1; }
+  const ySpan = (yMax - yMin) * 1.08;
+  yMin -= (yMax - yMin) * 0.04;
+  const yOf1 = (v) => padT + (H1 - padT - padB) * (1 - (tf(v) - yMin) / ySpan);
+
+  // Gridlines & Y labels on Equity
+  g1.strokeStyle = css("--border"); g1.lineWidth = 1;
+  g1.font = "11px ui-monospace,monospace"; g1.fillStyle = css("--muted");
+  for (let k = 0; k <= 4; k++) {
+    const frac = k / 4;
+    const y = padT + (H1 - padT - padB) * frac;
+    const rawV = yMin + ySpan * (1 - frac);
+    const dispV = useLog ? Math.pow(10, rawV) : rawV;
+    g1.beginPath(); g1.moveTo(padL, y); g1.lineTo(W1 - padR, y); g1.stroke();
+    g1.fillText("$" + (dispV >= 1000 ? (dispV/1000).toFixed(1)+"k" : dispV.toFixed(0)), 6, y + 4);
+  }
+
+  // BTC benchmark curve
+  if (showBtc && s.btcEq.some(v => v !== null)) {
+    g1.save();
+    g1.strokeStyle = css("--muted"); g1.lineWidth = 1.6; g1.setLineDash([5, 4]);
+    g1.beginPath();
+    let started = false;
+    for (let i = 0; i < n; i++) {
+      const v = s.btcEq[i];
+      if (v === null || (useLog && v <= 0)) { started = false; continue; }
+      const x = xOf(i), y = yOf1(v);
+      if (!started || (curveMode === "cold_start" && i === s.splitIdx)) { g1.moveTo(x, y); started = true; } else g1.lineTo(x, y);
+    }
+    g1.stroke(); g1.restore();
+  }
+
+  // Strategy NAV curve (break segment at cold_start split!)
+  const isUp = s.eq[n - 1] >= s.eq[0];
+  const lineCol = isUp ? css("--pos") : css("--neg");
+  g1.strokeStyle = lineCol; g1.lineWidth = 2.2;
+  g1.beginPath();
+  for (let i = 0; i < n; i++) {
+    const x = xOf(i), y = yOf1(s.eq[i]);
+    if (i === 0 || (curveMode === "cold_start" && i === s.splitIdx)) g1.moveTo(x, y);
+    else g1.lineTo(x, y);
+  }
+  g1.stroke();
+
+  // Underwater Drawdown chart
+  const ddMin = Math.min(-5, ...s.dd);
+  const ddCap = DATA.lockbox && DATA.lockbox.max_intraday_mdd_pct;
+  const ddFloor = Math.min(ddMin * 1.12, ddCap ? ddCap * 1.12 : -5);
+  const yOf2 = (d) => 10 + (H2 - 34) * (d / ddFloor);
+
+  g2.strokeStyle = css("--border"); g2.lineWidth = 1;
+  g2.font = "10.5px ui-monospace,monospace"; g2.fillStyle = css("--muted");
+  for (let k = 0; k <= 3; k++) {
+    const dVal = ddFloor * (k / 3);
+    const y = yOf2(dVal);
+    g2.beginPath(); g2.moveTo(padL, y); g2.lineTo(W2 - padR, y); g2.stroke();
+    g2.fillText(dVal.toFixed(0) + "%", 10, y + 3);
+  }
+
+  // Fill drawdown area
+  g2.fillStyle = css("--neg-bg");
+  g2.beginPath();
+  g2.moveTo(xOf(0), yOf2(0));
+  for (let i = 0; i < n; i++) g2.lineTo(xOf(i), yOf2(s.dd[i]));
+  g2.lineTo(xOf(n - 1), yOf2(0));
+  g2.closePath();
+  g2.fill();
+
+  g2.strokeStyle = css("--neg"); g2.lineWidth = 1.6;
+  g2.beginPath();
+  for (let i = 0; i < n; i++) {
+    const x = xOf(i), y = yOf2(s.dd[i]);
+    if (i === 0 || (curveMode === "cold_start" && i === s.splitIdx)) g2.moveTo(x, y);
+    else g2.lineTo(x, y);
+  }
+  g2.stroke();
+
+  // Adaptive Lockbox MDD cap line on DD chart (anchored on LEFT edge so it never overlaps right-side drawdown stroke)
+  if (ddCap !== null && ddCap !== undefined && ddCap < 0) {
+    const yCap = yOf2(ddCap);
+    g2.save();
+    g2.strokeStyle = css("--gold-line"); g2.lineWidth = 1.3; g2.setLineDash([4, 4]);
+    g2.beginPath(); g2.moveTo(padL, yCap); g2.lineTo(W2 - padR, yCap); g2.stroke();
+    g2.setLineDash([]);
+    const capTxt = "回撤红线 " + ddCap.toFixed(1) + "%";
+    g2.font = "bold 10px ui-monospace,monospace";
+    const cw = g2.measureText(capTxt).width + 10;
+    const ch = 15;
+    const cx = padL + 6;
+    const cy = Math.min(H2 - 24 - ch - 2, Math.max(12, yCap - ch - 3));
+    g2.fillStyle = css("--surface"); g2.globalAlpha = 0.94;
+    g2.fillRect(cx, cy, cw, ch);
+    g2.globalAlpha = 1; g2.strokeStyle = css("--gold-line"); g2.lineWidth = 1;
+    g2.strokeRect(cx, cy, cw, ch);
+    g2.fillStyle = css("--gold");
+    g2.fillText(capTxt, cx + 5, cy + 11);
+    g2.restore();
+  }
+
+  // Gold SHA-256 Virgin Lockbox vertical divider + explicit phase zone banners on Equity chart
+  const tl = DATA.timeline || {};
+  if (s.splitIdx > 0 && s.splitIdx < n) {
+    const sx = xOf(s.splitIdx);
+    const shaLbl = "🔒 锁死参数" + (DATA.lockbox.virgin_start_date ? " · " + DATA.lockbox.virgin_start_date : "");
+    [ [g1, padT, H1 - padB], [g2, 10, H2 - 24] ].forEach(([g, y0, y1]) => {
+      g.save();
+      g.strokeStyle = css("--gold-line"); g.lineWidth = 2; g.setLineDash([6, 4]);
+      g.beginPath(); g.moveTo(sx, y0); g.lineTo(sx, y1); g.stroke();
+      g.restore();
+    });
+    g1.save();
+    g1.font = "bold 10.5px -apple-system,sans-serif";
+    const tw = g1.measureText(shaLbl).width + 12;
+    const bx = Math.min(W1 - padR - tw, Math.max(padL + 4, sx - tw / 2));
+    g1.fillStyle = css("--gold-line"); g1.fillRect(bx, 3, tw, 17);
+    g1.fillStyle = "#fff"; g1.fillText(shaLbl, bx + 6, 15);
+    // Subtle zone header labels inside left/right halves
+    if (sx - padL > 140) {
+      g1.fillStyle = css("--muted"); g1.font = "bold 10.5px -apple-system,sans-serif";
+      const dTxt = "历史回测区" + (tl.dev_short ? " (" + tl.dev_short + ")" : "");
+      g1.fillText(dTxt, padL + 8, padT + 14);
+    }
+    if (W1 - padR - sx > 95) {
+      g1.fillStyle = css("--pos"); g1.font = "bold 10.5px -apple-system,sans-serif";
+      const vTxt = "留出盲测" + (tl.vir_days ? " (" + tl.vir_days + "天)" : "");
+      g1.fillText(vTxt, sx + 8, padT + 14);
+    }
+    g1.restore();
+  }
+
+  // X-axis date ticks on bottom chart
+  g2.fillStyle = css("--muted"); g2.font = "10.5px ui-monospace,monospace";
+  const tickCount = Math.min(6, n);
+  for (let k = 0; k < tickCount; k++) {
+    const idx = Math.round((n - 1) * k / Math.max(1, tickCount - 1));
+    const x = xOf(idx);
+    const lbl = s.dates[idx];
+    g2.fillText(lbl, Math.min(W2 - padR - 68, Math.max(padL, x - 32)), H2 - 6);
+  }
+
+  // Synchronized Hover Crosshair
+  if (hoverIdx >= 0 && hoverIdx < n) {
+    const hx = xOf(hoverIdx);
+    const hy1 = yOf1(s.eq[hoverIdx]);
+    const hy2 = yOf2(s.dd[hoverIdx]);
+    [ [g1, padT, H1 - padB], [g2, 10, H2 - 24] ].forEach(([g, y0, y1]) => {
+      g.save();
+      g.strokeStyle = css("--ink"); g.globalAlpha = 0.45; g.lineWidth = 1; g.setLineDash([3, 3]);
+      g.beginPath(); g.moveTo(hx, y0); g.lineTo(hx, y1); g.stroke();
+      g.restore();
+    });
+    g1.fillStyle = lineCol; g1.beginPath(); g1.arc(hx, hy1, 4.5, 0, Math.PI * 2); g1.fill();
+    g2.fillStyle = css("--neg"); g2.beginPath(); g2.arc(hx, hy2, 4, 0, Math.PI * 2); g2.fill();
+  }
+}
+
+function bindChartInteractions() {
+  const stage = document.getElementById("chartStage");
+  const tip = document.getElementById("chartTip");
+  if (!stage || !tip) return;
+
+  document.querySelectorAll("#curveModeGroup .seg").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (btn.disabled) return;
+      document.querySelectorAll("#curveModeGroup .seg").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      curveMode = btn.dataset.mode;
+      hoverIdx = -1; tip.style.display = "none";
+      drawCharts();
+    });
+  });
+  ["chkBtc", "chkLog", "chkBands"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("change", drawCharts);
+  });
+
+  function onMove(ev) {
+    if (!activeSeries || activeSeries.dates.length < 2) return;
+    const rect = stage.getBoundingClientRect();
+    const mx = ev.clientX - rect.left;
+    const padL = 62, padR = 18;
+    const frac = Math.max(0, Math.min(1, (mx - padL) / Math.max(1, rect.width - padL - padR)));
+    const idx = Math.round(frac * (activeSeries.dates.length - 1));
+    hoverIdx = idx;
+    drawCharts();
+    const s = activeSeries;
+    const baseEq = (curveMode === "cold_start" && s.splitIdx > 0 && idx >= s.splitIdx) ? s.eq[s.splitIdx] : s.eq[0];
+    const cumPct = ((s.eq[idx] / Math.max(baseEq, 1e-9)) - 1) * 100;
+    let btcLine = "";
+    if (s.btcEq[idx] !== null) {
+      const b0 = (s.btcBase && s.btcBase[idx]) ? s.btcBase[idx] : (s.btcEq.find(v => v !== null) || baseEq);
+      const bPct = ((s.btcEq[idx] / Math.max(b0, 1e-9)) - 1) * 100;
+      btcLine = `<div>BTC 基准: ${bPct >= 0 ? "+" : ""}${bPct.toFixed(2)}%</div>`;
+    }
+    const phZh = s.phase[idx] === "VIRGIN" ? "未来盲测" : (s.phase[idx] === "WARMUP" ? "指标预热" : "历史回测");
+    tip.innerHTML =
+      `<div style="font-weight:700;margin-bottom:3px;">${esc(s.dates[idx])} · ${esc(phZh)}</div>` +
+      `<div>账户资金：$${s.eq[idx].toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}（${cumPct>=0?"+":""}${cumPct.toFixed(2)}%）</div>` +
+      `<div>当日涨跌：${s.ret[idx]>=0?"+":""}${s.ret[idx].toFixed(2)}% · 当前回撤：${s.dd[idx].toFixed(2)}%</div>` +
+      btcLine +
+      `<div>当前持仓：${s.act[idx]} 个 · 仓位占比：${s.exp[idx].toFixed(1)}%</div>`;
+    tip.style.display = "block";
+    const leftPos = (mx + 240 > rect.width) ? Math.max(8, mx - 235) : (mx + 14);
+    tip.style.left = leftPos + "px";
+    tip.style.top = "26px";
+  }
+  stage.addEventListener("mousemove", onMove);
+  stage.addEventListener("mouseleave", () => { hoverIdx = -1; tip.style.display = "none"; drawCharts(); });
+  window.addEventListener("resize", () => { hoverIdx = -1; tip.style.display = "none"; if (!DATA.is_gated) drawCharts(); });
+}
+
+// ---------- Quarterly Returns Heatmap ----------
+function renderQuarterlyHeatmap() {
+  const wrap = document.getElementById("qHeatmapWrap");
+  if (!wrap) return;
+  const allQ = [
+    ...(DATA.quarterly_dev || []).map(q => ({ ...q, _phase: "历史" })),
+    ...(DATA.quarterly_virgin || []).map(q => ({ ...q, _phase: "盲测" })),
+  ];
+  if (!allQ.length) {
+    wrap.innerHTML = '<div class="muted small">当前有效评估期内无 ≥ 45 天的完整季度数据。</div>';
+    return;
+  }
+  const byYr = {};
+  allQ.forEach(q => {
+    const m = /^(\d{4})Q([1-4])$/.exec(String(q.quarter || ""));
+    if (!m) return;
+    if (!byYr[m[1]]) byYr[m[1]] = {};
+    byYr[m[1]][m[2]] = q;
+  });
+  const yrs = Object.keys(byYr).sort();
+  let htmlStr = '<div class="qgrid"><div class="qhdr">年份</div><div class="qhdr">Q1</div><div class="qhdr">Q2</div><div class="qhdr">Q3</div><div class="qhdr">Q4</div>';
+  yrs.forEach(y => {
+    htmlStr += `<div class="qyr">${esc(y)}</div>`;
+    ["1","2","3","4"].forEach(qn => {
+      const item = byYr[y][qn];
+      if (!item) {
+        htmlStr += '<div class="qempty">—</div>';
+      } else {
+        const r = Number(item.roi_pct || 0);
+        const isZero = Math.abs(r) < 0.05;
+        const intensity = Math.min(0.42, Math.abs(r) / 60 * 0.42 + 0.06);
+        const bg = isZero
+          ? "var(--surface-alt)"
+          : (r > 0 ? `rgba(15,118,110,${intensity.toFixed(2)})` : `rgba(190,18,60,${intensity.toFixed(2)})`);
+        const colCls = isZero ? "muted" : (r > 0 ? "pos" : "neg");
+        const roiTxt = isZero ? "0.0%" : `${r>0?"+":""}${r.toFixed(1)}%`;
+        htmlStr += `<div class="qcell" style="background:${bg}"><div class="qroi ${colCls}">${roiTxt}</div><div class="qmeta">${esc(item._phase)} · 夏普 ${Number(item.sharpe_ann||0).toFixed(2)} · 回撤 ${Number(item.mdd_pct||0).toFixed(1)}% · ${item.days}天</div></div>`;
+      }
+    });
+  });
+  htmlStr += '</div>';
+  wrap.innerHTML = htmlStr;
+}
+
+// ---------- Columnar Paginated Searchable Trade Tape (Zero Truncation) ----------
+let tradePage = 1;
+function fmtTs(sec) {
+  if (!sec) return "—";
+  const d = new Date(sec * 1000);
+  return d.toISOString().slice(2, 16).replace("T", " ");
+}
+function fmtPx(p) {
+  const n = Number(p);
+  if (!Number.isFinite(n)) return "—";
+  const a = Math.abs(n);
+  if (a >= 1000) return n.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  if (a >= 1) return n.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 4 });
+  return n.toFixed(5);
+}
+function fmtSignedUsd(v) {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return "—";
+  const sign = n > 0 ? "+" : (n < 0 ? "-" : "");
+  return `${sign}$${Math.abs(n).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+}
+function renderTradeTape() {
+  const tb = document.getElementById("tradeBody");
+  const pager = document.getElementById("tradePager");
+  const statsBar = document.getElementById("tradeStatsBar");
+  if (!tb || !DATA.trades) return;
+
+  const q = (document.getElementById("tradeSearch").value || "").trim().toLowerCase();
+  const spF = document.getElementById("tradeSplit").value;
+  const dirF = document.getElementById("tradeDir").value;
+  const sortBy = document.getElementById("tradeSort").value;
+  const pageSize = Math.max(10, parseInt(document.getElementById("tradePageSize").value || "50", 10));
+
+  const syms = DATA.trades.syms || [];
+  const reasons = DATA.trades.reasons || [];
+  const splits = DATA.trades.splits || ["DEV", "VIRGIN"];
+  const allRows = DATA.trades.rows || [];
+
+  let filtered = allRows.filter(r => {
+    if (spF !== "ALL" && String(r[14]) !== spF) return false;
+    if (dirF !== "ALL" && String(r[2]) !== dirF) return false;
+    if (q) {
+      const hay = (syms[r[1]] + " " + (r[2] === 1 ? "long 做多" : "short 做空") + " " + reasons[r[13]] + " " + exitLabel(reasons[r[13]]) + " " + splits[r[14]]).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (sortBy === "idx_desc") filtered.sort((a, b) => b[0] - a[0]);
+  else if (sortBy === "net_desc") filtered.sort((a, b) => b[11] - a[11]);
+  else if (sortBy === "net_asc") filtered.sort((a, b) => a[11] - b[11]);
+  else if (sortBy === "mae_desc") filtered.sort((a, b) => b[12] - a[12]);
+  else if (sortBy === "ntl_desc") filtered.sort((a, b) => b[7] - a[7]);
+
+  const total = filtered.length;
+  const wins = filtered.reduce((acc, r) => acc + (r[11] > 0 ? 1 : 0), 0);
+  const netSum = filtered.reduce((acc, r) => acc + r[11], 0);
+  if (statsBar) {
+    const wr = total ? ((wins / total) * 100).toFixed(1) : "0.0";
+    statsBar.textContent = `匹配 ${total} / ${allRows.length} 笔 · 胜率 ${wr}% · 合计净盈亏 ${fmtSignedUsd(netSum)}`;
+  }
+
+  const totalPages = Math.max(1, Math.ceil(total / pageSize));
+  if (tradePage > totalPages) tradePage = totalPages;
+  if (tradePage < 1) tradePage = 1;
+  const start = (tradePage - 1) * pageSize;
+  const slice = filtered.slice(start, start + pageSize);
+
+  if (!slice.length) {
+    tb.innerHTML = '<tr><td colspan="13" class="muted" style="text-align:center;padding:20px;">无匹配成交记录</td></tr>';
+  } else {
+    tb.innerHTML = slice.map(r => {
+      const spRaw = splits[r[14]] || "DEV";
+      const spLbl = r[14] === 1 ? "盲测" : "历史";
+      const spCls = r[14] === 1 ? "badge-warn" : "badge-accent";
+      const dLbl = r[2] === 1 ? "做多" : "做空";
+      const dCls = r[2] === 1 ? "pos" : "neg";
+      const netCls = r[11] > 0 ? "pos" : (r[11] < 0 ? "neg" : "muted");
+      const rCode = reasons[r[13]] || "";
+      return `<tr>
+        <td class="mono muted">#${r[0]}</td>
+        <td><span class="badge ${spCls}" title="${esc(spRaw)}">${esc(spLbl)}</span></td>
+        <td><code>${esc(syms[r[1]])}</code></td>
+        <td class="mono ${dCls}" style="font-weight:700;">${dLbl}</td>
+        <td class="mono">${esc(fmtTs(r[3]))}</td>
+        <td class="mono">${esc(fmtTs(r[4]))}</td>
+        <td class="num mono">${esc(fmtPx(r[5]))}</td>
+        <td class="num mono">${esc(fmtPx(r[6]))}</td>
+        <td class="num mono">$${Number(r[7]).toLocaleString(undefined, {maximumFractionDigits:0})}</td>
+        <td class="num mono ${netCls}" style="font-weight:700;">${esc(fmtSignedUsd(r[11]))}</td>
+        <td class="num mono muted">-${r[9].toFixed(2)} / ${r[10]>=0?"+":""}${r[10].toFixed(2)}</td>
+        <td class="num mono">${r[12].toFixed(2)}%</td>
+        <td title="${esc(rCode)}">${esc(exitLabel(rCode))}</td>
+      </tr>`;
+    }).join("");
+  }
+
+  if (pager) {
+    pager.innerHTML = `
+      <span class="muted">显示第 ${total ? start + 1 : 0}–${Math.min(start + pageSize, total)} 笔，共 ${total} 笔</span>
+      <div class="pager-btns">
+        <button class="btn" onclick="goPage(1)" ${tradePage<=1?"disabled":""}>首页</button>
+        <button class="btn" onclick="goPage(${tradePage-1})" ${tradePage<=1?"disabled":""}>上一页</button>
+        <span class="mono" style="padding:0 8px;">${tradePage} / ${totalPages}</span>
+        <button class="btn" onclick="goPage(${tradePage+1})" ${tradePage>=totalPages?"disabled":""}>下一页</button>
+        <button class="btn" onclick="goPage(${totalPages})" ${tradePage>=totalPages?"disabled":""}>末页</button>
+      </div>`;
+  }
+}
+function goPage(p) { tradePage = p; renderTradeTape(); }
+
+if (!DATA.is_gated) {
+  bindChartInteractions();
+  drawCharts();
+  renderQuarterlyHeatmap();
+  ["tradeSearch", "tradeSplit", "tradeDir", "tradeSort", "tradePageSize"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener(id === "tradeSearch" ? "input" : "change", () => { tradePage = 1; renderTradeTape(); });
+  });
+  renderTradeTape();
+}
+</script>
+</body>
+</html>

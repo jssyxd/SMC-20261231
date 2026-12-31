@@ -96,8 +96,9 @@ TP 率 0.389→0.357），净收益显著变差。
 ## 4. rea-quant 归因
 
 完整报告：`matrix_v6/attribution/ATTRIBUTION_V6.md`；
-汇总：`rea_quant_summary.csv` / `.json`；8 个 ledger（4 个 best 配置 + 4 个臂抽样）
-全部 `rea-quant dissect` 成功。
+汇总：`rea_quant_summary.csv` / `.json`；8 个 ledger（4 个 best 配置 + 4 个 arm 抽样）
+全部 `rea-quant dissect` 成功；完整 `ledgers/`、`rea_quant_runs/`、`market_{okx,bybit}/`
+已随仓库上传（`matrix_v6/attribution/`，137 MB）。
 
 关键发现：
 

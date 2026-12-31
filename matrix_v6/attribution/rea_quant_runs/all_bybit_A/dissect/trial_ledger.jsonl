@@ -1,0 +1,1 @@
+{"timestamp_utc": "2026-12-30T19:14:54.128116+00:00", "parent_hash": "GENESIS", "trial_name": "dissect:all_bybit_A", "rule_family": "cross_sectional_stat_arb", "split": "dev", "T": 106, "sr_native": 0.147799, "skew": 0.0, "kurt_raw": 3.0, "extra": {"n_tourn_trials": 1}, "entry_hash": "051e740e4445409ec6ca0e23"}

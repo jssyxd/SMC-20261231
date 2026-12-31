@@ -189,9 +189,9 @@ matrix_v5/
   data_provenance/           # v5 governed 清单/审计/暖机审计快照
 matrix_v6/
   spec/SPEC_V6.md            # v6 冻结规格（13 单元 SL/TF 等价性）
-  results/                   # 双引擎 summary（34,944 行/引擎）、compare CSV、summary_combined
+  results/                   # 双引擎 summary（34,944 行/引擎）、全量交易台账（58 MB）、compare CSV、summary_combined
   verify/                    # v6 独立审计报告与参考模拟器
-  attribution/               # rea-quant 归因报告与摘要
+  attribution/               # 完整 rea-quant 归因（137 MB：报告、摘要、8 个 ledger、8 个 dissect run、market 15m 上下文、脚本）
   engines/                   # 双引擎源码 v6
   lake/                      # v6 数据构建脚本
   data_provenance/           # v6 governed 清单/审计/暖机审计快照（66 数据集）

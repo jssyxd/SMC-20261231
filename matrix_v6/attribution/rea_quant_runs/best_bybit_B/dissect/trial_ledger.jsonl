@@ -1,0 +1,1 @@
+{"timestamp_utc": "2026-12-30T19:17:13.215683+00:00", "parent_hash": "GENESIS", "trial_name": "dissect:best_bybit_B", "rule_family": "trend_momentum_breakout", "split": "dev", "T": 105, "sr_native": 0.158843, "skew": 0.0, "kurt_raw": 3.0, "extra": {"n_tourn_trials": 11}, "entry_hash": "13b8fce5390dd3398d763df1"}
