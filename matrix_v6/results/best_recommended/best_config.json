@@ -1,0 +1,32 @@
+{
+  "title": "V6 global best recommended configuration (2,496-config dual-engine matrix, both exchanges combined)",
+  "config": {
+    "timeframe": "10m",
+    "sl_variant": "sl250",
+    "universe": "BTC+ETH",
+    "min_score": 90,
+    "direction": "short_only",
+    "entry_mode": "m2_limit_close"
+  },
+  "score_note": "min_score 90/95/100 are identical on this data (discrete scores; effective filter = score 100); 90 stored as canonical.",
+  "window": "7 slices 2026-09-15..2026-12-30 (each slice 5,000 USDT, independent)",
+  "rank": {
+    "combined": "1 / 2496 by total_net_both",
+    "by_min_exchange": "1 / 2496",
+    "okx": "1 / 2496 (+2,957.93)",
+    "bybit": "7 / 2496 (+2,784.54)"
+  },
+  "totals": {
+    "okx_total_net": 2957.93,
+    "bybit_total_net": 2784.54,
+    "total_net_both": 5742.47,
+    "trades": 330,
+    "fees": 1361.91,
+    "positive_slices_okx": 6,
+    "positive_slices_bybit": 5,
+    "positive_slices_14": 11,
+    "worst_slice_dd_pct": -10.89
+  },
+  "engines": "NautilusTrader and VectorBT 34,944/34,944 rows identical (mismatch 0) per verify/FINAL_VERIFICATION_REPORT_V6.md",
+  "caveat": "In-sample maximum of 2,496 configs x 7 slices; no holdout; funding and slippage excluded; first slice 2026-09-15..09-30 is negative on both exchanges; not a proven live edge."
+}

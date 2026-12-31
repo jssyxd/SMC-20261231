@@ -1,4 +1,4 @@
-# SMC-20261231 — SMC V4 best-config strategy + 1,920-combination dual-engine matrix
+# SMC-20261231 — SMC V6 最佳推荐 + v4/v5/v6 双引擎回测矩阵
 
 本仓库包含两部分：
 
@@ -14,7 +14,34 @@
 
 ---
 
-## 1. 最佳配置
+## 0. 当前最佳推荐 — V6 全局第 1（2,496 配置 × 两所合计）
+
+**结论：V6 全矩阵（13 个 `(timeframe, sl_variant)` 单元 × 192 配置 = 每交易所每切片 2,496 配置）中，两交易所 7 切片合计 `total_net_pnl` 排名第 1 的配置是：**
+
+| 参数 | 值 |
+|---|---|
+| timeframe | **10m**（5m 整桶合成） |
+| sl_variant | **sl250** — `SL = max(2.5*ATR14, 0.005*close)`，`TP = 2R = 5.0*ATR14` |
+| universe | **BTC+ETH**（max_positions = 2） |
+| min_score | **90**（90 / 95 / 100 在本数据上结果完全相同；等价于只留 100 分信号） |
+| direction | **short_only** |
+| entry_mode | **m2_limit_close**（回踩收盘价挂限价单，TTL = 1 根 10m，10s fine 撮合） |
+| 7 切片合计 | **OKX +2,957.93 / Bybit +2,784.54 / 两所合计 +5,742.47 USDT** |
+| 交易数 / 手续费 | 330 笔 / 1,361.91 USDT |
+| 正收益切片 | 11 / 14（OKX 6/7、Bybit 5/7） |
+| 最差切片回撤 | −10.89% |
+
+- 排名：两所合计第 **1 / 2,496**；按“较弱交易所净盈亏”（min_exchange）也是第 **1 / 2,496**；OKX 单所第 **1**（+2,957.93），Bybit 单所第 **7**（+2,784.54；Bybit 单所第 1 是 `m1_existing` +3,075.65）。同配置 `m3_limit_0.1atr` 备选：两所合计 +5,568.18、12/14 切片正、最差回撤 −11.24%。
+- 证据：`matrix_v6/results/rankings/ranking_combined_2496.csv`、`ranking_{okx,bybit}_2496.csv`；逐切片 `matrix_v6/results/best_recommended/best_slices_{nautilus,vectorbt}.csv`；双引擎 34,944 / 34,944 行 0 mismatch（`matrix_v6/verify/FINAL_VERIFICATION_REPORT_V6.md`）。
+- 完整说明：`docs/V6_BEST_RECOMMENDED.md`。
+
+> **风险提示**：这是 2026-09-15 → 2026-12-30 七个切片（约 3.5 个月）上的**样本内**最大值（2,496 个配置中挑 1 个），未做锁箱 / 样本外；未计资金费与滑点；第一个切片（09-15 → 09-30）两所均亏（OKX −435.31 / Bybit −389.87），收益集中在 11 → 12 月。它是**候选推荐**，不是已证明的实盘 edge；上线前必须做滚动样本外 / 锁箱验证与资金费、滑点压力测试。
+
+---
+
+---
+
+## 1. v4 最佳配置（历史版本，已被 §0 的 v6 推荐替代）
 
 | 项目 | OKX 最佳 | Bybit 最佳（全矩阵第一） |
 |---|---|---|
@@ -156,6 +183,7 @@ SL=1.5×ATR14/TP=2R，大周期 45m–1d），13 个 (timeframe, sl_variant) 单
 
 详见 `docs/V6_SL_TF_EQUIVALENCE.md`、`matrix_v6/verify/FINAL_VERIFICATION_REPORT_V6.md`、
 `matrix_v6/attribution/ATTRIBUTION_V6.md`。
+- **全局最佳配置：10m / sl250 / BTC+ETH / min_score 90 / short_only / m2_limit_close → 两所合计 +5,742.47 USDT，2,496 配置中第 1**（详见 §0 与 `docs/V6_BEST_RECOMMENDED.md`）。
 
 ## 3. 仓库结构
 

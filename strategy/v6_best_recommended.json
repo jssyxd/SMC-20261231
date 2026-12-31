@@ -1,0 +1,48 @@
+{
+  "name": "SMC V6 global best recommended configuration (2,496-config matrix, both exchanges combined, rank 1)",
+  "date": "2026-12-31",
+  "matrix": "matrix_v6",
+  "window": "7 slices 2026-09-15..2026-12-30 (UTC, (start, end], 5000 USDT per slice)",
+  "config": {
+    "timeframe": "10m",
+    "sl_variant": "sl250",
+    "sl_dist": "max(2.5 * ATR14, 0.005 * close)",
+    "tp_dist": "2 * sl_dist (= 5.0 * ATR14 when 2.5*ATR branch active)",
+    "universe": "BTC+ETH",
+    "max_positions": 2,
+    "min_score": 90,
+    "min_score_note": "90/95/100 give identical results on this data (discrete scores; effective filter = score 100)",
+    "direction": "short_only",
+    "entry_mode": "m2_limit_close",
+    "entry_note": "limit at strategy bar close, TTL 1 bar (10m), 10s fine-bar touch fill"
+  },
+  "result": {
+    "okx_total_net_pnl": 2957.93,
+    "bybit_total_net_pnl": 2784.54,
+    "total_net_pnl_both": 5742.47,
+    "total_net_realized_both": 5736.61,
+    "gross_pnl_both": 7097.02,
+    "fees_both": 1361.91,
+    "trades_both": 330,
+    "positive_slices": "11/14 (OKX 6/7, Bybit 5/7)",
+    "worst_slice_drawdown_pct": -10.89,
+    "rank_combined": "1/2496",
+    "rank_by_min_exchange": "1/2496",
+    "rank_okx": "1/2496",
+    "rank_bybit": "7/2496"
+  },
+  "alternatives": {
+    "m3_limit_0.1atr": {"total_net_both": 5568.18, "positive_slices": "12/14", "worst_slice_drawdown_pct": -11.24},
+    "m1_existing": {"total_net_both": 5411.58, "positive_slices": "11/14", "worst_slice_drawdown_pct": -10.93}
+  },
+  "evidence": [
+    "matrix_v6/results/rankings/ranking_combined_2496.csv",
+    "matrix_v6/results/rankings/ranking_okx_2496.csv",
+    "matrix_v6/results/rankings/ranking_bybit_2496.csv",
+    "matrix_v6/results/best_recommended/best_slices_nautilus.csv",
+    "matrix_v6/results/best_recommended/best_slices_vectorbt.csv",
+    "matrix_v6/verify/FINAL_VERIFICATION_REPORT_V6.md",
+    "docs/V6_BEST_RECOMMENDED.md"
+  ],
+  "caveat": "In-sample maximum of 2,496 configs x 7 slices; no holdout; funding and slippage excluded; first slice 2026-09-15..09-30 is negative on both exchanges (OKX -435.31, Bybit -389.87); candidate recommendation, not a proven live edge."
+}

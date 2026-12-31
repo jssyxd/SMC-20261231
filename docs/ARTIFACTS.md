@@ -12,6 +12,7 @@
 | `strategy/smc_v4_best_strategy.py` | 改写后的策略核心：配置（OKX/Bybit 最佳）、`FeatureState`、`compose_bars`、`is_us_open/session_of`、`SMCV4Strategy` 状态机、`order_requests`、摘要指标 |
 | `strategy/run_best_backtest.py` | 读取 governed v4/v3 数据，按 7 切片复现两套最佳配置；`--verify-matrix` 逐切片对比仓库矩阵结果；`--out` 输出 JSON |
 | `strategy/__init__.py` | 导出主要类/配置 |
+| `strategy/v6_best_recommended.json` | V6 全局第 1 推荐配置（10m/sl250/BTC+ETH/90/short_only/m2_limit_close）的机器可读配置、成绩与证据路径 |
 | `tests/test_strategy.py` | 11 个单元测试：session 日历（假日/提前收盘/DST）、45m 合成、特征评分（doji/ATR 种子）、限价公式、floor_step、状态机冒烟 |
 
 运行：
@@ -154,11 +155,14 @@ side, qty, entry_ts, exit_ts, entry_px, exit_px, gross_pnl, fees, net_pnl, reaso
 | `matrix_v6/results/summary_{nautilus,vectorbt}_{okx,bybit}.parquet` | 各 17,472 行；每引擎 34,944 行 |
 | `matrix_v6/results/trades/{nautilus,vectorbt}/{okx,bybit}/{slice}.parquet` | 28 个文件 / 58 MB；v6 双引擎全量已平仓交易台账（每引擎 1,136,559 笔：OKX 567,823 + Bybit 568,736；18 列含 `sl_variant`） |
 | `matrix_v6/results/compare/` | `cell_summary.csv`、`arm_summary.csv`、`arm_summary_excl_1m_5m.csv`、`paired_45m_60m_base_vs_sl250.csv`、`per_slice_cell.csv`、`cell_trade_stats.csv`、`summary_combined.parquet` |
+| `matrix_v6/results/rankings/ranking_{okx,bybit,combined}_2496.csv` | 全 2,496 配置 7 切片聚合排名（combined 含两所合计、min_exchange 排名） |
+| `matrix_v6/results/best_recommended/` | V6 全局第 1 推荐配置的 `best_config.json`、逐切片 `best_slices_{nautilus,vectorbt}.csv`、`top20_combined.csv` |
 | `matrix_v6/verify/` | 独立审计报告（PASS）、`full_audit_report.json`、ref_sim_v6 与抽查结果 |
 | `matrix_v6/attribution/` | 完整 rea-quant 归因（137 MB / 614 文件）：`ATTRIBUTION_V6.md`、`rea_quant_summary.{csv,json}`、`run_meta.json`、`ledgers/`（8 个 canonical fill 账本）、`rea_quant_runs/`（8 个 dissect 运行：sqlite/html/json）、`market_{okx,bybit}/`（15m 上下文行情）、归因脚本与日志 |
 | `matrix_v6/engines/` | v6 双引擎源码 |
 | `matrix_v6/lake/` | v6 governed 数据构建脚本（含 15m 补齐与切片边界修复） |
 | `matrix_v6/data_provenance/` | v6 manifest（66 数据集）/audit/warmup_audit（462 条）快照 |
+| `docs/V6_BEST_RECOMMENDED.md` | V6 全局最佳推荐配置说明（10m/sl250/BTC+ETH/90/short_only/m2；排名、逐切片、备选与风险） |
 
 ## 8. 已知非代码产物/限制
 

@@ -93,6 +93,18 @@ TP 率 0.389→0.357），净收益显著变差。
 - 10m–15m sl250 在 Arm A 中正收益较明显：OKX 10m +66,582、15m +94,283；
   Bybit 10m +139,482、15m +32,591（详见 `compare/cell_summary.csv`）。
 
+### 3.4 全矩阵最佳配置（2,496 配置、两所合计第 1）
+
+按 7 切片 `total_net_pnl` 两所合计排序，全矩阵第 1 的单一配置是：
+**`10m / sl250 / BTC+ETH / min_score 90 / short_only / m2_limit_close`**，
+OKX +2,957.93、Bybit +2,784.54、合计 **+5,742.47 USDT**，330 笔，11/14 切片正，
+最差切片回撤 −10.89%；两所合计排名 1/2,496，min_exchange 排名 1/2,496。
+（min_score 90/95/100 在该数据上完全等价；单所第一：OKX 同配置第 1，Bybit 第 7，
+Bybit 单所第一是 `m1_existing` +3,075.65、两所合计 +5,411.58。）
+逐切片与备选（m3_limit_0.1atr +5,568.18、12/14 正）见
+`docs/V6_BEST_RECOMMENDED.md` 与 `matrix_v6/results/rankings/`。
+注意：这是 7 切片样本内最大值、未计资金费/滑点，不是锁箱验证过的 edge。
+
 ## 4. rea-quant 归因
 
 完整报告：`matrix_v6/attribution/ATTRIBUTION_V6.md`；
